@@ -374,7 +374,7 @@ Labs と JDK で約630MB、DB イメージ（`postgres:17` と `mysql:8.4`）で
 
 ## ライセンス
 
-このリポジトリ自体のライセンスはまだ決めていません（`LICENSE` ファイルはありません）。ScalarDB Analytics Labs（Apache License 2.0）はこのリポジトリに含めておらず、`scripts/fetch_labs.sh` が GitHub のリリースから取得します。データと企業名「みなとマート」は架空で、実在の企業・人物とは関係ありません。
+このリポジトリのコードと文書は MIT License で公開しています（[LICENSE](LICENSE)）。ScalarDB Analytics Labs（Apache License 2.0）はこのリポジトリに含めておらず、`scripts/fetch_labs.sh` が GitHub のリリースから取得します。データと企業名「みなとマート」は架空で、実在の企業・人物とは関係ありません。
 
 ## メンテナー向け: 公開用のコピーを作る
 
