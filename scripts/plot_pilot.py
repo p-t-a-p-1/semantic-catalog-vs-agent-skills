@@ -19,7 +19,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
-plt.rcParams["font.family"] = ["Hiragino Sans", "Hiragino Kaku Gothic Pro", "sans-serif"]
+plt.rcParams["font.family"] = ["Hiragino Sans", "Hiragino Kaku Gothic Pro", "Noto Sans CJK JP", "IPAexGothic", "sans-serif"]  # Linux は Noto Sans CJK JP など
 
 METHOD_LABELS = {"A": "A スキーマのみ", "B": "B プロンプト", "C": "C Agent Skills",
                  "D": "D Semantic Catalog", "E": "E Skills＋Catalog"}

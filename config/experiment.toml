@@ -31,7 +31,7 @@ max_rows = 200            # エージェントに返す最大行数（超過分�
 
 [labs]
 version = "2026.11.24"
-platform = "osx_arm64"
+platform = "osx_arm64"   # 記録用（試行時の環境）。取得する配布物は scripts/fetch_labs.sh が uname から判定する
 jdk_major = 25
 plain_workspace = ".tools/workspaces/plain"       # A〜C 用（Physical Catalog のみ、Semantic Catalog は構築しない）
 semantic_workspace = ".tools/workspaces/semantic" # D・E 用

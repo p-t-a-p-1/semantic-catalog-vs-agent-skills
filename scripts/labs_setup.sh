@@ -19,7 +19,7 @@ if [[ -f "$WS/workspace.json" ]] && [[ "$("$L" source list --workspace "$WS" 2>/
     echo "plain ワークスペースのカタログが失われているため作り直します: $WS" >&2
     rm -rf "$WS"
   else
-    echo "semantic ワークスペースのカタログが失われています（$WS）。構築・レビュー済みの Semantic Catalog も消えている可能性があります。" >&2
+    echo "semantic ワークスペースのカタログが失われています（${WS}）。構築・レビュー済みの Semantic Catalog も消えている可能性があります。" >&2
     echo "自動では作り直しません。状況を確認してから $WS を退避し、構築からやり直してください。" >&2
     exit 1
   fi
@@ -32,7 +32,9 @@ if [[ ! -f "$WS/workspace.json" ]]; then
   if [[ "$MODE" == semantic ]]; then
     # 言語モデル：Bedrock 環境では claude アダプタ（claude- で始まるモデルIDのみ受け付け、
     # --setting-sources "" でユーザー設定の env を読まない）が使えないため command アダプタを使う。
-    MODEL="$(python3 -c 'import tomllib;print(tomllib.load(open("config/experiment.toml","rb"))["agent"]["model"])')"
+    # tomllib は Python 3.11 以上。macOS 標準の python3（3.9）では動かないため uv の仮想環境を優先する
+    PY=".venv/bin/python"; [[ -x "$PY" ]] || PY=python3
+    MODEL="$("$PY" -c 'import tomllib;print(tomllib.load(open("config/experiment.toml","rb"))["agent"]["model"])')"
     jq --arg cmd "$PWD/scripts/labs_llm_command.sh" --arg model "$MODEL" '.semanticCatalog = {
           "languageModel": {"adapter": "command", "command": $cmd, "model": $model, "timeoutSeconds": 300},
           "languages": ["ja"], "primaryLanguage": "ja",

@@ -23,6 +23,7 @@ import random
 import shutil
 import subprocess
 import sys
+import tempfile
 import time
 import tomllib
 import uuid
@@ -199,6 +200,19 @@ def preflight(cfg: dict, methods: list[str], labs: dict, dotenv: dict) -> None:
                 raise SystemExit(f"preflight 失敗: {ws} で `{sql}` が実行できません。\n{p.stdout.strip()[-400:]}\n"
                                  f"DB コンテナを作り直した場合は scripts/labs_setup.sh でソースを登録し直してください")
     print(f"preflight OK: {', '.join(wss)}")
+    # isolate_config_dir では試行ごとに空の CLAUDE_CONFIG_DIR を使うため、claude.ai へのログイン（/login）は引き継がれない。
+    # 試行と同じ環境変数で認証できるか（ANTHROPIC_API_KEY か Bedrock の設定があるか）を、課金なしの auth status で確かめる。
+    with tempfile.TemporaryDirectory() as td:
+        env = child_env(cfg, methods[0], Path(td), Path(td), labs, dotenv)
+        p = subprocess.run(["claude", "auth", "status"], capture_output=True, text=True, env=env, timeout=60)
+    try:
+        st = json.loads(p.stdout)
+    except json.JSONDecodeError:
+        st = {}
+    if not st.get("loggedIn"):
+        raise SystemExit("preflight 失敗: 試行と同じ環境（空の CLAUDE_CONFIG_DIR）で claude が認証されていません。\n"
+                         "Anthropic API なら ANTHROPIC_API_KEY を、Bedrock なら CLAUDE_CODE_USE_BEDROCK=1 と AWS の認証情報を設定してください")
+    print(f"preflight OK: claude auth = {st.get('authMethod')} ({st.get('apiProvider')})")
 
 
 def main() -> int:
