@@ -1,0 +1,7 @@
+{"ts": 1797322305.051959, "tool": "sql", "sql": "SELECT COUNT(*) AS n FROM ec.public.members", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4939}
+{"ts": 1797322311.216668, "tool": "sql", "sql": "SELECT 1 AS x", "ok": true, "error": null, "rows": 1, "truncated": false, "elapsed_ms": 4319}
+{"ts": 1797322317.561172, "tool": "sql", "sql": "SELECT COUNT(*) AS n FROM members", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4151}
+{"ts": 1797322321.754257, "tool": "sql", "sql": "SELECT COUNT(*) AS n FROM ec.public.members WHERE withdrawn_on IS NULL", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4207}
+{"ts": 1797322327.796893, "tool": "sql", "sql": "SELECT COUNT(*) AS n FROM store.store_db.stores", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4015}
+{"ts": 1797322331.85684, "tool": "sql", "sql": "SELECT member_id, joined_on, withdrawn_on FROM ec.public.members LIMIT 3", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4249}
+{"ts": 1797322342.226079, "tool": "sql", "sql": "SELECT COUNT(*) AS n FROM ec.public.members WHERE joined_on <= DATE '2026-06-30' AND (withdrawn_on IS NULL OR withdrawn_on > DATE '2026-06-30')", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4117}

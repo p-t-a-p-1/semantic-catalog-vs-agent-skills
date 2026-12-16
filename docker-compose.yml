@@ -1,0 +1,66 @@
+# 検証用の使い捨て環境。ホストポートは隣接プロジェクトと衝突しない 25432 / 23306 を使う。
+name: sem-cat
+
+services:
+  ec-postgres:
+    image: postgres:17     # linux/arm64 対応の公式イメージ
+    environment:
+      POSTGRES_DB: ec_db
+      POSTGRES_USER: semcat_admin
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?run scripts/init_env.sh}
+      SEMCAT_RO_PASSWORD: ${SEMCAT_RO_PASSWORD:?}
+      LABS_CATALOG_PASSWORD: ${LABS_CATALOG_PASSWORD:?}
+      TZ: Asia/Tokyo
+    ports:
+      - "127.0.0.1:25432:5432"
+    volumes:
+      # labs_catalog（Physical / Semantic Catalog）を含むデータを名前付きボリュームに保存する。
+      # これがないと docker compose down / up でレビュー済みの Semantic Catalog が消える（constraints P1/P2）。
+      # 初期化し直すときだけ docker compose down -v を使う。
+      - ec-pg-data:/var/lib/postgresql/data
+      - ./datasets/schema/postgres:/docker-entrypoint-initdb.d:ro
+      - ./datasets/generated/csv/postgres:/seed:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U semcat_admin -d ec_db"]
+      interval: 3s
+      timeout: 3s
+      retries: 40
+    deploy:
+      resources:
+        limits:
+          memory: 512m
+
+  store-mysql:
+    image: mysql:8.4       # linux/arm64 対応の公式イメージ
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?}
+      MYSQL_DATABASE: store_db
+      SEMCAT_RO_PASSWORD: ${SEMCAT_RO_PASSWORD:?}
+      TZ: Asia/Tokyo
+    command:
+      - --default-time-zone=+09:00
+      - --secure-file-priv=/seed
+      - --max-execution-time=30000     # SELECT の実行時間上限 30 秒（全セッション）
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_0900_ai_ci
+      - --innodb-buffer-pool-size=128M
+      - --performance-schema=OFF
+    ports:
+      - "127.0.0.1:23306:3306"
+    volumes:
+      - store-mysql-data:/var/lib/mysql
+      - ./datasets/schema/mysql:/docker-entrypoint-initdb.d:ro
+      - ./datasets/generated/csv/mysql:/seed   # secure-file-priv の対象は entrypoint が chown するため :ro にしない
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -uroot -p$$MYSQL_ROOT_PASSWORD --silent && test -f /var/lib/mysql/.semcat_seeded"]
+      interval: 3s
+      timeout: 5s
+      retries: 60
+    deploy:
+      resources:
+        limits:
+          memory: 768m
+
+volumes:
+  ec-pg-data:
+  store-mysql-data:

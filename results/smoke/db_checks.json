@@ -1,0 +1,100 @@
+{
+ "row_counts": {
+  "postgres/members": {
+   "expected": 1500,
+   "actual": 1500,
+   "match": true
+  },
+  "postgres/ec_customers": {
+   "expected": 1472,
+   "actual": 1472,
+   "match": true
+  },
+  "postgres/ec_orders": {
+   "expected": 5497,
+   "actual": 5497,
+   "match": true
+  },
+  "postgres/ec_order_items": {
+   "expected": 10978,
+   "actual": 10978,
+   "match": true
+  },
+  "postgres/ec_order_coupons": {
+   "expected": 288,
+   "actual": 288,
+   "match": true
+  },
+  "postgres/shipments": {
+   "expected": 5243,
+   "actual": 5243,
+   "match": true
+  },
+  "postgres/ec_returns": {
+   "expected": 503,
+   "actual": 503,
+   "match": true
+  },
+  "mysql/stores": {
+   "expected": 5,
+   "actual": 5,
+   "match": true
+  },
+  "mysql/products": {
+   "expected": 40,
+   "actual": 40,
+   "match": true
+  },
+  "mysql/pos_cards": {
+   "expected": 967,
+   "actual": 967,
+   "match": true
+  },
+  "mysql/store_purchases": {
+   "expected": 14033,
+   "actual": 14033,
+   "match": true
+  },
+  "mysql/store_purchase_items": {
+   "expected": 33343,
+   "actual": 33343,
+   "match": true
+  },
+  "mysql/store_returns": {
+   "expected": 909,
+   "actual": 909,
+   "match": true
+  }
+ },
+ "write_rejected": {
+  "postgres_insert": {
+   "rejected": true,
+   "error": "ReadOnlySqlTransaction: cannot execute INSERT in a read-only transaction"
+  },
+  "postgres_update": {
+   "rejected": true,
+   "error": "ReadOnlySqlTransaction: cannot execute UPDATE in a read-only transaction"
+  },
+  "postgres_create": {
+   "rejected": true,
+   "error": "ReadOnlySqlTransaction: cannot execute CREATE TABLE in a read-only transaction"
+  },
+  "mysql_insert": {
+   "rejected": true,
+   "error": "OperationalError: (1142, \"INSERT command denied to user 'semcat_ro'@'172.27.0.1' for table 'stores'\")"
+  },
+  "mysql_delete": {
+   "rejected": true,
+   "error": "OperationalError: (1142, \"DELETE command denied to user 'semcat_ro'@'172.27.0.1' for table 'store_returns'\")"
+  },
+  "mysql_create": {
+   "rejected": true,
+   "error": "OperationalError: (1142, \"CREATE command denied to user 'semcat_ro'@'172.27.0.1' for table 'hack'\")"
+  }
+ },
+ "postgres_statement_timeout": "30s",
+ "postgres_default_transaction_read_only": "on",
+ "mysql_max_execution_time_ms": 30000,
+ "mysql_time_zone": "+09:00",
+ "all_ok": true
+}

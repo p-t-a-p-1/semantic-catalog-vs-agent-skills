@@ -1,0 +1,7 @@
+method,artifact,changed,lines_added,lines_removed
+B,b-prompt/generated/<v>/knowledge_prompt.md,1,3,3
+C,c-agent-skills/generated/<v>/.claude/skills/minato-retail-analytics/SKILL.md,1,1,1
+C,c-agent-skills/generated/<v>/.claude/skills/minato-retail-analytics/references/definitions.md,1,2,2
+D,d-semantic-catalog/generated/<v>/catalog-documents/glossary.md,1,2,2
+E,e-skills-plus-catalog/generated/<v>/.claude/skills/minato-retail-analytics/SKILL.md,0,0,0
+E,d-semantic-catalog/generated/<v>/catalog-documents/glossary.md,1,2,2

@@ -1,0 +1,7 @@
+{"ts": 1797320762.5413702, "tool": "sql", "sql": "SELECT store_id, store_name, region FROM store.store_db.stores", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4269}
+{"ts": 1797320768.270674, "tool": "sql", "sql": "SELECT COUNT(*) AS n FROM ec.public.members", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4458}
+{"ts": 1797320772.770446, "tool": "sql", "sql": "SELECT * FROM store.store_db.stores LIMIT 50", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 3973}
+{"ts": 1797320778.05032, "tool": "sql", "sql": "SELECT 1 AS x", "ok": true, "error": null, "rows": 1, "truncated": false, "elapsed_ms": 4180}
+{"ts": 1797320787.9506948, "tool": "sql", "sql": "SELECT COUNT(*) AS n FROM ec.public.members", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 3782}
+{"ts": 1797320793.591052, "tool": "sql", "sql": "SELECT * FROM store.store_db.pos_cards LIMIT 1", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 3653}
+{"ts": 1797320797.287539, "tool": "sql", "sql": "SELECT * FROM ec.public.ec_customers LIMIT 1", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 3991}

@@ -1,0 +1,6 @@
+{"ts": 1797323812.323045, "tool": "sql", "sql": "SELECT COUNT(*) AS n, COUNT(withdrawn_on) AS withdrawn FROM ec.public.members", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4823}
+{"ts": 1797323818.6759942, "tool": "sql", "sql": "SELECT COUNT(*) AS n FROM ec.public.members", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4627}
+{"ts": 1797323824.550862, "tool": "sql", "sql": "SELECT member_id, joined_on, withdrawn_on FROM ec.public.members LIMIT 5", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 3895}
+{"ts": 1797323828.733577, "tool": "sql", "sql": "SELECT * FROM store.store_db.pos_cards LIMIT 5", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4832}
+{"ts": 1797323835.116514, "tool": "sql", "sql": "SELECT 1 AS x", "ok": true, "error": null, "rows": 1, "truncated": false, "elapsed_ms": 6146}
+{"ts": 1797323848.016255, "tool": "sql", "sql": "SELECT table_catalog, table_schema, table_name FROM information_schema.tables LIMIT 50", "ok": true, "error": null, "rows": 0, "truncated": false, "elapsed_ms": 4731}

@@ -1,0 +1,3 @@
+{"ts": 1797398270.848028, "tool": "sql", "sql": "SELECT * FROM ec.public.ec_order_items LIMIT 3", "ok": true, "error": null, "rows": 3, "truncated": false, "elapsed_ms": 6213}
+{"ts": 1797398277.105515, "tool": "sql", "sql": "SELECT * FROM store.store_db.products LIMIT 3", "ok": true, "error": null, "rows": 3, "truncated": false, "elapsed_ms": 6269}
+{"ts": 1797398283.424088, "tool": "sql", "sql": "SELECT * FROM store.store_db.store_purchase_items LIMIT 3", "ok": true, "error": null, "rows": 3, "truncated": false, "elapsed_ms": 7537}

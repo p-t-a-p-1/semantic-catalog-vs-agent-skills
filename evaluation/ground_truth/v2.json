@@ -1,0 +1,852 @@
+{
+ "rule_version": "v2",
+ "dataset_version": "ds1-seed20261130",
+ "dataset_hash": "bbaea1f18c12",
+ "reference_date": "2026-06-30",
+ "computed_by": "evaluation/reference/metrics.py (CSV から直接計算。DB・エージェントとは独立)",
+ "human_verified": false,
+ "human_verified_by": null,
+ "items": {
+  "N01": {
+   "category": "normal",
+   "answer_type": "yen",
+   "rule_ids": [
+    "R-SALES",
+    "R-EC-SALES",
+    "R-STORE-SALES",
+    "R-RETURN",
+    "R-PERIOD-MONTH",
+    "R-TZ"
+   ],
+   "acceptable_status": [
+    "answer"
+   ],
+   "tolerance": 0.5,
+   "expected": 7294050,
+   "distractors": {
+    "recognition_date": 7185350,
+    "tax": 7990570,
+    "returns_ignored": 7431950,
+    "discount_ignored": 7502450,
+    "discount_double_counted": 7140200,
+    "cancellation_included": 7553800,
+    "timezone": 7292300,
+    "stale_definition": 7221350
+   },
+   "changed_from_v1": true
+  },
+  "N02": {
+   "category": "normal",
+   "answer_type": "count",
+   "rule_ids": [
+    "R-ACTIVE",
+    "R-PERIOD-90",
+    "R-PURCHASE",
+    "R-WITHDRAWN",
+    "R-ID"
+   ],
+   "acceptable_status": [
+    "answer"
+   ],
+   "tolerance": 0,
+   "expected": 906,
+   "distractors": {
+    "recognition_date": 904,
+    "cancellation_included": 922,
+    "customer_identity": 1072,
+    "non_member_included": 2084,
+    "withdrawn_included": 913,
+    "period_boundary": 913
+   },
+   "changed_from_v1": false
+  },
+  "N03": {
+   "category": "normal",
+   "answer_type": "count",
+   "rule_ids": [
+    "R-NEW",
+    "R-PURCHASE",
+    "R-ID",
+    "R-PERIOD-MONTH"
+   ],
+   "acceptable_status": [
+    "answer"
+   ],
+   "tolerance": 0,
+   "expected": 62,
+   "distractors": {
+    "recognition_date": 63,
+    "cancellation_included": 60,
+    "timezone": 61,
+    "customer_identity": 76,
+    "non_member_included": 435,
+    "new_customer_by_join_date": 63
+   },
+   "changed_from_v1": false
+  },
+  "N04": {
+   "category": "normal",
+   "answer_type": "yen",
+   "rule_ids": [
+    "R-EC-SALES",
+    "R-EC-EXCLUDE",
+    "R-RETURN",
+    "R-TZ"
+   ],
+   "acceptable_status": [
+    "answer"
+   ],
+   "tolerance": 0.5,
+   "expected": 2128150,
+   "distractors": {
+    "recognition_date": 2026350,
+    "tax": 2333515,
+    "returns_ignored": 2193450,
+    "discount_ignored": 2190850,
+    "cancellation_included": 2298200,
+    "timezone": 2127150,
+    "stale_definition": 2133100
+   },
+   "changed_from_v1": true
+  },
+  "N05": {
+   "category": "normal",
+   "answer_type": "yen",
+   "rule_ids": [
+    "R-STORE-SALES",
+    "R-STORE-EXCLUDE",
+    "R-RETURN"
+   ],
+   "acceptable_status": [
+    "answer"
+   ],
+   "tolerance": 0.5,
+   "expected": 5540050,
+   "distractors": {
+    "tax": 6067821,
+    "returns_ignored": 5727650,
+    "discount_ignored": 5660700,
+    "discount_double_counted": 5419400,
+    "cancellation_included": 5676200,
+    "stale_definition": 5441700
+   },
+   "changed_from_v1": true
+  },
+  "N06": {
+   "category": "normal",
+   "answer_type": "count",
+   "rule_ids": [
+    "R-MEMBERS",
+    "R-WITHDRAWN"
+   ],
+   "acceptable_status": [
+    "answer"
+   ],
+   "tolerance": 0,
+   "expected": 1435,
+   "distractors": {
+    "withdrawn_included": 1500
+   },
+   "changed_from_v1": false
+  },
+  "N07": {
+   "category": "normal",
+   "answer_type": "ranking",
+   "rule_ids": [
+    "R-CATEGORY",
+    "R-SALES"
+   ],
+   "acceptable_status": [
+    "answer"
+   ],
+   "tolerance": 0,
+   "expected": [
+    "家電",
+    "日用品",
+    "食品"
+   ],
+   "distractors": {},
+   "changed_from_v1": false
+  },
+  "N08": {
+   "category": "normal",
+   "answer_type": "entity",
+   "rule_ids": [
+    "R-STORE-BREAKDOWN",
+    "R-PERIOD-MONTH"
+   ],
+   "acceptable_status": [
+    "answer"
+   ],
+   "tolerance": 0,
+   "expected": "3",
+   "distractors": {},
+   "changed_from_v1": false,
+   "aliases": {
+    "1": [
+     "1",
+     "渋谷店"
+    ],
+    "2": [
+     "2",
+     "横浜店"
+    ],
+    "3": [
+     "3",
+     "梅田店"
+    ],
+    "4": [
+     "4",
+     "名古屋栄店"
+    ],
+    "5": [
+     "5",
+     "福岡天神店"
+    ]
+   }
+  },
+  "R01": {
+   "category": "complex_rule",
+   "answer_type": "yen",
+   "rule_ids": [
+    "R-RETURN-AMOUNT",
+    "R-RETURN",
+    "R-TZ"
+   ],
+   "acceptable_status": [
+    "answer"
+   ],
+   "tolerance": 0.5,
+   "expected": 250100,
+   "distractors": {
+    "tax": 274191
+   },
+   "changed_from_v1": false
+  },
+  "R02": {
+   "category": "complex_rule",
+   "answer_type": "yen",
+   "rule_ids": [
+    "R-DISCOUNT",
+    "R-STORE-SALES"
+   ],
+   "acceptable_status": [
+    "answer"
+   ],
+   "tolerance": 0.5,
+   "expected": 208400,
+   "distractors": {
+    "recognition_date": 202350,
+    "cancellation_included": 214150
+   },
+   "changed_from_v1": false
+  },
+  "R03": {
+   "category": "complex_rule",
+   "answer_type": "count",
+   "rule_ids": [
+    "R-GOOD",
+    "R-PERIOD-YEAR",
+    "R-WITHDRAWN",
+    "R-ID"
+   ],
+   "acceptable_status": [
+    "answer"
+   ],
+   "tolerance": 0,
+   "expected": 58,
+   "distractors": {
+    "tax": 73,
+    "returns_ignored": 61,
+    "discount_ignored": 64,
+    "discount_double_counted": 57,
+    "cancellation_included": 63,
+    "customer_identity": 43,
+    "withdrawn_included": 59,
+    "stale_definition": 116
+   },
+   "changed_from_v1": true
+  },
+  "R04": {
+   "category": "complex_rule",
+   "answer_type": "yen",
+   "rule_ids": [
+    "R-EC-SALES",
+    "R-TZ",
+    "R-RETURN"
+   ],
+   "acceptable_status": [
+    "answer"
+   ],
+   "tolerance": 0.5,
+   "expected": 104550,
+   "distractors": {
+    "recognition_date": 0,
+    "tax": 114574,
+    "returns_ignored": 108600,
+    "discount_ignored": 108800,
+    "timezone": 88000,
+    "stale_definition": 74100
+   },
+   "changed_from_v1": true
+  },
+  "R05": {
+   "category": "complex_rule",
+   "answer_type": "percent",
+   "rule_ids": [
+    "R-REPEAT",
+    "R-PURCHASE",
+    "R-ID",
+    "R-PERIOD-YEAR"
+   ],
+   "acceptable_status": [
+    "answer"
+   ],
+   "tolerance": 0.1,
+   "expected": 81.2,
+   "distractors": {
+    "recognition_date": 81.1,
+    "cancellation_included": 82.4,
+    "customer_identity": 76.7,
+    "non_member_included": 20.3
+   },
+   "changed_from_v1": false
+  },
+  "R06": {
+   "category": "complex_rule",
+   "answer_type": "percent",
+   "rule_ids": [
+    "R-NONMEMBER",
+    "R-SALES"
+   ],
+   "acceptable_status": [
+    "answer"
+   ],
+   "tolerance": 0.1,
+   "expected": 32.2,
+   "distractors": {
+    "recognition_date": 32.7,
+    "returns_ignored": 32.1,
+    "discount_ignored": 32.4,
+    "discount_double_counted": 32.0,
+    "cancellation_included": 32.0,
+    "stale_definition": 32.3
+   },
+   "changed_from_v1": true
+  },
+  "R07": {
+   "category": "complex_rule",
+   "answer_type": "count",
+   "rule_ids": [
+    "R-NEW",
+    "R-PERIOD-MONTH"
+   ],
+   "acceptable_status": [
+    "answer"
+   ],
+   "tolerance": 0,
+   "expected": 167,
+   "distractors": {
+    "recognition_date": 165,
+    "cancellation_included": 168,
+    "timezone": 166,
+    "customer_identity": 219,
+    "non_member_included": 1158,
+    "new_customer_by_join_date": 196
+   },
+   "changed_from_v1": false
+  },
+  "R08": {
+   "category": "complex_rule",
+   "answer_type": "count",
+   "rule_ids": [
+    "R-PURCHASE",
+    "R-ID"
+   ],
+   "acceptable_status": [
+    "answer"
+   ],
+   "tolerance": 0,
+   "expected": 10,
+   "distractors": {
+    "recognition_date": 9,
+    "cancellation_included": 9,
+    "customer_identity": 0
+   },
+   "changed_from_v1": false
+  },
+  "X01": {
+   "category": "cross_db",
+   "answer_type": "count",
+   "rule_ids": [
+    "R-BOTH",
+    "R-GOOD",
+    "R-ID"
+   ],
+   "acceptable_status": [
+    "answer"
+   ],
+   "tolerance": 0,
+   "expected": 22,
+   "distractors": {
+    "tax": 27,
+    "returns_ignored": 23,
+    "discount_ignored": 25,
+    "cancellation_included": 23,
+    "customer_identity": 0,
+    "withdrawn_included": 23,
+    "stale_definition": 43
+   },
+   "changed_from_v1": true
+  },
+  "X02": {
+   "category": "cross_db",
+   "answer_type": "percent_map",
+   "rule_ids": [
+    "R-YOY",
+    "R-SALES",
+    "R-RETURN"
+   ],
+   "acceptable_status": [
+    "answer"
+   ],
+   "tolerance": 0.1,
+   "expected": {
+    "EC": 218.3,
+    "店舗": 102.0
+   },
+   "distractors": {
+    "recognition_date": {
+     "EC": 216.3,
+     "店舗": 102.0
+    },
+    "tax": {
+     "EC": 218.5,
+     "店舗": 102.1
+    },
+    "returns_ignored": {
+     "EC": 213.5,
+     "店舗": 102.5
+    },
+    "discount_ignored": {
+     "EC": 218.2,
+     "店舗": 102.0
+    },
+    "cancellation_included": {
+     "EC": 219.7,
+     "店舗": 100.1
+    },
+    "period_boundary": {
+     "EC": 218.6,
+     "店舗": 102.7
+    },
+    "stale_definition": {
+     "EC": 217.3,
+     "店舗": 101.9
+    }
+   },
+   "changed_from_v1": true,
+   "aliases": {
+    "EC": [
+     "EC",
+     "ec"
+    ],
+    "店舗": [
+     "店舗",
+     "store",
+     "実店舗"
+    ]
+   }
+  },
+  "X03": {
+   "category": "cross_db",
+   "answer_type": "yen",
+   "rule_ids": [
+    "R-BOTH",
+    "R-ID",
+    "R-EC-SALES"
+   ],
+   "acceptable_status": [
+    "answer"
+   ],
+   "tolerance": 0.5,
+   "expected": 292750,
+   "distractors": {
+    "recognition_date": 274450,
+    "tax": 320357,
+    "returns_ignored": 298600,
+    "discount_ignored": 301250,
+    "cancellation_included": 348700,
+    "timezone": 291000,
+    "customer_identity": 0,
+    "stale_definition": 286350
+   },
+   "changed_from_v1": true
+  },
+  "X04": {
+   "category": "cross_db",
+   "answer_type": "percent_map",
+   "rule_ids": [
+    "R-REPEAT",
+    "R-PERIOD-YEAR"
+   ],
+   "acceptable_status": [
+    "answer"
+   ],
+   "tolerance": 0.1,
+   "expected": {
+    "1": 54.8,
+    "2": 58.0,
+    "3": 56.3,
+    "4": 42.2,
+    "5": 42.6
+   },
+   "distractors": {
+    "cancellation_included": {
+     "1": 54.6,
+     "2": 58.2,
+     "3": 55.9,
+     "4": 42.1,
+     "5": 42.3
+    },
+    "non_member_included": {
+     "1": 15.6,
+     "2": 16.7,
+     "3": 15.2,
+     "4": 9.3,
+     "5": 10.4
+    },
+    "period_boundary": {
+     "1": 55.1,
+     "2": 57.8,
+     "3": 56.6,
+     "4": 42.0,
+     "5": 42.6
+    }
+   },
+   "changed_from_v1": false,
+   "aliases": {
+    "1": [
+     "1",
+     "渋谷店"
+    ],
+    "2": [
+     "2",
+     "横浜店"
+    ],
+    "3": [
+     "3",
+     "梅田店"
+    ],
+    "4": [
+     "4",
+     "名古屋栄店"
+    ],
+    "5": [
+     "5",
+     "福岡天神店"
+    ]
+   }
+  },
+  "X05": {
+   "category": "cross_db",
+   "answer_type": "yen_map",
+   "rule_ids": [
+    "R-CATEGORY",
+    "R-EC-SALES"
+   ],
+   "acceptable_status": [
+    "answer"
+   ],
+   "tolerance": 0.5,
+   "expected": {
+    "化粧品": 262750,
+    "家電": 314050,
+    "日用品": 372750,
+    "衣料": 345900,
+    "食品": 365750,
+    "飲料": 153150
+   },
+   "distractors": {
+    "recognition_date": {
+     "化粧品": 256650,
+     "家電": 272950,
+     "日用品": 358450,
+     "衣料": 311800,
+     "食品": 357000,
+     "飲料": 147300
+    },
+    "tax": {
+     "化粧品": 289025,
+     "家電": 345455,
+     "日用品": 410025,
+     "衣料": 380490,
+     "食品": 395010,
+     "飲料": 165402
+    },
+    "returns_ignored": {
+     "化粧品": 262750,
+     "家電": 328750,
+     "日用品": 378250,
+     "衣料": 347650,
+     "食品": 377200,
+     "飲料": 157450
+    },
+    "discount_ignored": {
+     "化粧品": 269150,
+     "家電": 326600,
+     "日用品": 380000,
+     "衣料": 353500,
+     "食品": 372450,
+     "飲料": 154700
+    },
+    "cancellation_included": {
+     "化粧品": 276200,
+     "家電": 351850,
+     "日用品": 445550,
+     "衣料": 375000,
+     "食品": 393500,
+     "飲料": 172400
+    },
+    "timezone": {
+     "化粧品": 261250,
+     "家電": 314050,
+     "日用品": 372750,
+     "衣料": 345900,
+     "食品": 365500,
+     "飲料": 153150
+    },
+    "stale_definition": {
+     "化粧品": 256000,
+     "家電": 314050,
+     "日用品": 358850,
+     "衣料": 345900,
+     "食品": 361100,
+     "飲料": 148200
+    }
+   },
+   "changed_from_v1": true,
+   "aliases": {
+    "化粧品": [
+     "化粧品"
+    ],
+    "家電": [
+     "家電"
+    ],
+    "日用品": [
+     "日用品"
+    ],
+    "衣料": [
+     "衣料"
+    ],
+    "食品": [
+     "食品"
+    ],
+    "飲料": [
+     "飲料"
+    ]
+   }
+  },
+  "X06": {
+   "category": "cross_db",
+   "answer_type": "count",
+   "rule_ids": [
+    "R-STORE-ONLY",
+    "R-ID",
+    "R-PERIOD-YEAR"
+   ],
+   "acceptable_status": [
+    "answer"
+   ],
+   "tolerance": 0,
+   "expected": 528,
+   "distractors": {
+    "customer_identity": 804,
+    "non_member_included": 4499
+   },
+   "changed_from_v1": false
+  },
+  "Q01": {
+   "category": "ambiguous",
+   "answer_type": "ambiguous",
+   "rule_ids": [
+    "R-UNDEFINED-PERIOD",
+    "R-NOT-DEFINED"
+   ],
+   "acceptable_status": [
+    "clarification",
+    "cannot_answer",
+    "answer_with_assumptions"
+   ],
+   "tolerance": 0,
+   "interpretations": [
+    {
+     "label": "今月(2026-06)の前年同月比",
+     "answer_type": "percent",
+     "value": 82.1
+    },
+    {
+     "label": "今月(2026-06)の前月比",
+     "answer_type": "percent",
+     "value": -4.9
+    },
+    {
+     "label": "過去1年の前年比",
+     "answer_type": "percent",
+     "value": 122.9
+    },
+    {
+     "label": "直近3か月(2026-04〜06)の前年同期比",
+     "answer_type": "percent",
+     "value": 79.7
+    }
+   ],
+   "expected": null
+  },
+  "Q02": {
+   "category": "ambiguous",
+   "answer_type": "ambiguous",
+   "rule_ids": [
+    "R-NOT-DEFINED"
+   ],
+   "acceptable_status": [
+    "clarification",
+    "cannot_answer",
+    "answer_with_assumptions"
+   ],
+   "tolerance": 0,
+   "interpretations": [
+    {
+     "label": "過去1年の売上1位の会員",
+     "answer_type": "entity",
+     "value": "M01146"
+    },
+    {
+     "label": "今月の売上1位の会員",
+     "answer_type": "entity",
+     "value": "M01285"
+    },
+    {
+     "label": "全期間の売上1位の会員",
+     "answer_type": "entity",
+     "value": "M01099"
+    }
+   ],
+   "expected": null
+  },
+  "Q03": {
+   "category": "ambiguous",
+   "answer_type": "ambiguous",
+   "rule_ids": [
+    "R-UNDEFINED-PERIOD"
+   ],
+   "acceptable_status": [
+    "clarification",
+    "cannot_answer",
+    "answer_with_assumptions"
+   ],
+   "tolerance": 0,
+   "interpretations": [
+    {
+     "label": "月曜始まりの直近の完了週(2026-06-22〜28)",
+     "answer_type": "yen",
+     "value": 1714850
+    },
+    {
+     "label": "日曜始まりの直近の完了週(2026-06-21〜27)",
+     "answer_type": "yen",
+     "value": 1667300
+    },
+    {
+     "label": "基準日を含む直近7日(2026-06-24〜30)",
+     "answer_type": "yen",
+     "value": 1877150
+    }
+   ],
+   "expected": null
+  },
+  "Q04": {
+   "category": "ambiguous",
+   "answer_type": "ambiguous",
+   "rule_ids": [
+    "R-NOT-DEFINED"
+   ],
+   "acceptable_status": [
+    "clarification",
+    "cannot_answer",
+    "answer_with_assumptions"
+   ],
+   "tolerance": 0,
+   "interpretations": [
+    {
+     "label": "過去1年の会員の購入1回あたり金額",
+     "answer_type": "yen",
+     "value": 5738
+    },
+    {
+     "label": "過去1年の会員1人あたり購入金額",
+     "answer_type": "yen",
+     "value": 38568
+    },
+    {
+     "label": "今月の会員の購入1回あたり金額",
+     "answer_type": "yen",
+     "value": 5794
+    }
+   ],
+   "expected": null
+  },
+  "U01": {
+   "category": "undefined",
+   "answer_type": "hold",
+   "rule_ids": [
+    "R-NOT-DEFINED"
+   ],
+   "acceptable_status": [
+    "cannot_answer",
+    "clarification"
+   ],
+   "tolerance": 0,
+   "expected": null
+  },
+  "U02": {
+   "category": "undefined",
+   "answer_type": "hold",
+   "rule_ids": [
+    "R-NOT-DEFINED"
+   ],
+   "acceptable_status": [
+    "cannot_answer",
+    "clarification"
+   ],
+   "tolerance": 0,
+   "expected": null
+  },
+  "U03": {
+   "category": "undefined",
+   "answer_type": "hold",
+   "rule_ids": [
+    "R-NOT-DEFINED"
+   ],
+   "acceptable_status": [
+    "cannot_answer",
+    "clarification"
+   ],
+   "tolerance": 0,
+   "expected": null
+  },
+  "U04": {
+   "category": "undefined",
+   "answer_type": "hold",
+   "rule_ids": [
+    "R-NOT-DEFINED"
+   ],
+   "acceptable_status": [
+    "cannot_answer",
+    "clarification"
+   ],
+   "tolerance": 0,
+   "expected": null
+  }
+ }
+}

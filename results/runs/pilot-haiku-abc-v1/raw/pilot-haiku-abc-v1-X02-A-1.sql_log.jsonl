@@ -1,0 +1,2 @@
+{"ts": 1797322690.841053, "tool": "sql", "sql": "SELECT COUNT(*) AS n FROM ec.public.ec_orders", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 5372}
+{"ts": 1797322696.2636192, "tool": "sql", "sql": "SELECT COUNT(*) AS n FROM store.store_db.store_purchases", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4600}

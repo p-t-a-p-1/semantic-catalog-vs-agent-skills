@@ -1,0 +1,6 @@
+{"ts": 1797323401.225333, "tool": "sql", "sql": "SELECT product_code, category FROM store.store_db.products LIMIT 5", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 3818}
+{"ts": 1797323407.439711, "tool": "sql", "sql": "SELECT COUNT(*) AS n FROM ec.public.ec_orders", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4102}
+{"ts": 1797323411.6283891, "tool": "sql", "sql": "SELECT COUNT(*) AS n FROM store.store_db.store_purchases", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4096}
+{"ts": 1797323421.3169768, "tool": "sql", "sql": "SELECT 1 AS x", "ok": true, "error": null, "rows": 1, "truncated": false, "elapsed_ms": 4009}
+{"ts": 1797323427.223407, "tool": "sql", "sql": "SELECT table_catalog, table_schema, table_name FROM information_schema.tables LIMIT 50", "ok": true, "error": null, "rows": 0, "truncated": false, "elapsed_ms": 4547}
+{"ts": 1797323431.8122292, "tool": "sql", "sql": "SHOW DATABASES", "ok": true, "error": null, "rows": 1, "truncated": false, "elapsed_ms": 3947}

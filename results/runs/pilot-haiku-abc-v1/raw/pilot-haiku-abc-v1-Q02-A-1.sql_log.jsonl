@@ -1,0 +1,6 @@
+{"ts": 1797323515.714772, "tool": "sql", "sql": "SELECT COUNT(*) AS n FROM ec.public.members", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4647}
+{"ts": 1797323521.998261, "tool": "sql", "sql": "SELECT COUNT(*) AS n FROM store.store_db.stores", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 5427}
+{"ts": 1797323527.468375, "tool": "sql", "sql": "SELECT COUNT(*) AS n FROM ec.public.ec_orders", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4731}
+{"ts": 1797323535.115393, "tool": "sql", "sql": "SELECT 1 AS x", "ok": true, "error": null, "rows": 1, "truncated": false, "elapsed_ms": 5177}
+{"ts": 1797323541.8496, "tool": "sql", "sql": "SELECT member_id FROM ec.public.members LIMIT 1", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 5166}
+{"ts": 1797323547.0786471, "tool": "sql", "sql": "SELECT store_id FROM store.store_db.stores LIMIT 1", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 6653}

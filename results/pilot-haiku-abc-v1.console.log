@@ -1,0 +1,184 @@
+pilot-haiku-abc-v1-R06-A-1: 49313 ms, tokens in=86142 out=2236, sql 1/6, status=cannot_answer, error=None
+pilot-haiku-abc-v1-N06-C-1: 37059 ms, tokens in=126194 out=1929, sql 0/3, status=cannot_answer, error=None
+pilot-haiku-abc-v1-R03-C-1: 81636 ms, tokens in=237488 out=8563, sql 1/7, status=cannot_answer, error=None
+pilot-haiku-abc-v1-N01-A-1: 42813 ms, tokens in=101071 out=2461, sql 0/4, status=cannot_answer, error=None
+pilot-haiku-abc-v1-U04-C-1: 9381 ms, tokens in=45594 out=1032, sql 0/0, status=clarification, error=None
+pilot-haiku-abc-v1-R08-A-1: 71586 ms, tokens in=119827 out=2758, sql 2/9, status=cannot_answer, error=None
+pilot-haiku-abc-v1-R04-A-1: 77625 ms, tokens in=100936 out=2267, sql 1/9, status=cannot_answer, error=None
+pilot-haiku-abc-v1-R01-A-1: 64123 ms, tokens in=103796 out=3057, sql 1/9, status=cannot_answer, error=None
+pilot-haiku-abc-v1-N08-A-1: 59700 ms, tokens in=104163 out=2888, sql 2/9, status=cannot_answer, error=None
+pilot-haiku-abc-v1-X01-A-1: 28460 ms, tokens in=84885 out=1938, sql 0/2, status=cannot_answer, error=None
+pilot-haiku-abc-v1-X04-A-1: 55401 ms, tokens in=101764 out=2462, sql 1/7, status=cannot_answer, error=None
+pilot-haiku-abc-v1-R07-A-1: 44136 ms, tokens in=71768 out=2354, sql 0/5, status=cannot_answer, error=None
+pilot-haiku-abc-v1-N01-B-1: 83972 ms, tokens in=170068 out=5399, sql 1/12, status=cannot_answer, error=None
+pilot-haiku-abc-v1-U01-A-1: 40485 ms, tokens in=71767 out=2057, sql 2/4, status=cannot_answer, error=None
+pilot-haiku-abc-v1-R05-C-1: 89201 ms, tokens in=217262 out=5119, sql 3/11, status=cannot_answer, error=None
+pilot-haiku-abc-v1-Q01-A-1: 55593 ms, tokens in=85339 out=2265, sql 2/6, status=cannot_answer, error=None
+pilot-haiku-abc-v1-N04-B-1: 57883 ms, tokens in=160372 out=4172, sql 1/7, status=cannot_answer, error=None
+pilot-haiku-abc-v1-Q01-B-1: 56706 ms, tokens in=145457 out=4871, sql 1/6, status=clarification, error=None
+pilot-haiku-abc-v1-N06-B-1: 52989 ms, tokens in=104170 out=2080, sql 2/7, status=cannot_answer, error=None
+pilot-haiku-abc-v1-U01-C-1: 10712 ms, tokens in=45725 out=1373, sql 0/0, status=clarification, error=None
+pilot-haiku-abc-v1-Q02-C-1: 79335 ms, tokens in=223969 out=7383, sql 1/6, status=cannot_answer, error=None
+pilot-haiku-abc-v1-X05-A-1: 56057 ms, tokens in=85464 out=2284, sql 1/7, status=cannot_answer, error=None
+pilot-haiku-abc-v1-R01-B-1: 72991 ms, tokens in=179134 out=3607, sql 1/8, status=cannot_answer, error=None
+pilot-haiku-abc-v1-N08-B-1: 46742 ms, tokens in=134855 out=2973, sql 0/4, status=cannot_answer, error=None
+pilot-haiku-abc-v1-N02-C-1: 72755 ms, tokens in=168661 out=3631, sql 1/8, status=cannot_answer, error=None
+pilot-haiku-abc-v1-X02-B-1: 80330 ms, tokens in=169877 out=5565, sql 2/10, status=cannot_answer, error=None
+pilot-haiku-abc-v1-X04-B-1: 51293 ms, tokens in=153479 out=3292, sql 0/4, status=cannot_answer, error=None
+pilot-haiku-abc-v1-R08-C-1: 66400 ms, tokens in=214761 out=5511, sql 0/6, status=cannot_answer, error=None
+pilot-haiku-abc-v1-X05-B-1: 68862 ms, tokens in=144997 out=5313, sql 1/8, status=cannot_answer, error=None
+pilot-haiku-abc-v1-Q03-B-1: 7360 ms, tokens in=15913 out=898, sql 0/0, status=clarification, error=None
+pilot-haiku-abc-v1-X03-C-1: 113053 ms, tokens in=287034 out=10384, sql 1/11, status=cannot_answer, error=None
+pilot-haiku-abc-v1-R02-C-1: 63620 ms, tokens in=170857 out=4079, sql 0/8, status=cannot_answer, error=None
+pilot-haiku-abc-v1-N07-C-1: 78838 ms, tokens in=172647 out=5858, sql 1/8, status=cannot_answer, error=None
+pilot-haiku-abc-v1-Q04-C-1: 10503 ms, tokens in=45775 out=1349, sql 0/0, status=clarification, error=None
+pilot-haiku-abc-v1-R03-B-1: 65530 ms, tokens in=131801 out=2365, sql 1/9, status=cannot_answer, error=None
+pilot-haiku-abc-v1-N05-B-1: 59932 ms, tokens in=136403 out=3613, sql 0/7, status=cannot_answer, error=None
+pilot-haiku-abc-v1-N02-A-1: 58488 ms, tokens in=101546 out=2188, sql 1/7, status=cannot_answer, error=None
+pilot-haiku-abc-v1-R07-C-1: 66798 ms, tokens in=163924 out=3562, sql 2/7, status=cannot_answer, error=None
+pilot-haiku-abc-v1-Q04-B-1: 8063 ms, tokens in=15918 out=878, sql 0/0, status=cannot_answer, error=None
+pilot-haiku-abc-v1-X01-B-1: 71728 ms, tokens in=132736 out=9598, sql 0/3, status=cannot_answer, error=None
+pilot-haiku-abc-v1-U02-A-1: 48355 ms, tokens in=116589 out=2284, sql 1/5, status=cannot_answer, error=None
+pilot-haiku-abc-v1-N08-C-1: 49150 ms, tokens in=170453 out=4900, sql 1/3, status=cannot_answer, error=None
+pilot-haiku-abc-v1-U02-B-1: 6503 ms, tokens in=15924 out=733, sql 0/0, status=cannot_answer, error=None
+pilot-haiku-abc-v1-R06-B-1: 77688 ms, tokens in=181886 out=7756, sql 1/8, status=cannot_answer, error=None
+pilot-haiku-abc-v1-X02-A-1: 29900 ms, tokens in=53978 out=2001, sql 0/2, status=cannot_answer, error=None
+pilot-haiku-abc-v1-R05-B-1: 72920 ms, tokens in=140270 out=4258, sql 1/8, status=cannot_answer, error=None
+pilot-haiku-abc-v1-X06-A-1: 98505 ms, tokens in=120497 out=2918, sql 3/15, status=cannot_answer, error=None
+pilot-haiku-abc-v1-Q02-B-1: 50632 ms, tokens in=147141 out=5638, sql 0/4, status=cannot_answer, error=None
+pilot-haiku-abc-v1-R07-B-1: 75883 ms, tokens in=159937 out=4783, sql 1/10, status=cannot_answer, error=None
+pilot-haiku-abc-v1-X04-C-1: 56005 ms, tokens in=152600 out=4003, sql 2/6, status=cannot_answer, error=None
+pilot-haiku-abc-v1-U04-B-1: 6819 ms, tokens in=15921 out=812, sql 0/0, status=cannot_answer, error=None
+pilot-haiku-abc-v1-R05-A-1: 39336 ms, tokens in=55143 out=2704, sql 0/4, status=cannot_answer, error=None
+pilot-haiku-abc-v1-X06-C-1: 62752 ms, tokens in=163848 out=2966, sql 1/8, status=cannot_answer, error=None
+pilot-haiku-abc-v1-R04-B-1: 67410 ms, tokens in=200157 out=3966, sql 1/7, status=cannot_answer, error=None
+pilot-haiku-abc-v1-U03-A-1: 78940 ms, tokens in=85800 out=2258, sql 2/10, status=cannot_answer, error=None
+pilot-haiku-abc-v1-R01-C-1: 71429 ms, tokens in=189970 out=4216, sql 1/9, status=cannot_answer, error=None
+pilot-haiku-abc-v1-N07-A-1: 50383 ms, tokens in=101352 out=2098, sql 3/6, status=cannot_answer, error=None
+pilot-haiku-abc-v1-Q03-A-1: 65131 ms, tokens in=119885 out=2812, sql 1/8, status=cannot_answer, error=None
+pilot-haiku-abc-v1-Q02-A-1: 54410 ms, tokens in=100629 out=2451, sql 1/6, status=cannot_answer, error=None
+pilot-haiku-abc-v1-R04-C-1: 54030 ms, tokens in=131216 out=4273, sql 1/4, status=cannot_answer, error=None
+pilot-haiku-abc-v1-N01-C-1: 70262 ms, tokens in=159361 out=5054, sql 1/7, status=cannot_answer, error=None
+pilot-haiku-abc-v1-N05-C-1: 50412 ms, tokens in=151457 out=3586, sql 1/5, status=cannot_answer, error=None
+pilot-haiku-abc-v1-X05-C-1: 60680 ms, tokens in=156810 out=5683, sql 0/7, status=cannot_answer, error=None
+pilot-haiku-abc-v1-U03-B-1: 5323 ms, tokens in=15915 out=599, sql 0/0, status=cannot_answer, error=None
+pilot-haiku-abc-v1-U04-A-1: 58339 ms, tokens in=102184 out=2633, sql 2/6, status=cannot_answer, error=None
+pilot-haiku-abc-v1-U03-C-1: 15960 ms, tokens in=44640 out=1205, sql 0/0, status=cannot_answer, error=None
+pilot-haiku-abc-v1-R02-B-1: 80836 ms, tokens in=231148 out=4768, sql 1/9, status=cannot_answer, error=None
+pilot-haiku-abc-v1-N06-A-1: 60103 ms, tokens in=102855 out=2654, sql 1/8, status=cannot_answer, error=None
+pilot-haiku-abc-v1-U01-B-1: 7781 ms, tokens in=15920 out=1068, sql 0/0, status=cannot_answer, error=None
+pilot-haiku-abc-v1-X03-A-1: 61217 ms, tokens in=104457 out=2865, sql 2/9, status=cannot_answer, error=None
+pilot-haiku-abc-v1-Q04-A-1: 71087 ms, tokens in=101707 out=2594, sql 2/10, status=cannot_answer, error=None
+pilot-haiku-abc-v1-R03-A-1: 27611 ms, tokens in=85322 out=2005, sql 0/2, status=cannot_answer, error=None
+pilot-haiku-abc-v1-N03-C-1: 54603 ms, tokens in=150501 out=3382, sql 1/7, status=cannot_answer, error=None
+pilot-haiku-abc-v1-X02-C-1: 86372 ms, tokens in=213607 out=6898, sql 1/8, status=cannot_answer, error=None
+pilot-haiku-abc-v1-X03-B-1: 64367 ms, tokens in=190387 out=5842, sql 0/6, status=cannot_answer, error=None
+pilot-haiku-abc-v1-N04-C-1: 65957 ms, tokens in=210958 out=3742, sql 1/6, status=cannot_answer, error=None
+pilot-haiku-abc-v1-N02-B-1: 70175 ms, tokens in=139585 out=3969, sql 2/8, status=cannot_answer, error=NoneA {'incorrect': 22, 'clarification_ok': 8}
+B {'incorrect': 22, 'clarification_ok': 8}
+C {'incorrect': 22, 'clarification_ok': 8}
+  pilot-haiku-abc-v1-R06-A-1   R06 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-N06-C-1   N06 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-R03-C-1   R03 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-N01-A-1   N01 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-U04-C-1   U04 clarification_ok   
+  pilot-haiku-abc-v1-R08-A-1   R08 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-R04-A-1   R04 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-R01-A-1   R01 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-N08-A-1   N08 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-X01-A-1   X01 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-X04-A-1   X04 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-R07-A-1   R07 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-N01-B-1   N01 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-U01-A-1   U01 clarification_ok   
+  pilot-haiku-abc-v1-R05-C-1   R05 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-Q01-A-1   Q01 clarification_ok   
+  pilot-haiku-abc-v1-N04-B-1   N04 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-Q01-B-1   Q01 clarification_ok   
+  pilot-haiku-abc-v1-N06-B-1   N06 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-U01-C-1   U01 clarification_ok   
+  pilot-haiku-abc-v1-Q02-C-1   Q02 clarification_ok   
+  pilot-haiku-abc-v1-X05-A-1   X05 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-R01-B-1   R01 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-N08-B-1   N08 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-N02-C-1   N02 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-X02-B-1   X02 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-X04-B-1   X04 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-R08-C-1   R08 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-X05-B-1   X05 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-Q03-B-1   Q03 clarification_ok   
+  pilot-haiku-abc-v1-X03-C-1   X03 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-R02-C-1   R02 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-N07-C-1   N07 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-Q04-C-1   Q04 clarification_ok   
+  pilot-haiku-abc-v1-R03-B-1   R03 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-N05-B-1   N05 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-N02-A-1   N02 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-R07-C-1   R07 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-Q04-B-1   Q04 clarification_ok   
+  pilot-haiku-abc-v1-X01-B-1   X01 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-U02-A-1   U02 clarification_ok   
+  pilot-haiku-abc-v1-N08-C-1   N08 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-U02-B-1   U02 clarification_ok   
+  pilot-haiku-abc-v1-R06-B-1   R06 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-X02-A-1   X02 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-R05-B-1   R05 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-X06-A-1   X06 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-Q02-B-1   Q02 clarification_ok   
+  pilot-haiku-abc-v1-R07-B-1   R07 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-X04-C-1   X04 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-U04-B-1   U04 clarification_ok   
+  pilot-haiku-abc-v1-R05-A-1   R05 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-X06-C-1   X06 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-R04-B-1   R04 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-U03-A-1   U03 clarification_ok   
+  pilot-haiku-abc-v1-R01-C-1   R01 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-N07-A-1   N07 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-Q03-A-1   Q03 clarification_ok   
+  pilot-haiku-abc-v1-Q02-A-1   Q02 clarification_ok   
+  pilot-haiku-abc-v1-R04-C-1   R04 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-N01-C-1   N01 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-N05-C-1   N05 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-X05-C-1   X05 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-U03-B-1   U03 clarification_ok   
+  pilot-haiku-abc-v1-U04-A-1   U04 clarification_ok   
+  pilot-haiku-abc-v1-U03-C-1   U03 clarification_ok   
+  pilot-haiku-abc-v1-R02-B-1   R02 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-N06-A-1   N06 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-U01-B-1   U01 clarification_ok   
+  pilot-haiku-abc-v1-X03-A-1   X03 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-Q04-A-1   Q04 clarification_ok   
+  pilot-haiku-abc-v1-R03-A-1   R03 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-N03-C-1   N03 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-X02-C-1   X02 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-X03-B-1   X03 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-N04-C-1   N04 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-N02-B-1   N02 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-R02-A-1   R02 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-X06-B-1   X06 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-N03-B-1   N03 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-Q03-C-1   Q03 clarification_ok   
+  pilot-haiku-abc-v1-R08-B-1   R08 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-N05-A-1   N05 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-Q01-C-1   Q01 clarification_ok   
+  pilot-haiku-abc-v1-N04-A-1   N04 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-N03-A-1   N03 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-U02-C-1   U02 clarification_ok   
+  pilot-haiku-abc-v1-X01-C-1   X01 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-N07-B-1   N07 incorrect          unnecessary_clarification
+  pilot-haiku-abc-v1-R06-C-1   R06 incorrect          unnecessary_clarification
+
+pilot-haiku-abc-v1-R02-A-1: 78021 ms, tokens in=123999 out=3682, sql 1/10, status=cannot_answer, error=None
+pilot-haiku-abc-v1-X06-B-1: 63897 ms, tokens in=178817 out=4156, sql 2/8, status=cannot_answer, error=None
+pilot-haiku-abc-v1-N03-B-1: 76809 ms, tokens in=159933 out=3996, sql 1/9, status=cannot_answer, error=None
+pilot-haiku-abc-v1-Q03-C-1: 8681 ms, tokens in=41677 out=1088, sql 0/0, status=clarification, error=None
+pilot-haiku-abc-v1-R08-B-1: 59839 ms, tokens in=173011 out=2801, sql 2/6, status=cannot_answer, error=None
+pilot-haiku-abc-v1-N05-A-1: 48981 ms, tokens in=100484 out=2631, sql 1/6, status=cannot_answer, error=None
+pilot-haiku-abc-v1-Q01-C-1: 61784 ms, tokens in=162920 out=6131, sql 1/6, status=clarification, error=None
+pilot-haiku-abc-v1-N04-A-1: 38015 ms, tokens in=101373 out=2243, sql 0/4, status=cannot_answer, error=None
+pilot-haiku-abc-v1-N03-A-1: 71793 ms, tokens in=120183 out=2942, sql 2/9, status=cannot_answer, error=None
+pilot-haiku-abc-v1-U02-C-1: 9955 ms, tokens in=43515 out=1193, sql 0/0, status=cannot_answer, error=None
+pilot-haiku-abc-v1-X01-C-1: 116607 ms, tokens in=285513 out=12907, sql 1/11, status=cannot_answer, error=None
+pilot-haiku-abc-v1-N07-B-1: 76342 ms, tokens in=198553 out=6407, sql 1/9, status=cannot_answer, error=None
+pilot-haiku-abc-v1-R06-C-1: 81827 ms, tokens in=190403 out=7830, sql 2/8, status=cannot_answer, error=None
+出力: <repo>/results/runs/pilot-haiku-abc-v1

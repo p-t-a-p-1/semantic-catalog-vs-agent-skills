@@ -1,0 +1,1 @@
+{"ts": 1797325695.19009, "tool": "sql", "sql": "SELECT COUNT(*) AS member_count FROM ec.public.members WHERE joined_on <= DATE '2026-06-30' AND (withdrawn_on IS NULL OR withdrawn_on > DATE '2026-06-30')", "ok": true, "error": null, "rows": 1, "truncated": false, "elapsed_ms": 7051}

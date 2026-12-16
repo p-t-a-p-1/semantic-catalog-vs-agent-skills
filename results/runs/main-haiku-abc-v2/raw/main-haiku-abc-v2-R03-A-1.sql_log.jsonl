@@ -1,0 +1,1 @@
+{"ts": 1797399835.531758, "tool": "sql", "sql": "SELECT COUNT(*) AS total_members, COUNT(withdrawn_on) AS withdrawn, COUNT(*) - COUNT(withdrawn_on) AS active_members FROM ec.public.members", "ok": true, "error": null, "rows": 1, "truncated": false, "elapsed_ms": 5939}

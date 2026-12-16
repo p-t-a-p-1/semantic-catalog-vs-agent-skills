@@ -1,0 +1,7 @@
+{"ts": 1797321389.296028, "tool": "sql", "sql": "SELECT status, COUNT(*) AS n, MIN(ordered_at_utc) AS mn, MAX(ordered_at_utc) AS mx FROM ec.public.ec_orders GROUP BY status", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4596}
+{"ts": 1797321393.983111, "tool": "sql", "sql": "SELECT category, COUNT(*) AS n, MIN(product_code) AS sample_code FROM store.store_db.products GROUP BY category", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4208}
+{"ts": 1797321399.699481, "tool": "sql", "sql": "SELECT * FROM ec.public.ec_orders LIMIT 3", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 5076}
+{"ts": 1797321404.868705, "tool": "sql", "sql": "SELECT * FROM store.store_db.products LIMIT 3", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 5879}
+{"ts": 1797321412.320416, "tool": "sql", "sql": "SELECT 1 AS x", "ok": true, "error": null, "rows": 1, "truncated": false, "elapsed_ms": 5670}
+{"ts": 1797321419.585435, "tool": "sql", "sql": "SELECT COUNT(*) AS n FROM ec.public.ec_order_items", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4489}
+{"ts": 1797321424.1175418, "tool": "sql", "sql": "SELECT COUNT(*) AS n FROM ec.public.ec_orders", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4348}

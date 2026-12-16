@@ -1,0 +1,8 @@
+{"ts": 1797323122.375273, "tool": "sql", "sql": "SELECT COUNT(DISTINCT p.member_id) AS n FROM store.store_db.store_purchases sp JOIN store.store_db.pos_cards p ON sp.card_no = p.card_no WHERE sp.status = 'completed' AND CAST(sp.purchased_at AS DATE) BETWEEN DATE '2025-07-01' AND DATE '2026-06-30'", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4064}
+{"ts": 1797323129.200063, "tool": "sql", "sql": "SELECT COUNT(*) AS n FROM store.store_db.store_purchases", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4114}
+{"ts": 1797323133.3550248, "tool": "sql", "sql": "SELECT COUNT(*) AS n FROM ec.public.members", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 3955}
+{"ts": 1797323138.803641, "tool": "sql", "sql": "SELECT 1 AS x", "ok": true, "error": null, "rows": 1, "truncated": false, "elapsed_ms": 4231}
+{"ts": 1797323148.950818, "tool": "sql", "sql": "SELECT * FROM ec.public.members LIMIT 1", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4061}
+{"ts": 1797323153.053876, "tool": "sql", "sql": "SELECT * FROM store.store_db.pos_cards LIMIT 1", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4093}
+{"ts": 1797323158.973931, "tool": "sql", "sql": "SELECT COUNT(*) AS n FROM ec.public.ec_customers", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 3867}
+{"ts": 1797323162.8813498, "tool": "sql", "sql": "SELECT COUNT(*) AS n FROM store.store_db.pos_cards", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 3808}

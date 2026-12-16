@@ -1,0 +1,159 @@
+{
+ "all_match": true,
+ "checks": {
+  "v1": {
+   "N01": {
+    "reference_sql": 7221350,
+    "ground_truth": 7221350,
+    "match": true
+   },
+   "N02": {
+    "reference_sql": 906,
+    "ground_truth": 906,
+    "match": true
+   },
+   "N03": {
+    "reference_sql": 62,
+    "ground_truth": 62,
+    "match": true
+   },
+   "N04": {
+    "reference_sql": 2133100,
+    "ground_truth": 2133100,
+    "match": true
+   },
+   "N05": {
+    "reference_sql": 5441700,
+    "ground_truth": 5441700,
+    "match": true
+   },
+   "N06": {
+    "reference_sql": 1435,
+    "ground_truth": 1435,
+    "match": true
+   },
+   "R01": {
+    "reference_sql": 250100,
+    "ground_truth": 250100,
+    "match": true
+   },
+   "R02": {
+    "reference_sql": 208400,
+    "ground_truth": 208400,
+    "match": true
+   },
+   "R03": {
+    "reference_sql": 116,
+    "ground_truth": 116,
+    "match": true
+   },
+   "R05": {
+    "reference_sql": 81.2,
+    "ground_truth": 81.2,
+    "match": true
+   },
+   "R06": {
+    "reference_sql": 32.3,
+    "ground_truth": 32.3,
+    "match": true
+   },
+   "R07": {
+    "reference_sql": 167,
+    "ground_truth": 167,
+    "match": true
+   },
+   "X01": {
+    "reference_sql": 43,
+    "ground_truth": 43,
+    "match": true
+   },
+   "X03": {
+    "reference_sql": 286350,
+    "ground_truth": 286350,
+    "match": true
+   },
+   "X06": {
+    "reference_sql": 528,
+    "ground_truth": 528,
+    "match": true
+   }
+  },
+  "v2": {
+   "N01": {
+    "reference_sql": 7294050,
+    "ground_truth": 7294050,
+    "match": true
+   },
+   "N02": {
+    "reference_sql": 906,
+    "ground_truth": 906,
+    "match": true
+   },
+   "N03": {
+    "reference_sql": 62,
+    "ground_truth": 62,
+    "match": true
+   },
+   "N04": {
+    "reference_sql": 2128150,
+    "ground_truth": 2128150,
+    "match": true
+   },
+   "N05": {
+    "reference_sql": 5540050,
+    "ground_truth": 5540050,
+    "match": true
+   },
+   "N06": {
+    "reference_sql": 1435,
+    "ground_truth": 1435,
+    "match": true
+   },
+   "R01": {
+    "reference_sql": 250100,
+    "ground_truth": 250100,
+    "match": true
+   },
+   "R02": {
+    "reference_sql": 208400,
+    "ground_truth": 208400,
+    "match": true
+   },
+   "R03": {
+    "reference_sql": 58,
+    "ground_truth": 58,
+    "match": true
+   },
+   "R05": {
+    "reference_sql": 81.2,
+    "ground_truth": 81.2,
+    "match": true
+   },
+   "R06": {
+    "reference_sql": 32.2,
+    "ground_truth": 32.2,
+    "match": true
+   },
+   "R07": {
+    "reference_sql": 167,
+    "ground_truth": 167,
+    "match": true
+   },
+   "X01": {
+    "reference_sql": 22,
+    "ground_truth": 22,
+    "match": true
+   },
+   "X03": {
+    "reference_sql": 292750,
+    "ground_truth": 292750,
+    "match": true
+   },
+   "X06": {
+    "reference_sql": 528,
+    "ground_truth": 528,
+    "match": true
+   }
+  }
+ }
+}

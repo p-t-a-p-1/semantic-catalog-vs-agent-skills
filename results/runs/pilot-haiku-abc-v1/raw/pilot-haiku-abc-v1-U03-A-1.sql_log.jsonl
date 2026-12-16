@@ -1,0 +1,10 @@
+{"ts": 1797323251.366822, "tool": "sql", "sql": "SELECT table_name FROM information_schema.tables LIMIT 50", "ok": true, "error": null, "rows": 0, "truncated": false, "elapsed_ms": 5292}
+{"ts": 1797323256.703867, "tool": "sql", "sql": "SELECT * FROM store.store_db.products LIMIT 5", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4326}
+{"ts": 1797323262.59922, "tool": "sql", "sql": "SELECT COUNT(*) AS n FROM ec.public.ec_orders", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 3988}
+{"ts": 1797323266.632777, "tool": "sql", "sql": "SELECT COUNT(*) AS n FROM store.store_db.store_purchases", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4525}
+{"ts": 1797323271.208029, "tool": "sql", "sql": "SELECT * FROM store.store_db.products LIMIT 3", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4669}
+{"ts": 1797323277.457839, "tool": "sql", "sql": "SELECT 1 AS x", "ok": true, "error": null, "rows": 1, "truncated": false, "elapsed_ms": 5435}
+{"ts": 1797323282.943012, "tool": "sql", "sql": "SELECT * FROM ec.public.members LIMIT 1", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 6027}
+{"ts": 1797323297.422781, "tool": "sql", "sql": "SELECT * FROM ec.public.ec_orders LIMIT 1", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 5556}
+{"ts": 1797323303.020899, "tool": "sql", "sql": "SELECT * FROM store.store_db.stores LIMIT 1", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 5173}
+{"ts": 1797323308.239207, "tool": "sql", "sql": "SELECT * FROM store.store_db.store_purchase_items LIMIT 1", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4882}

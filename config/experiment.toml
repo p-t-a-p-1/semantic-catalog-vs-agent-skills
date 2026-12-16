@@ -1,0 +1,39 @@
+# 本試行の固定条件。変更したら run_meta.json に記録される。
+[experiment]
+reference_date = "2026-06-30"          # 基準日（JST）
+timezone = "Asia/Tokyo"
+dataset_version = "ds1-seed20261130"   # 生成器版 + 乱数シード
+seed = 20261130
+trials_per_cell = 5
+question_order_seed = 7               # 質問×方式×試行の実行順シャッフル用
+
+[agent]
+runtime = "claude-code"
+# Bedrock 環境のため完全なモデルIDを固定する（エイリアスは使わない）
+model = "global.anthropic.claude-haiku-5-5"
+effort = "medium"
+max_turns_hint = 40
+timeout_seconds = 600
+max_budget_usd = 2.0
+# ユーザー設定・個人スキル・プラグインを読ませないため、試行ごとに空の CLAUDE_CONFIG_DIR を使う
+isolate_config_dir = true
+# isolate 時にユーザー設定 env から引き継ぐ変数（値は保存しない）
+provider_env_keys = [
+  "CLAUDE_CODE_USE_BEDROCK", "AWS_REGION", "AWS_PROFILE",
+  "ANTHROPIC_SMALL_FAST_MODEL_AWS_REGION", "ANTHROPIC_MODEL", "ANTHROPIC_SMALL_FAST_MODEL",
+  "ANTHROPIC_DEFAULT_SONNET_MODEL", "ANTHROPIC_DEFAULT_HAIKU_MODEL", "ANTHROPIC_DEFAULT_OPUS_MODEL",
+  "CLAUDE_CODE_MAX_OUTPUT_TOKENS", "MAX_THINKING_TOKENS", "ANTHROPIC_API_KEY",
+]
+
+[sql]
+time_limit_seconds = 30   # Labs query --time-limit-seconds
+max_rows = 200            # エージェントに返す最大行数（超過分は truncated=true）
+
+[labs]
+version = "2026.11.24"
+platform = "osx_arm64"
+jdk_major = 25
+plain_workspace = ".tools/workspaces/plain"       # A〜C 用（Physical Catalog のみ、Semantic Catalog は構築しない）
+semantic_workspace = ".tools/workspaces/semantic" # D・E 用
+plain_catalog = "semcat_plain"
+semantic_catalog = "semcat"

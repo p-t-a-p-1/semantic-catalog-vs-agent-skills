@@ -1,0 +1,1 @@
+entry_id,date,method,rule_version,activity,artifact,files_changed,lines_added,lines_removed,catalog_items_reviewed,catalog_items_corrected,human_minutes,agent_minutes,llm_calls,input_tokens,output_tokens,measured_by,notes

@@ -1,0 +1,4 @@
+method,n,correct,clarification_ok,incorrect,execution_failure,latency_median_s,input_tokens_median
+A,30,6,1,23,0,61.8,96430
+B,30,21,7,2,0,32.8,62055
+C,30,23,7,0,0,30.1,80724

@@ -1,0 +1,187 @@
+{
+ "run_id": "main-haiku-abc-v2",
+ "smoke": false,
+ "started_at": "2026-12-16T04:32:48.404591+00:00",
+ "model": "global.anthropic.claude-haiku-5-5",
+ "effort": "medium",
+ "claude_version": "2.1.348 (Claude Code)",
+ "labs_version": "scalardb-analytics-2026.11.24-osx_arm64",
+ "dataset_version": "ds1-seed20261130-bbaea1f18c12",
+ "rule_version": "v2",
+ "materials_manifest": {
+  "implementations/_shared/generated/schema.md": {
+   "lines": 112,
+   "sha256": "86ab546eab261f2b"
+  },
+  "implementations/b-prompt/generated/v1/knowledge_prompt.md": {
+   "lines": 72,
+   "sha256": "4fd4a7c5db6a01a0"
+  },
+  "implementations/c-agent-skills/generated/v1/.claude/skills/minato-retail-analytics/SKILL.md": {
+   "lines": 39,
+   "sha256": "f0027f7876dc1ce3"
+  },
+  "implementations/c-agent-skills/generated/v1/.claude/skills/minato-retail-analytics/references/definitions.md": {
+   "lines": 45,
+   "sha256": "930847691fd7008f"
+  },
+  "implementations/d-semantic-catalog/generated/v1/catalog-documents/glossary.md": {
+   "lines": 45,
+   "sha256": "633e0783bbad6272"
+  },
+  "implementations/e-skills-plus-catalog/generated/v1/.claude/skills/minato-retail-analytics/SKILL.md": {
+   "lines": 33,
+   "sha256": "8ecd46da5267afd0"
+  },
+  "implementations/b-prompt/generated/v2/knowledge_prompt.md": {
+   "lines": 72,
+   "sha256": "d4de5b1b923446a6"
+  },
+  "implementations/c-agent-skills/generated/v2/.claude/skills/minato-retail-analytics/SKILL.md": {
+   "lines": 39,
+   "sha256": "6842e7f933952b85"
+  },
+  "implementations/c-agent-skills/generated/v2/.claude/skills/minato-retail-analytics/references/definitions.md": {
+   "lines": 45,
+   "sha256": "b544f7c6227dc247"
+  },
+  "implementations/d-semantic-catalog/generated/v2/catalog-documents/glossary.md": {
+   "lines": 45,
+   "sha256": "985ba544727367d0"
+  },
+  "implementations/e-skills-plus-catalog/generated/v2/.claude/skills/minato-retail-analytics/SKILL.md": {
+   "lines": 33,
+   "sha256": "aa63d0d5e4936e3f"
+  },
+  "_v2_patch": {
+   "definitions_replaced": [
+    "R-RETURN",
+    "R-GOOD"
+   ],
+   "procedures_replaced": [
+    "P-RETURN"
+   ]
+  }
+ },
+ "builtin_tools": "Bash,Read,Glob,Grep,Skill",
+ "isolate_config_dir": true,
+ "sql_limits": {
+  "time_limit_seconds": 30,
+  "max_rows": 200
+ },
+ "order": [
+  "R06/A/1",
+  "N06/C/1",
+  "R03/C/1",
+  "N01/A/1",
+  "U04/C/1",
+  "R08/A/1",
+  "R04/A/1",
+  "R01/A/1",
+  "N08/A/1",
+  "X01/A/1",
+  "X04/A/1",
+  "R07/A/1",
+  "N01/B/1",
+  "U01/A/1",
+  "R05/C/1",
+  "Q01/A/1",
+  "N04/B/1",
+  "Q01/B/1",
+  "N06/B/1",
+  "U01/C/1",
+  "Q02/C/1",
+  "X05/A/1",
+  "R01/B/1",
+  "N08/B/1",
+  "N02/C/1",
+  "X02/B/1",
+  "X04/B/1",
+  "R08/C/1",
+  "X05/B/1",
+  "Q03/B/1",
+  "X03/C/1",
+  "R02/C/1",
+  "N07/C/1",
+  "Q04/C/1",
+  "R03/B/1",
+  "N05/B/1",
+  "N02/A/1",
+  "R07/C/1",
+  "Q04/B/1",
+  "X01/B/1",
+  "U02/A/1",
+  "N08/C/1",
+  "U02/B/1",
+  "R06/B/1",
+  "X02/A/1",
+  "R05/B/1",
+  "X06/A/1",
+  "Q02/B/1",
+  "R07/B/1",
+  "X04/C/1",
+  "U04/B/1",
+  "R05/A/1",
+  "X06/C/1",
+  "R04/B/1",
+  "U03/A/1",
+  "R01/C/1",
+  "N07/A/1",
+  "Q03/A/1",
+  "Q02/A/1",
+  "R04/C/1",
+  "N01/C/1",
+  "N05/C/1",
+  "X05/C/1",
+  "U03/B/1",
+  "U04/A/1",
+  "U03/C/1",
+  "R02/B/1",
+  "N06/A/1",
+  "U01/B/1",
+  "X03/A/1",
+  "Q04/A/1",
+  "R03/A/1",
+  "N03/C/1",
+  "X02/C/1",
+  "X03/B/1",
+  "N04/C/1",
+  "N02/B/1",
+  "R02/A/1",
+  "X06/B/1",
+  "N03/B/1",
+  "Q03/C/1",
+  "R08/B/1",
+  "N05/A/1",
+  "Q01/C/1",
+  "N04/A/1",
+  "N03/A/1",
+  "U02/C/1",
+  "X01/C/1",
+  "N07/B/1",
+  "R06/C/1"
+ ],
+ "method_conditions": {
+  "A": {
+   "dir": "a-schema-only",
+   "tools": "sql",
+   "knowledge": null,
+   "system_prompt_chars": 1138,
+   "allowed_bash": "Bash(sql:*)"
+  },
+  "B": {
+   "dir": "b-prompt",
+   "tools": "sql",
+   "knowledge": "prompt",
+   "system_prompt_chars": 7083,
+   "allowed_bash": "Bash(sql:*)"
+  },
+  "C": {
+   "dir": "c-agent-skills",
+   "tools": "sql",
+   "knowledge": "skill",
+   "system_prompt_chars": 1138,
+   "allowed_bash": "Bash(sql:*)"
+  }
+ }
+}

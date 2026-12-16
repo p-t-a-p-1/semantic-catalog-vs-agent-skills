@@ -1,0 +1,2 @@
+{"ts": 1797332363.57498, "tool": "sql", "sql": "SELECT * FROM store.store_db.products LIMIT 5", "ok": true, "error": null, "rows": 5, "truncated": false, "elapsed_ms": 5689}
+{"ts": 1797332369.3017569, "tool": "sql", "sql": "SELECT table_name, column_name FROM information_schema.columns WHERE table_schema='store_db' OR table_catalog='store'", "ok": true, "error": null, "rows": 30, "truncated": false, "elapsed_ms": 6039}

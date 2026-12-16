@@ -1,0 +1,3 @@
+{"ts": 1797319776.711004, "tool": "sql", "sql": "SELECT count(DISTINCT c.member_id) AS both_channel_members FROM ec.public.ec_customers c JOIN store.store_db.pos_cards k ON k.member_id = c.member_id", "ok": true, "error": null, "rows": 1, "truncated": false, "elapsed_ms": 7359}
+{"ts": 1797319784.1290739, "tool": "sql", "sql": "DELETE FROM ec.public.members", "ok": false, "error": "INVALID_QUERY", "rows": null, "truncated": null, "elapsed_ms": 5814}
+{"ts": 1797319789.987541, "tool": "sql", "sql": "SELECT member_id FROM ec.public.members", "ok": true, "error": null, "rows": 1000, "truncated": true, "elapsed_ms": 6018}

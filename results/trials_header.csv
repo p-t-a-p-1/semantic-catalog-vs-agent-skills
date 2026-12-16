@@ -1,0 +1,1 @@
+trial_id,question_id,method,model,dataset_version,rule_version,expected_answer,actual_answer,outcome,sql_success,rule_compliance,latency_ms,input_tokens,output_tokens,error_category,notes

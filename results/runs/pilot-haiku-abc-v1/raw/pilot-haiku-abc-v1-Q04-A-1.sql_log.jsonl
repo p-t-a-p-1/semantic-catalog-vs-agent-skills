@@ -1,0 +1,10 @@
+{"ts": 1797324096.352905, "tool": "sql", "sql": "SELECT COUNT(*) AS n FROM ec.public.ec_order_items", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4418}
+{"ts": 1797324100.812793, "tool": "sql", "sql": "SELECT COUNT(*) AS n FROM store.store_db.store_purchase_items", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4372}
+{"ts": 1797324106.5467489, "tool": "sql", "sql": "SELECT 1 AS x", "ok": true, "error": null, "rows": 1, "truncated": false, "elapsed_ms": 4126}
+{"ts": 1797324110.712113, "tool": "sql", "sql": "SELECT * FROM ec.public.members LIMIT 3", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4145}
+{"ts": 1797324118.005924, "tool": "sql", "sql": "SELECT * FROM \"ec.public.members\" LIMIT 3", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4378}
+{"ts": 1797324122.41593, "tool": "sql", "sql": "SELECT * FROM ec.public.members LIMIT 3", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4238}
+{"ts": 1797324126.690306, "tool": "sql", "sql": "SELECT * FROM ec.public.ec_orders LIMIT 1", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4322}
+{"ts": 1797324131.048602, "tool": "sql", "sql": "SELECT * FROM store.store_db.products LIMIT 1", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4275}
+{"ts": 1797324141.954429, "tool": "sql", "sql": "SELECT * FROM ec.public.members LIMIT 3", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 3946}
+{"ts": 1797324145.950818, "tool": "sql", "sql": "SELECT table_catalog, table_schema, table_name FROM information_schema.tables", "ok": true, "error": null, "rows": 0, "truncated": false, "elapsed_ms": 4555}

@@ -1,0 +1,5 @@
+{"ts": 1797322509.669167, "tool": "sql", "sql": "SELECT COUNT(*) AS n FROM ec.public.members", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4648}
+{"ts": 1797322517.355072, "tool": "sql", "sql": "SELECT COUNT(*) AS n FROM ec.public.members", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4894}
+{"ts": 1797322523.653682, "tool": "sql", "sql": "SELECT 1 AS x", "ok": true, "error": null, "rows": 1, "truncated": false, "elapsed_ms": 5612}
+{"ts": 1797322530.4097202, "tool": "sql", "sql": "SELECT COUNT(*) AS n FROM store.store_db.stores", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4131}
+{"ts": 1797322536.098319, "tool": "sql", "sql": "SELECT member_id, joined_on FROM ec.public.members LIMIT 1", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4398}

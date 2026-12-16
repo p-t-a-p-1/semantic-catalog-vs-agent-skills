@@ -1,0 +1,7 @@
+{"ts": 1797321245.5312362, "tool": "sql", "sql": "SELECT COUNT(*) AS member_count FROM ec.public.members WHERE joined_on <= DATE '2026-06-30' AND (withdrawn_on IS NULL OR withdrawn_on > DATE '2026-06-30')", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4532}
+{"ts": 1797321251.538249, "tool": "sql", "sql": "SELECT COUNT(*) AS n FROM ec.public.ec_customers", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 5523}
+{"ts": 1797321257.09979, "tool": "sql", "sql": "SELECT COUNT(*) AS n FROM ec.public.members", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4852}
+{"ts": 1797321263.303783, "tool": "sql", "sql": "SELECT 1 AS x", "ok": true, "error": null, "rows": 1, "truncated": false, "elapsed_ms": 4816}
+{"ts": 1797321268.1672802, "tool": "sql", "sql": "SELECT table_catalog, table_schema, table_name FROM information_schema.tables LIMIT 50", "ok": true, "error": null, "rows": 0, "truncated": false, "elapsed_ms": 4458}
+{"ts": 1797321274.88224, "tool": "sql", "sql": "SELECT COUNT(*) AS n FROM store.store_db.pos_cards", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4110}
+{"ts": 1797321279.0482671, "tool": "sql", "sql": "SELECT COUNT(*) AS n FROM ec.public.members", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4474}

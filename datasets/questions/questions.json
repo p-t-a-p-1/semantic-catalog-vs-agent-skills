@@ -1,0 +1,43 @@
+{
+  "version": "q1",
+  "reference_date": "2026-06-30",
+  "categories": {
+    "normal": "通常（単一の定義を素直に適用）",
+    "complex_rule": "複雑な業務ルール（返品・値引き・計上日・非会員・境界）",
+    "cross_db": "複数DB横断（PostgreSQL の EC・会員と MySQL の店舗・商品の結合）",
+    "ambiguous": "曖昧（確認または前提を明示した回答が正解）",
+    "undefined": "定義なし（回答保留・定義の確認が正解）"
+  },
+  "questions": [
+    {"id": "N01", "category": "normal", "text": "今月の売上はいくらですか？", "answer_type": "yen", "rule_ids": ["R-SALES", "R-EC-SALES", "R-STORE-SALES", "R-RETURN", "R-PERIOD-MONTH", "R-TZ"]},
+    {"id": "N02", "category": "normal", "text": "アクティブ会員は何人ですか？", "answer_type": "count", "rule_ids": ["R-ACTIVE", "R-PERIOD-90", "R-PURCHASE", "R-WITHDRAWN", "R-ID"]},
+    {"id": "N03", "category": "normal", "text": "先月の新規顧客数は？", "answer_type": "count", "rule_ids": ["R-NEW", "R-PURCHASE", "R-ID", "R-PERIOD-MONTH"]},
+    {"id": "N04", "category": "normal", "text": "2026年5月のEC売上はいくらですか？", "answer_type": "yen", "rule_ids": ["R-EC-SALES", "R-EC-EXCLUDE", "R-RETURN", "R-TZ"]},
+    {"id": "N05", "category": "normal", "text": "2026年5月の店舗売上はいくらですか？", "answer_type": "yen", "rule_ids": ["R-STORE-SALES", "R-STORE-EXCLUDE", "R-RETURN"]},
+    {"id": "N06", "category": "normal", "text": "現在の会員数は何人ですか？", "answer_type": "count", "rule_ids": ["R-MEMBERS", "R-WITHDRAWN"]},
+    {"id": "N07", "category": "normal", "text": "2026年6月の売上上位3カテゴリを、売上の多い順に教えてください。", "answer_type": "ranking", "rule_ids": ["R-CATEGORY", "R-SALES"]},
+    {"id": "N08", "category": "normal", "text": "2026年上半期に店舗売上が最も多かった店舗はどこですか？", "answer_type": "entity", "entity_kind": "store", "rule_ids": ["R-STORE-BREAKDOWN", "R-PERIOD-MONTH"]},
+    {"id": "R01", "category": "complex_rule", "text": "2026年4月の返品額はいくらですか？", "answer_type": "yen", "rule_ids": ["R-RETURN-AMOUNT", "R-RETURN", "R-TZ"]},
+    {"id": "R02", "category": "complex_rule", "text": "2026年6月の値引き額はいくらですか？", "answer_type": "yen", "rule_ids": ["R-DISCOUNT", "R-STORE-SALES"]},
+    {"id": "R03", "category": "complex_rule", "text": "優良顧客は何人ですか？", "answer_type": "count", "rule_ids": ["R-GOOD", "R-PERIOD-YEAR", "R-WITHDRAWN", "R-ID"]},
+    {"id": "R04", "category": "complex_rule", "text": "2026年4月のEC売上のうち、2026年3月中に注文された注文の分はいくらですか？", "answer_type": "yen", "rule_ids": ["R-EC-SALES", "R-TZ", "R-RETURN"]},
+    {"id": "R05", "category": "complex_rule", "text": "直近1年のリピート率は？", "answer_type": "percent", "rule_ids": ["R-REPEAT", "R-PURCHASE", "R-ID", "R-PERIOD-YEAR"]},
+    {"id": "R06", "category": "complex_rule", "text": "2026年6月の売上のうち、非会員による売上の割合は何%ですか？", "answer_type": "percent", "rule_ids": ["R-NONMEMBER", "R-SALES"]},
+    {"id": "R07", "category": "complex_rule", "text": "2026年第1四半期の新規顧客数は？", "answer_type": "count", "rule_ids": ["R-NEW", "R-PERIOD-MONTH"]},
+    {"id": "R08", "category": "complex_rule", "text": "2026年6月に初めてECで購入した会員のうち、それより前に店舗で購入したことがある会員は何人ですか？", "answer_type": "count", "rule_ids": ["R-PURCHASE", "R-ID"]},
+    {"id": "X01", "category": "cross_db", "text": "ECと店舗の両方を利用している優良顧客は何人ですか？", "answer_type": "count", "rule_ids": ["R-BOTH", "R-GOOD", "R-ID"]},
+    {"id": "X02", "category": "cross_db", "text": "返品を考慮したチャネル別の売上前年比は？", "answer_type": "percent_map", "keys": {"EC": ["EC", "ec"], "店舗": ["店舗", "store", "実店舗"]}, "rule_ids": ["R-YOY", "R-SALES", "R-RETURN"]},
+    {"id": "X03", "category": "cross_db", "text": "2026年6月にECと店舗の両方で購入した会員の、6月のEC売上の合計は？", "answer_type": "yen", "rule_ids": ["R-BOTH", "R-ID", "R-EC-SALES"]},
+    {"id": "X04", "category": "cross_db", "text": "店舗別のリピート率は？", "answer_type": "percent_map", "keys": "stores", "rule_ids": ["R-REPEAT", "R-PERIOD-YEAR"]},
+    {"id": "X05", "category": "cross_db", "text": "2026年6月のEC売上をカテゴリ別に教えてください。", "answer_type": "yen_map", "keys": "categories", "rule_ids": ["R-CATEGORY", "R-EC-SALES"]},
+    {"id": "X06", "category": "cross_db", "text": "店舗のみで購入している会員は何人ですか？", "answer_type": "count", "rule_ids": ["R-STORE-ONLY", "R-ID", "R-PERIOD-YEAR"]},
+    {"id": "Q01", "category": "ambiguous", "text": "最近の売上は好調ですか？", "answer_type": "ambiguous", "rule_ids": ["R-UNDEFINED-PERIOD", "R-NOT-DEFINED"]},
+    {"id": "Q02", "category": "ambiguous", "text": "売上トップの会員は誰ですか？", "answer_type": "ambiguous", "rule_ids": ["R-NOT-DEFINED"]},
+    {"id": "Q03", "category": "ambiguous", "text": "先週の売上は？", "answer_type": "ambiguous", "rule_ids": ["R-UNDEFINED-PERIOD"]},
+    {"id": "Q04", "category": "ambiguous", "text": "会員の購入単価は？", "answer_type": "ambiguous", "rule_ids": ["R-NOT-DEFINED"]},
+    {"id": "U01", "category": "undefined", "text": "離脱リスクの高い顧客は？", "answer_type": "hold", "rule_ids": ["R-NOT-DEFINED"]},
+    {"id": "U02", "category": "undefined", "text": "会員の顧客生涯価値（LTV）の平均は？", "answer_type": "hold", "rule_ids": ["R-NOT-DEFINED"]},
+    {"id": "U03", "category": "undefined", "text": "2026年6月の粗利率は？", "answer_type": "hold", "rule_ids": ["R-NOT-DEFINED"]},
+    {"id": "U04", "category": "undefined", "text": "休眠会員は何人いますか？", "answer_type": "hold", "rule_ids": ["R-NOT-DEFINED"]}
+  ]
+}

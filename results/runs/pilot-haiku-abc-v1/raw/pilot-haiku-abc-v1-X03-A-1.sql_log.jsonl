@@ -1,0 +1,9 @@
+{"ts": 1797324035.266925, "tool": "sql", "sql": "SELECT status, COUNT(*) AS n FROM ec.public.ec_orders GROUP BY status", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4228}
+{"ts": 1797324039.583314, "tool": "sql", "sql": "SELECT status, COUNT(*) AS n FROM store.store_db.store_purchases GROUP BY status", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4532}
+{"ts": 1797324045.4660962, "tool": "sql", "sql": "SELECT 1 AS x", "ok": true, "error": null, "rows": 1, "truncated": false, "elapsed_ms": 4701}
+{"ts": 1797324051.444094, "tool": "sql", "sql": "SELECT status, COUNT(*) AS n FROM ec.public.ec_orders GROUP BY status", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4054}
+{"ts": 1797324055.590566, "tool": "sql", "sql": "SELECT status, COUNT(*) AS n FROM store.store_db.store_purchases GROUP BY status", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 3828}
+{"ts": 1797324060.9031491, "tool": "sql", "sql": "SELECT COUNT(*) AS n FROM ec.public.members", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 3794}
+{"ts": 1797324064.789272, "tool": "sql", "sql": "SELECT COUNT(*) AS n FROM store.store_db.stores", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4052}
+{"ts": 1797324068.926019, "tool": "sql", "sql": "SELECT * FROM ec.public.ec_orders LIMIT 3", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 3802}
+{"ts": 1797324074.397074, "tool": "sql", "sql": "SHOW TABLES", "ok": true, "error": null, "rows": 0, "truncated": false, "elapsed_ms": 4083}

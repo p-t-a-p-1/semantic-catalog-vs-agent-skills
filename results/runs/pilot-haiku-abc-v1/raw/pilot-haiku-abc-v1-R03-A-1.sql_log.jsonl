@@ -1,0 +1,2 @@
+{"ts": 1797324167.4063401, "tool": "sql", "sql": "SELECT * FROM ec.public.members LIMIT 3", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 3932}
+{"ts": 1797324174.410198, "tool": "sql", "sql": "SELECT COUNT(*) AS n FROM ec.public.members", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 3932}

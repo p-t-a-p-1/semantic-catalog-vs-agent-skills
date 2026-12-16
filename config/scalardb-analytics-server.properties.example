@@ -1,0 +1,8 @@
+# 参考用テンプレート：商用の ScalarDB Analytics server（Spark 系）を「製品全体の比較」に加える場合だけ使う。
+# この検証の主経路（ScalarDB Analytics Labs, Apache-2.0）はライセンスキーを必要としない。
+# 使う場合は config/scalardb-analytics-server.local.properties にコピーする（*.local.properties は gitignore 済み）。
+# トライアルライセンス: https://scalardb.scalar-labs.com/ja-jp/docs/latest/scalar-licensing/trial/
+#   - 本番以外の評価用途に限る / ライセンス確認にインターネット接続が必要 / 有効期限 2027-01-30
+# キーをこのファイル・ドキュメント・結果に書かないこと。
+scalar.db.analytics.server.licensing.license_key=<ローカルファイルにだけ書く>
+scalar.db.analytics.server.licensing.license_check_cert_pem=<ローカルファイルにだけ書く>

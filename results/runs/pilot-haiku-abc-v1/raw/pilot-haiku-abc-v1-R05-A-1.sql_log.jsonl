@@ -1,0 +1,4 @@
+{"ts": 1797323082.337121, "tool": "sql", "sql": "SELECT COUNT(*) AS n, MIN(ordered_at_utc) AS mn, MAX(ordered_at_utc) AS mx, COUNT(DISTINCT status) AS st FROM ec.public.ec_orders", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4285}
+{"ts": 1797323086.673504, "tool": "sql", "sql": "SELECT status, COUNT(*) FROM ec.public.ec_orders GROUP BY status", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4296}
+{"ts": 1797323091.0093372, "tool": "sql", "sql": "SELECT COUNT(*) n, MIN(purchased_at) mn, MAX(purchased_at) mx FROM store.store_db.store_purchases", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4481}
+{"ts": 1797323095.535467, "tool": "sql", "sql": "SELECT status, COUNT(*) FROM store.store_db.store_purchases GROUP BY status", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4133}

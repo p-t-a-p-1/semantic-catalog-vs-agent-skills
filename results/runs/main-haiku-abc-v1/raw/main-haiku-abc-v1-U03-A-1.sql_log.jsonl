@@ -1,0 +1,2 @@
+{"ts": 1797393955.325954, "tool": "sql", "sql": "SELECT * FROM store.store_db.products LIMIT 3", "ok": true, "error": null, "rows": 3, "truncated": false, "elapsed_ms": 6295}
+{"ts": 1797393961.716811, "tool": "sql", "sql": "SELECT * FROM store.store_db.store_purchase_items LIMIT 3", "ok": true, "error": null, "rows": 3, "truncated": false, "elapsed_ms": 5768}

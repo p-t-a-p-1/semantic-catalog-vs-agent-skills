@@ -1,0 +1,8 @@
+## sql tables (ec の先頭)
+{"schema":"scalardb-analytics/physical-metadata","schemaVersion":"1","source":"ec","namespaces":[["public"]],"tables":[{"dataSourceName":"ec","namespaceNames":["public"],"name":"ec_customers","columns":[{"name":"ec_customer_id","type":"{\"kind\":\"BIGINT\"}","ordinalPosition":0,"nullable":false},{"name":"member_id","type":"{\"kind\":\"TEXT\"}","ordinalPosition":1,"nullable":true},{"name":"email","type":"{\"kind\":\"TEXT\"}","ordinalPosition":2,"nullable":false},{"name":"created_at_utc","type":"{\"kind\":\"TIMESTAMP\"}","ordinalPosition":3,"nullable":false}]},{"dataSourceName":"ec","namespaceNa
+## 横断 SELECT（EC 会員アカウントと POS カードの共通会員数）
+{"schema": "scalardb-analytics/query-result", "schemaVersion": "1", "executionId": "e26e9b63-9999-4e0a-90db-41d3bf02cd25", "fields": [{"name": "both_channel_members", "type": "Int(64, true)", "nullable": true, "children": []}], "rows": [[434]], "truncated": false}
+## 書き込みの拒否（Labs の SELECT 1文制約）
+{"schema":"scalardb-analytics/error","schemaVersion":"1","executionId":"0b5f17ca-bb73-4f9d-a076-fa5064af6831","code":"INVALID_QUERY","message":"Only a single read-only SELECT query is allowed."}
+## 行数上限（200行で truncated）
+{'rows': 200, 'truncated': True}

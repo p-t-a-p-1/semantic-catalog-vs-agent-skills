@@ -1,0 +1,6 @@
+{"ts": 1797321076.5601652, "tool": "sql", "sql": "SELECT status, COUNT(*) n, MIN(ordered_at_utc) mn, MAX(ordered_at_utc) mx FROM ec.public.ec_orders GROUP BY status", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4806}
+{"ts": 1797321081.408538, "tool": "sql", "sql": "SELECT status, COUNT(*) n, MIN(purchased_at) mn, MAX(purchased_at) mx FROM store.store_db.store_purchases GROUP BY status", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4703}
+{"ts": 1797321087.4946508, "tool": "sql", "sql": "SELECT * FROM ec.public.ec_orders LIMIT 3", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 4713}
+{"ts": 1797321092.257759, "tool": "sql", "sql": "SELECT * FROM store.store_db.store_purchases LIMIT 3", "ok": false, "error": "EXECUTION_FAILED", "rows": null, "truncated": null, "elapsed_ms": 5022}
+{"ts": 1797321098.798625, "tool": "sql", "sql": "SELECT 1 AS x", "ok": true, "error": null, "rows": 1, "truncated": false, "elapsed_ms": 5298}
+{"ts": 1797321110.158895, "tool": "sql", "sql": "SELECT table_catalog, table_schema, table_name FROM information_schema.tables", "ok": true, "error": null, "rows": 0, "truncated": false, "elapsed_ms": 4353}

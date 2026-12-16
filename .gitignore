@@ -1,0 +1,17 @@
+# 秘密情報（ローカルのみ）
+.env
+*.local.properties
+*.local.json
+config/*.local.*
+
+# ダウンロードしたツール（Analytics Labs 配布物、JDK）とワークスペース
+.tools/
+
+# 生成物（決定的に再生成できる）
+datasets/generated/
+__pycache__/
+.venv/
+*.pyc
+
+# 試行ログは記事の根拠として公開する（export-public.sh でパスを置き換える）
+.DS_Store

@@ -1,0 +1,17 @@
+A {'correct': 1, 'incorrect': 3}
+B {'clarification_ok': 1, 'correct': 2}
+C {'incorrect': 1, 'correct': 2}
+D {'execution_failure': 1}
+E {'clarification_ok': 1}
+  sample-01                    N01 correct            
+  sample-02                    N04 incorrect          timezone
+  sample-03                    R03 incorrect          stale_definition
+  sample-04                    U01 clarification_ok   
+  sample-05                    U02 incorrect          invented_definition
+  sample-06                    Q03 correct            
+  sample-07                    Q01 clarification_ok   
+  sample-08                    N02 execution_failure  timeout
+  sample-09                    X02 correct            
+  sample-10                    N07 correct            
+  sample-11                    N08 correct            
+  sample-12                    N06 incorrect          unnecessary_clarification
