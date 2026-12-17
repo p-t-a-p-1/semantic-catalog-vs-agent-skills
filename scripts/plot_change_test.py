@@ -15,7 +15,7 @@ import matplotlib.pyplot as plt
 plt.rcParams["font.family"] = ["Hiragino Sans", "Hiragino Kaku Gothic Pro", "Noto Sans CJK JP", "IPAexGothic", "sans-serif"]  # Linux は Noto Sans CJK JP など
 ROOT = Path(__file__).resolve().parents[1]
 ap = argparse.ArgumentParser()
-ap.add_argument("--de", choices=["r2", "first", "both"], default="r2", help="D・E に使う run（既定 r2）")
+ap.add_argument("--de", choices=["r2", "first", "both"], default="first", help="D・E に使う run（既定 first。r2 は構築途中で中断したため未実行）")
 DE_MODE = ap.parse_args().de
 ABC = {"v1": "pilot-haiku-abc-v1-r2", "v2": "main-haiku-abc-v2"}
 DE = {"first": {"v1": "main-haiku-de-v1", "v2": "main-haiku-de-v2"},          # 初回の条件

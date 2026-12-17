@@ -125,7 +125,7 @@ if __name__ == "__main__":
     import argparse
     ap = argparse.ArgumentParser()
     ap.add_argument("versions", nargs="*", default=["v1", "v2"])
-    ap.add_argument("--de", choices=["r2", "first", "both"], default="r2", help="D・E に使う run（既定 r2）")
+    ap.add_argument("--de", choices=["r2", "first", "both"], default="first", help="D・E に使う run（既定 first。r2 は構築途中で中断したため未実行）")
     a = ap.parse_args()
     for v in a.versions:
         plot(v, a.de)
