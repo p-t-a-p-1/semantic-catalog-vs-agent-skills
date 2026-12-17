@@ -1,0 +1,9 @@
+{"ts": 1797428087.005208, "tool": "labs-read", "args": ["semantic", "knowledge", "--help"], "ok": false}
+{"ts": 1797428091.040583, "tool": "labs-read", "args": ["semantic", "read", "--recursive", "--unconfirmed"], "ok": true}
+{"ts": 1797428091.7362828, "tool": "labs-read", "args": ["semantic", "elements", "--term", "リピート率"], "ok": true}
+{"ts": 1797428092.3415308, "tool": "labs-read", "args": ["semantic", "elements", "--term", "リピート"], "ok": true}
+{"ts": 1797428092.95423, "tool": "labs-read", "args": ["semantic", "elements", "--term", "店舗"], "ok": true}
+{"ts": 1797428097.165519, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402"], "ok": true}
+{"ts": 1797428099.619861, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402", "--kind", "measure"], "ok": true}
+{"ts": 1797428100.1970172, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402", "--kind", "business-term"], "ok": true}
+{"ts": 1797428102.727435, "tool": "semantic-feedback", "args": ["--content", "「リピート率」の業務定義（分子・分母の会員または顧客の単位、リピートの判定条件、対象期間、店舗への帰属規則）が Catalog にない。店舗別リピート率の算出に必要。", "--context", "店舗別のリピート率は？"], "ok": true}

@@ -6,9 +6,14 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 source scripts/labs_env.sh
 MODE="${1:?plain|semantic}"; RULE="${2:-v1}"
+# tomllib は Python 3.11 以上。macOS 標準の python3（3.9）では動かないため uv の仮想環境を優先する
+PY=".venv/bin/python"; [[ -x "$PY" ]] || PY=python3
+cfg() { "$PY" -c 'import sys,tomllib;c=tomllib.load(open("config/experiment.toml","rb"));print(c[sys.argv[1]][sys.argv[2]])' "$1" "$2"; }
+# 2026-12-17（r2）：ワークスペース・カタログ名・登録する用語集・Generator のモデルを config/experiment.toml の [labs] から読む。
+# 初回の条件（.tools/workspaces/semantic、semcat、glossary.md、Haiku 5.5）は semantic_workspace_first などに残している。
 case "$MODE" in
-  plain)    WS=.tools/workspaces/plain;    CAT=semcat_plain ;;
-  semantic) WS=.tools/workspaces/semantic; CAT=semcat ;;
+  plain)    WS="$(cfg labs plain_workspace)";    CAT="$(cfg labs plain_catalog)" ;;
+  semantic) WS="$(cfg labs semantic_workspace)"; CAT="$(cfg labs semantic_catalog)" ;;
   *) echo "usage: $0 plain|semantic [v1|v2]"; exit 2 ;;
 esac
 L="$SEMCAT_LABS_BIN"
@@ -33,10 +38,10 @@ if [[ ! -f "$WS/workspace.json" ]]; then
     # 言語モデル：Bedrock 環境では claude アダプタ（claude- で始まるモデルIDのみ受け付け、
     # --setting-sources "" でユーザー設定の env を読まない）が使えないため command アダプタを使う。
     # tomllib は Python 3.11 以上。macOS 標準の python3（3.9）では動かないため uv の仮想環境を優先する
-    PY=".venv/bin/python"; [[ -x "$PY" ]] || PY=python3
-    MODEL="$("$PY" -c 'import tomllib;print(tomllib.load(open("config/experiment.toml","rb"))["agent"]["model"])')"
+    # 実際に呼ぶモデルは scripts/labs_llm_command.sh が [labs] generator_model から決める。ここには記録として同じ値を書く
+    MODEL="$(cfg labs generator_model)"
     jq --arg cmd "$PWD/scripts/labs_llm_command.sh" --arg model "$MODEL" '.semanticCatalog = {
-          "languageModel": {"adapter": "command", "command": $cmd, "model": $model, "timeoutSeconds": 300},
+          "languageModel": {"adapter": "command", "command": $cmd, "model": $model, "timeoutSeconds": 1200},
           "languages": ["ja"], "primaryLanguage": "ja",
           "modelInput": {"countStatistics": true, "valueSamples": true}
         }' "$WS/workspace.json" > "$WS/workspace.json.new" && mv "$WS/workspace.json.new" "$WS/workspace.json"
@@ -49,8 +54,10 @@ if [[ ! -f "$WS/workspace.json" ]]; then
 fi
 "$L" source list --workspace "$WS"
 if [[ "$MODE" == semantic ]]; then
-  DOC="implementations/d-semantic-catalog/generated/$RULE/catalog-documents/glossary.md"
+  DOC="implementations/d-semantic-catalog/generated/$RULE/catalog-documents/$(cfg labs catalog_document)"
+  # 用語集の input-resource はワークスペースごとに別（初回の semantic は従来の場所のまま）
   RES_FILE="$WS/../semantic-glossary-resource.txt"
+  [[ "$WS" == */semantic ]] || RES_FILE="$WS/../$(basename "$WS")-glossary-resource.txt"
   if [[ -f "$RES_FILE" ]]; then
     "$L" semantic document register --workspace "$WS" --resource "$(cat "$RES_FILE")" "$DOC"
   else

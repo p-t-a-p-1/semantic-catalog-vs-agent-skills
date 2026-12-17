@@ -1,0 +1,9 @@
+{"ts": 1797432074.704271, "tool": "labs-read", "args": ["semantic", "knowledge", "--help"], "ok": false}
+{"ts": 1797432077.2391949, "tool": "labs-read", "args": ["semantic", "elements", "--term=離脱"], "ok": true}
+{"ts": 1797432077.858735, "tool": "labs-read", "args": ["semantic", "elements", "--term=離脱リスク"], "ok": true}
+{"ts": 1797432078.462337, "tool": "labs-read", "args": ["semantic", "elements", "--term=顧客"], "ok": true}
+{"ts": 1797432081.0462232, "tool": "labs-read", "args": ["semantic", "elements"], "ok": true}
+{"ts": 1797432081.681977, "tool": "labs-read", "args": ["semantic", "elements", "--term=会員"], "ok": true}
+{"ts": 1797432082.305134, "tool": "labs-read", "args": ["semantic", "elements", "--term=アクティブ"], "ok": true}
+{"ts": 1797432085.6722171, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed", "--element=urn:scalardb:analytics:semcat:business-term:withdrawn-member"], "ok": true}
+{"ts": 1797432086.332479, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed", "--element=urn:scalardb:analytics:semcat:business-term:member-count"], "ok": true}

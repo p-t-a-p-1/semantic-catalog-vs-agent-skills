@@ -1,0 +1,7 @@
+{"ts": 1797433250.200732, "tool": "labs-read", "args": ["semantic", "knowledge", "--help"], "ok": false}
+{"ts": 1797433252.0648918, "tool": "labs-read", "args": ["semantic", "elements"], "ok": true}
+{"ts": 1797433255.476813, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed", "--element=urn:scalardb:analytics:semcat:business-term:ec-sales"], "ok": true}
+{"ts": 1797433256.136144, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed", "--element=urn:scalardb:analytics:semcat:business-term:store-sales"], "ok": true}
+{"ts": 1797433256.8295648, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed", "--element=urn:scalardb:analytics:semcat:dataset:store.store_db.products"], "ok": true}
+{"ts": 1797433257.509092, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed", "--element=urn:scalardb:analytics:semcat:measure:member-count"], "ok": true}
+{"ts": 1797433266.4197161, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed", "--element=urn:scalardb:analytics:semcat:concept:product"], "ok": true}

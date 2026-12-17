@@ -1,0 +1,6 @@
+method,run,n,correct,clarification_ok,incorrect,execution_failure,latency_median_s,input_tokens_median,output_tokens_median
+A,pilot-haiku-abc-v1-r2,30,5,1,24,0,71.9,90702,4599
+B,pilot-haiku-abc-v1-r2,30,22,7,1,0,36.6,62507,3375
+C,pilot-haiku-abc-v1-r2,30,21,7,2,0,34.7,86713,4144
+D,main-haiku-de-v1,30,5,5,20,0,49.6,260979,6464
+E,main-haiku-de-v1,30,4,8,18,0,29.1,225104,3361

@@ -1,0 +1,7 @@
+{"ts": 1797428693.541593, "tool": "labs-read", "args": ["semantic", "read", "--recursive", "--unconfirmed"], "ok": true}
+{"ts": 1797428695.775479, "tool": "labs-read", "args": ["semantic", "elements", "--term", "売上"], "ok": true}
+{"ts": 1797428696.359941, "tool": "labs-read", "args": ["semantic", "elements", "--kind", "dimension"], "ok": true}
+{"ts": 1797428700.052781, "tool": "labs-read", "args": ["semantic", "elements", "--kind", "measure"], "ok": true}
+{"ts": 1797428703.023037, "tool": "labs-read", "args": ["semantic", "elements", "--kind", "concept"], "ok": true}
+{"ts": 1797428703.5929291, "tool": "labs-read", "args": ["semantic", "elements", "--kind", "dataset"], "ok": true}
+{"ts": 1797428707.337468, "tool": "semantic-feedback", "args": ["--content", "「売上」の業務定義（Measure）がカタログにない。売上の対象（EC・店舗の両方か）、税込/税抜、返品・値引きの扱い、対象となる注文・購入の状態が分からないため、「先週の売上」を集計できない。", "--context", "質問: 先週の売上は？（基準日 2026-06-30 JST）"], "ok": true}

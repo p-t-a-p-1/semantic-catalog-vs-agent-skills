@@ -1,0 +1,13 @@
+{"ts": 1797428868.1405282, "tool": "labs-read", "args": ["semantic", "knowledge"], "ok": false}
+{"ts": 1797428868.7409139, "tool": "labs-read", "args": ["semantic", "elements"], "ok": true}
+{"ts": 1797428870.997183, "tool": "labs-read", "args": ["semantic", "knowledge", "--help"], "ok": false}
+{"ts": 1797428871.326779, "tool": "labs-read", "args": ["semantic", "read", "--help"], "ok": false}
+{"ts": 1797428873.752052, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:ec-sales"], "ok": true}
+{"ts": 1797428874.433677, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:store-sales"], "ok": true}
+{"ts": 1797428875.09203, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:measure:member-count"], "ok": true}
+{"ts": 1797428875.765318, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:dataset:store.store_db.products"], "ok": true}
+{"ts": 1797428876.446966, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:dataset:ec.public.ec_order_items"], "ok": true}
+{"ts": 1797428881.7719722, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:ec-sales"], "ok": true}
+{"ts": 1797428882.466036, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:store-sales"], "ok": true}
+{"ts": 1797428883.178627, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:dataset:store.store_db.products"], "ok": true}
+{"ts": 1797428883.854194, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:dataset:store.store_db.store_purchase_items"], "ok": true}

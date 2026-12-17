@@ -6,9 +6,9 @@
 
 | # | 内容 | 状態 | 残っている手順 |
 |---|---|---|---|
-| O1 | D・E の Semantic Catalog の構築とレビュー | 未実施（`docs/feasibility.md` ブロッカー B1） | `scripts/labs_setup.sh semantic v1` → Claude Code で `/scalardb-analytics:build`（人がレビューに答える）→ `scripts/catalog_snapshot.py --label after-build-v1` → 工数を `results/effort_log.csv` に記録 |
+| O1 | D・E の Semantic Catalog の構築とレビュー | 2026-12-16 に実施。レビューは人ではなく Claude が owner 代行で行った（P3） | 人のレビューで作り直す場合は同じ手順（`labs_setup.sh semantic v1` → `semantic build` → review/present/answer → `catalog_snapshot.py --label after-build-v1` → `effort_log.csv`） |
 | O2 | 本試行（30問×5方式×5試行＝750件） | 未実施。スモークの `claude -p` は3回まで | README の「本試行」 |
-| O3 | 変更試験（v2） | 知識の生成と正解まで用意済み。試行は未実施 | v1 の本試行の後、`scripts/labs_setup.sh semantic v2`（用語集を新しい版として登録）→ 再レビュー → `run_trials.py --rule-version v2` |
+| O3 | 変更試験（v2） | A・B・C は `main-haiku-abc-v2`、D・E は `main-haiku-de-v2`（AI 代行レビュー、各1試行）で実施 | v1 の本試行の後、`scripts/labs_setup.sh semantic v2`（用語集を新しい版として登録）→ 再レビュー → `run_trials.py --rule-version v2` |
 | O4 | 新データソースの追加試験 | 設計だけ（`docs/requirements.md` 6.2） | ポイント DB の生成、定義の追加、質問の追加 |
 | O5 | 正解の人による確認 | `human_verified: false` | 担当者が `evaluation/ground_truth/*.json` を確認し、`human_verified_by` を記録する |
 | O6 | 製品全体の経路（プラグインの `/scalardb-analytics:ask`、feedback を書き込む） | 未実施 | 主比較とは別の run として行い、試行の独立性が崩れることを明記する |
@@ -51,5 +51,12 @@
 |---|---|---|
 | P1 | Analytics Labs のカタログ（登録ソースと Semantic Catalog）は、PostgreSQL コンテナ内の `labs_catalog` に保存される。compose は名前付きボリュームを使っていないため、`docker compose down` のあと `up` するとカタログが消える。ただし `workspace.json` は残る。そのため 90件の試験運転 `pilot-haiku-abc-v1` が、すべて `EXECUTION_FAILED` で無効になった | `labs_setup.sh` で、カタログが失われた plain ワークスペースを作り直すようにした。`run_trials.py` には preflight を追加した。結果は `results/runs/pilot-haiku-abc-v1/INVALID.md` |
 | P2 | D・E では、人がレビューした Semantic Catalog も P1 と同じ理由で消える | 対処済み（2026-12-16）。PostgreSQL と MySQL のデータを名前付きボリューム（`ec-pg-data`、`store-mysql-data`）に保存するようにした。`docker compose down` では消えない。`down -v` はカタログも初期化するので、D・E の構築後には使わない |
-| P3 | D・E（Semantic Catalog）の構築とレビューは、2026-12-16 の本試行までに行えなかった。ワークスペースの作成、ソースの登録、用語集 v1 の登録までは済んでいる（スナップショット `before-build-v1`）。`/scalardb-analytics:build` は未実行 | 本試行と変更試験は A・B・C だけで行う（`main-haiku-abc-v1`、`main-haiku-abc-v2`）。記事では、D・E は未検証と明記する。ScalarDB Analytics Labs の機能を説明するのは公式資料の範囲にとどめ、効果は主張しない。構築とレビューが済めば、同じ手順で D・E を追加できる |
+| P3 | D・E（Semantic Catalog）の構築とレビューは、2026-12-15 の時点では行えなかった | 2026-12-16 に実施。著者の許可のもと、Claude が semantics owner を代行してレビューした（判断の根拠は `docs/business-manual.md` だけ。正解・参照解・サンプル・試行結果は読んでいない）。記録は `results/catalog_review_log_v1.md`・`_v2.md`、工数は `results/effort_log.csv`（`claude（owner代行）`）。試行は `main-haiku-de-v1`・`main-haiku-de-v2`（各1試行）。A・B・C v1 は 12-15、D・E は 12-16 の実行。結果は `results/de_summary.md`。人がレビューした Catalog の結果ではないことを記事に明記する |
 
+| P4 | Labs の `command` アダプタ経由の Haiku 5.5 は、コードフェンス付きや括弧の余った JSON、指定と違う形の JSON を返すことがあり、構築タスクが失敗した | `scripts/labs_llm_command.sh` にフェンス除去・再試行（最大4回）・`scripts/labs_llm_json_repair.py`（余分な括弧の除去と形の検査。最後の試行では形の合わない述語を捨てる）を入れた。捨てた述語は欠落として Catalog に残る |
+| P5 | policy-evaluation タスク3件（349・355・357）は、プロンプトが約104万トークンで 1M の上限を超え、失敗のまま残った | モデルや条件を変えないと解消できないため、そのままにした。該当候補は未確定のまま |
+| P6 | 修正（correction）13件のうち9件は、correction-interpretation が文面を解釈できず（"wording gave neither…" など）改訂候補にならなかった | 製品・モデル側の制約として記録（`catalog_review_log_v1.md`）。v1 Catalog は確定 514、中核述語の欠落 266、Measure は `member-count` の1件だけ |
+| P7 | 用語集 v2 を登録しても、既存の Fact は自動で再評価されなかった | owner 代行として古い Fact を探し、`semantic feedback --purpose constructing-the-catalog --related-fact` で3件の再検討を依頼し、改訂候補3件に同意した（`catalog_review_log_v2.md`） |
+| P8 | D・E のガード（`scripts/agent_tools/labs_guard.py`）は `query --sql=…` 形式を受け付けず、引数なしの `query` は閉じない標準入力を待って約20分止まった | `--sql`/`--sql=`/`--file`/`--stdin` に対応し、標準入力はデータがあるときだけ読むよう修正。修正前の部分実行は破棄した（`/tmp/semcat-build/aborted/`、結果には含めない） |
+| P9 | 長時間の試行中に Mac がスリープし、ストリームの途中切断とタイムアウト超えが起きた | 試行を `caffeinate -i -s -m` 下で最初からやり直した。破棄した部分実行は結果に含めない |
+| P10 | D・E は `--allowedTools "Bash(scalardb-analytics:*)"` と `dontAsk` で動くため、パイプ・リダイレクト・`cd &&`・`for` を含む Bash は拒否される。v1 では Bash 567 回のうち 85 回（15%）が拒否され、60試行中 55 試行で1回以上起きた（A・B・C v1 は 386 回中 4 回）。拒否後に回答を諦めた試行もある | A・B・C と同じ権限設計なので条件は変えていない。D・E は複合コマンドで Catalog を読もうとするぶん不利に働く。記事では条件差として書く |

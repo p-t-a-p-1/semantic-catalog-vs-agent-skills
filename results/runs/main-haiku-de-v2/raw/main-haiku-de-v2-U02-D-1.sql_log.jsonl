@@ -1,0 +1,12 @@
+{"ts": 1797433706.441735, "tool": "labs-read", "args": ["semantic", "knowledge"], "ok": false}
+{"ts": 1797433708.5835059, "tool": "labs-read", "args": ["semantic", "elements"], "ok": true}
+{"ts": 1797433708.906542, "tool": "labs-read", "args": ["semantic", "read", "--help"], "ok": false}
+{"ts": 1797433713.4354088, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:measure:member-count"], "ok": true}
+{"ts": 1797433716.327134, "tool": "labs-read", "args": ["semantic", "elements", "--element=urn:scalardb:analytics:semcat:business-term:member-count"], "ok": false}
+{"ts": 1797433717.219142, "tool": "labs-read", "args": ["semantic", "read", "--recursive", "--table=members", "--source=ec", "--namespace=public"], "ok": true}
+{"ts": 1797433719.6947389, "tool": "labs-read", "args": ["semantic", "elements", "--term=LTV"], "ok": true}
+{"ts": 1797433720.298634, "tool": "labs-read", "args": ["semantic", "elements", "--term=顧客生涯価値"], "ok": true}
+{"ts": 1797433720.8620958, "tool": "labs-read", "args": ["semantic", "elements", "--kind=MEASURE"], "ok": true}
+{"ts": 1797433721.425389, "tool": "labs-read", "args": ["semantic", "elements", "--kind=BUSINESS_TERM"], "ok": true}
+{"ts": 1797433726.083502, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:dimension:good-customer"], "ok": true}
+{"ts": 1797433726.737566, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:ec-sales"], "ok": true}

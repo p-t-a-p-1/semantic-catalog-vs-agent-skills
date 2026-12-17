@@ -1,0 +1,11 @@
+{"ts": 1797427943.138129, "tool": "labs-read", "args": ["semantic", "elements"], "ok": true}
+{"ts": 1797427943.505273, "tool": "labs-read", "args": ["semantic", "knowledge"], "ok": false}
+{"ts": 1797427945.62594, "tool": "labs-read", "args": ["semantic", "read", "--element", "urn:scalardb:analytics:semcat:business-term:store-sales"], "ok": false}
+{"ts": 1797427945.9713988, "tool": "labs-read", "args": ["semantic", "read", "--element", "urn:scalardb:analytics:semcat:calendar"], "ok": false}
+{"ts": 1797427946.296939, "tool": "labs-read", "args": ["semantic", "read", "--element", "urn:scalardb:analytics:semcat:dimension:calendar"], "ok": false}
+{"ts": 1797427946.625319, "tool": "labs-read", "args": ["semantic", "read", "--element", "urn:scalardb:analytics:semcat:concept:store-purchase"], "ok": false}
+{"ts": 1797427949.047276, "tool": "labs-read", "args": ["semantic", "read"], "ok": true}
+{"ts": 1797427949.382396, "tool": "labs-read", "args": ["semantic", "knowledge", "--help"], "ok": false}
+{"ts": 1797427949.708351, "tool": "labs-read", "args": ["semantic", "fact", "--help"], "ok": false}
+{"ts": 1797427961.05409, "tool": "labs-read", "args": ["query", "SELECT SUM(i.amount_incl_tax) AS store_sales_jpy, COUNT(DISTINCT p.purchase_id) AS purchases FROM store.store_db.store_purchases p JOIN store.store_db.store_purchase_items i ON i.purchase_id = p.purchase_id WHERE p.status = 'completed' AND p.purchased_at >= TIMESTAMP '2026-05-01 00:00:00' AND p.purchased_at < TIMESTAMP '2026-06-01 00:00:00'"], "ok": false, "note": "query without SQL"}
+{"ts": 1797427962.889219, "tool": "scalardb-analytics", "sql": "SELECT SUM(i.amount_incl_tax) AS store_sales_jpy, COUNT(DISTINCT p.purchase_id) AS purchases FROM store.store_db.store_purchases p JOIN store.store_db.store_purchase_items i ON i.purchase_id = p.purchase_id WHERE p.status = 'completed' AND p.purchased_at >= TIMESTAMP '2026-05-01 00:00:00' AND p.purchased_at < TIMESTAMP '2026-06-01 00:00:00'", "ok": true, "error": null, "rows": 1, "truncated": false, "elapsed_ms": 5411}

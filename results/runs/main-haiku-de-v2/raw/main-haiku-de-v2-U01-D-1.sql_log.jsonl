@@ -1,0 +1,14 @@
+{"ts": 1797434417.503077, "tool": "labs-read", "args": ["metadata", "list"], "ok": false}
+{"ts": 1797434417.864971, "tool": "labs-read", "args": ["semantic", "knowledge"], "ok": false}
+{"ts": 1797434419.876338, "tool": "labs-read", "args": ["semantic", "read", "--help"], "ok": false}
+{"ts": 1797434420.1996832, "tool": "labs-read", "args": ["semantic", "elements", "--help"], "ok": false}
+{"ts": 1797434420.524899, "tool": "labs-read", "args": ["semantic", "knowledge", "--help"], "ok": false}
+{"ts": 1797434421.149728, "tool": "labs-read", "args": ["semantic", "elements"], "ok": true}
+{"ts": 1797434424.7382112, "tool": "labs-read", "args": ["semantic", "elements", "--term=離脱"], "ok": true}
+{"ts": 1797434425.306017, "tool": "labs-read", "args": ["semantic", "elements", "--kind=MEASURE"], "ok": true}
+{"ts": 1797434425.9681091, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:withdrawn-member"], "ok": true}
+{"ts": 1797434426.716776, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:dimension:good-customer"], "ok": true}
+{"ts": 1797434427.3658812, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:non-member"], "ok": true}
+{"ts": 1797434428.0270011, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:measure:member-count"], "ok": true}
+{"ts": 1797434433.546763, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:dimension:good-customer"], "ok": true}
+{"ts": 1797434434.266259, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:withdrawn-member"], "ok": true}

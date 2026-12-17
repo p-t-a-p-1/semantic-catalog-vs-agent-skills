@@ -1,0 +1,12 @@
+{"ts": 1797428716.1571012, "tool": "labs-read", "args": ["semantic", "knowledge", "--help"], "ok": false}
+{"ts": 1797428716.502083, "tool": "labs-read", "args": ["semantic", "read", "--help"], "ok": false}
+{"ts": 1797428720.1608992, "tool": "labs-read", "args": ["semantic", "read", "--recursive", "--unconfirmed"], "ok": true}
+{"ts": 1797428720.856328, "tool": "labs-read", "args": ["semantic", "elements", "--term", "返品額"], "ok": true}
+{"ts": 1797428721.475609, "tool": "labs-read", "args": ["semantic", "elements", "--term", "返品"], "ok": true}
+{"ts": 1797428722.0908248, "tool": "labs-read", "args": ["semantic", "elements", "--term", "返品額", "--language", "ja"], "ok": true}
+{"ts": 1797428724.484017, "tool": "labs-read", "args": ["semantic", "elements", "--kind", "measure"], "ok": true}
+{"ts": 1797428725.04394, "tool": "labs-read", "args": ["semantic", "elements", "--kind", "business-term"], "ok": true}
+{"ts": 1797428725.60737, "tool": "labs-read", "args": ["semantic", "elements", "--kind", "concept"], "ok": true}
+{"ts": 1797428730.6222231, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:concept:ec-return"], "ok": true}
+{"ts": 1797428731.287401, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:concept:store-return"], "ok": true}
+{"ts": 1797428736.905513, "tool": "semantic-feedback", "args": ["--content", "「返品額」の指標（Measure）が Catalog に定義されていない。概念レベルの記述（ec-return / store-return）では、EC の返品額は税抜、店舗の返品額は税込で、返品日の期間の売上から控除すると書かれているが、集計規則・基準日時の列・税の扱いを統一する指標定義がないため、2026年4月の返品額を算出できない。", "--context", "質問: 2026年4月の返品額はいくらですか？（基準日 2026-06-30）"], "ok": true}

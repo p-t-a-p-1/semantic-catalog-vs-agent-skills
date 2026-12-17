@@ -1,0 +1,18 @@
+{"ts": 1797433849.350368, "tool": "labs-read", "args": ["semantic", "knowledge"], "ok": false}
+{"ts": 1797433849.924354, "tool": "labs-read", "args": ["semantic", "elements"], "ok": true}
+{"ts": 1797433853.507061, "tool": "labs-read", "args": ["semantic", "read", "--element", "urn:scalardb:analytics:semcat:business-term:member-count"], "ok": false}
+{"ts": 1797433855.709467, "tool": "labs-read", "args": ["semantic", "read", "--recursive", "--source=ec", "--namespace=public", "--table=members"], "ok": true}
+{"ts": 1797433857.035121, "tool": "labs-read", "args": ["semantic", "read", "--recursive"], "ok": true}
+{"ts": 1797433859.752486, "tool": "labs-read", "args": ["semantic", "knowledge", "--help"], "ok": false}
+{"ts": 1797433860.1198988, "tool": "labs-read", "args": ["semantic", "elements", "--help"], "ok": false}
+{"ts": 1797433862.0664089, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:measure:member-count"], "ok": true}
+{"ts": 1797433862.775722, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:member-count"], "ok": true}
+{"ts": 1797433863.450331, "tool": "labs-read", "args": ["semantic", "elements", "--term=アクティブ会員"], "ok": true}
+{"ts": 1797433866.6615958, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:withdrawn-member"], "ok": true}
+{"ts": 1797433867.457697, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:dimension:good-customer"], "ok": true}
+{"ts": 1797433868.1646662, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:member-count"], "ok": true}
+{"ts": 1797433868.833956, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:non-member"], "ok": true}
+{"ts": 1797433874.4505222, "tool": "labs-read", "args": ["semantic", "elements", "--term=アクティブ"], "ok": true}
+{"ts": 1797433875.105361, "tool": "labs-read", "args": ["semantic", "elements", "--term=会員数"], "ok": true}
+{"ts": 1797433880.24075, "tool": "labs-read", "args": ["query", "SELECT COUNT(DISTINCT member_id) AS member_count FROM ec.public.members WHERE joined_on <= DATE '2026-06-30' AND (withdrawn_on IS NULL OR withdrawn_on > DATE '2026-06-30')"], "ok": false, "note": "query without SQL"}
+{"ts": 1797433881.685643, "tool": "scalardb-analytics", "sql": "SELECT COUNT(DISTINCT member_id) AS member_count FROM ec.public.members WHERE joined_on <= DATE '2026-06-30' AND (withdrawn_on IS NULL OR withdrawn_on > DATE '2026-06-30')", "ok": true, "error": null, "rows": 1, "truncated": false, "elapsed_ms": 5700}

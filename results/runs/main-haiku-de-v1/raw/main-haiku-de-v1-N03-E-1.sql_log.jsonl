@@ -1,0 +1,8 @@
+{"ts": 1797429559.423414, "tool": "labs-read", "args": ["semantic", "read", "--recursive", "--unconfirmed"], "ok": true}
+{"ts": 1797429561.577451, "tool": "labs-read", "args": ["semantic", "elements", "--term", "新規顧客"], "ok": true}
+{"ts": 1797429562.1847198, "tool": "labs-read", "args": ["semantic", "elements", "--term", "新規顧客数"], "ok": true}
+{"ts": 1797429566.0417979, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402", "--kind", "measure"], "ok": true}
+{"ts": 1797429566.645175, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402", "--term", "顧客"], "ok": true}
+{"ts": 1797429569.1035678, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402", "--kind", "concept"], "ok": true}
+{"ts": 1797429569.775946, "tool": "labs-read", "args": ["semantic", "knowledge", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:measure:member-count"], "ok": true}
+{"ts": 1797429573.278775, "tool": "semantic-feedback", "args": ["--content", "業務用語「新規顧客」（およびその指標）の定義がカタログにない。登録済みの指標は「会員数」(member-count) のみで、新規顧客数の集計規則（対象の基準日・入会日の扱い・EC アカウントと会員のどちらを数えるか）が分からない。", "--context", "先月（2026年5月）の新規顧客数は？ 基準日 2026-06-30"], "ok": true}

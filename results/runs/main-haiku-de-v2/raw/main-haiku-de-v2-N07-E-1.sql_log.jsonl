@@ -1,0 +1,18 @@
+{"ts": 1797433897.879553, "tool": "labs-read", "args": ["semantic", "elements", "--help"], "ok": false}
+{"ts": 1797433898.206795, "tool": "labs-read", "args": ["semantic", "knowledge", "--help"], "ok": false}
+{"ts": 1797433898.867775, "tool": "labs-read", "args": ["semantic", "elements", "--term", "売上"], "ok": true}
+{"ts": 1797433899.2269802, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed"], "ok": false}
+{"ts": 1797433903.695355, "tool": "labs-read", "args": ["semantic", "elements", "--kind=measure", "--snapshot=urn:scalardb:analytics:semcat:catalog-snapshot:411"], "ok": true}
+{"ts": 1797433905.6963341, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot=urn:scalardb:analytics:semcat:catalog-snapshot:411"], "ok": true}
+{"ts": 1797433906.4134002, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed", "--element=urn:scalardb:analytics:semcat:measure:member-count", "--snapshot=urn:scalardb:analytics:semcat:catalog-snapshot:411"], "ok": true}
+{"ts": 1797433909.469399, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed", "--element=urn:scalardb:analytics:semcat:business-term:ec-sales", "--snapshot=urn:scalardb:analytics:semcat:catalog-snapshot:411"], "ok": true}
+{"ts": 1797433910.168202, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed", "--element=urn:scalardb:analytics:semcat:business-term:store-sales", "--snapshot=urn:scalardb:analytics:semcat:catalog-snapshot:411"], "ok": true}
+{"ts": 1797433910.8959491, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed", "--element=urn:scalardb:analytics:semcat:dimension:calendar", "--snapshot=urn:scalardb:analytics:semcat:catalog-snapshot:411"], "ok": true}
+{"ts": 1797433916.822092, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed", "--element=urn:scalardb:analytics:semcat:business-term:ec-sales", "--snapshot=urn:scalardb:analytics:semcat:catalog-snapshot:411"], "ok": true}
+{"ts": 1797433917.532307, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed", "--element=urn:scalardb:analytics:semcat:business-term:store-sales", "--snapshot=urn:scalardb:analytics:semcat:catalog-snapshot:411"], "ok": true}
+{"ts": 1797433918.320713, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed", "--element=urn:scalardb:analytics:semcat:dimension:good-customer", "--snapshot=urn:scalardb:analytics:semcat:catalog-snapshot:411"], "ok": true}
+{"ts": 1797433923.284736, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:ec-sales", "--snapshot=urn:scalardb:analytics:semcat:catalog-snapshot:411"], "ok": true}
+{"ts": 1797433923.964305, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:store-sales", "--snapshot=urn:scalardb:analytics:semcat:catalog-snapshot:411"], "ok": true}
+{"ts": 1797433924.599038, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed", "--element=urn:scalardb:analytics:semcat:field:store.store_db.products.category", "--snapshot=urn:scalardb:analytics:semcat:catalog-snapshot:411"], "ok": true}
+{"ts": 1797433930.49169, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed", "--element=urn:scalardb:analytics:semcat:business-term:ec-sales", "--snapshot=urn:scalardb:analytics:semcat:catalog-snapshot:411"], "ok": true}
+{"ts": 1797433931.1432261, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed", "--element=urn:scalardb:analytics:semcat:measure:member-count", "--predicate=aggregation-rule", "--snapshot=urn:scalardb:analytics:semcat:catalog-snapshot:411"], "ok": true}

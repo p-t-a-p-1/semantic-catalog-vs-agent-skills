@@ -1,0 +1,10 @@
+{"ts": 1797471549.262528, "tool": "labs-read", "args": ["semantic", "knowledge", "--help"], "ok": false}
+{"ts": 1797471549.683166, "tool": "labs-read", "args": ["semantic", "elements", "--help"], "ok": false}
+{"ts": 1797471552.119446, "tool": "labs-read", "args": ["semantic", "elements", "--term=顧客生涯価値"], "ok": true}
+{"ts": 1797471552.903769, "tool": "labs-read", "args": ["semantic", "elements", "--term=LTV"], "ok": true}
+{"ts": 1797471553.543534, "tool": "labs-read", "args": ["semantic", "elements", "--kind=measure"], "ok": true}
+{"ts": 1797471558.92555, "tool": "labs-read", "args": ["semantic", "read", "--recursive", "--unconfirmed"], "ok": true}
+{"ts": 1797471559.89556, "tool": "labs-read", "args": ["semantic", "elements", "--kind=measure"], "ok": true}
+{"ts": 1797471560.748055, "tool": "labs-read", "args": ["semantic", "elements", "--kind=dimension"], "ok": true}
+{"ts": 1797471563.732182, "tool": "labs-read", "args": ["semantic", "knowledge", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:measure:member-count"], "ok": true}
+{"ts": 1797471566.138367, "tool": "semantic-feedback", "args": ["--content", "会員の顧客生涯価値（LTV）の定義（算出対象の金額、集計期間、会員単位の集計規則）が Catalog に無い。LTV を会員ごとの平均として算出するには、これらの定義が必要。", "--context", "会員の顧客生涯価値（LTV）の平均は？"], "ok": true}

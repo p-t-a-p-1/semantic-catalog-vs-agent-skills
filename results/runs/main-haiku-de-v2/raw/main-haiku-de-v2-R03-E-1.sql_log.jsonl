@@ -1,0 +1,6 @@
+{"ts": 1797432505.179616, "tool": "labs-read", "args": ["semantic", "knowledge", "--help"], "ok": false}
+{"ts": 1797432507.20199, "tool": "labs-read", "args": ["semantic", "elements", "--term=優良顧客"], "ok": true}
+{"ts": 1797432511.2807639, "tool": "labs-read", "args": ["semantic", "elements", "--term=優良"], "ok": true}
+{"ts": 1797432513.265953, "tool": "labs-read", "args": ["semantic", "elements", "--term=顧客"], "ok": true}
+{"ts": 1797432515.2133162, "tool": "labs-read", "args": ["semantic", "elements"], "ok": true}
+{"ts": 1797432518.067599, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed", "--element=urn:scalardb:analytics:semcat:business-term:member-count", "--snapshot=urn:scalardb:analytics:semcat:catalog-snapshot:411"], "ok": true}

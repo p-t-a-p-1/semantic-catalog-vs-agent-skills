@@ -1,0 +1,5 @@
+{"ts": 1797428673.993202, "tool": "labs-read", "args": ["semantic", "elements", "--help"], "ok": false}
+{"ts": 1797428674.3182669, "tool": "labs-read", "args": ["semantic", "knowledge", "--help"], "ok": false}
+{"ts": 1797428676.305278, "tool": "labs-read", "args": ["semantic", "elements", "--term", "粗利率"], "ok": true}
+{"ts": 1797428676.92549, "tool": "labs-read", "args": ["semantic", "elements", "--term", "粗利"], "ok": true}
+{"ts": 1797428677.49004, "tool": "labs-read", "args": ["semantic", "elements", "--kind=measure"], "ok": true}

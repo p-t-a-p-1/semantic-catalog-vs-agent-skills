@@ -1,0 +1,8 @@
+{"ts": 1797471040.674927, "tool": "labs-read", "args": ["semantic", "knowledge", "--help"], "ok": false}
+{"ts": 1797471041.0169978, "tool": "labs-read", "args": ["semantic", "read", "--help"], "ok": false}
+{"ts": 1797471046.5070899, "tool": "labs-read", "args": ["semantic", "elements", "--term=売上"], "ok": true}
+{"ts": 1797471048.8282502, "tool": "labs-read", "args": ["semantic", "elements", "--term=先週"], "ok": true}
+{"ts": 1797471049.780799, "tool": "labs-read", "args": ["semantic", "elements"], "ok": true}
+{"ts": 1797471052.807673, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed", "--element=urn:scalardb:analytics:semcat:business-term:ec-sales"], "ok": true}
+{"ts": 1797471053.802293, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed", "--element=urn:scalardb:analytics:semcat:business-term:store-sales"], "ok": true}
+{"ts": 1797471054.796735, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed", "--element=urn:scalardb:analytics:semcat:dimension:calendar"], "ok": true}

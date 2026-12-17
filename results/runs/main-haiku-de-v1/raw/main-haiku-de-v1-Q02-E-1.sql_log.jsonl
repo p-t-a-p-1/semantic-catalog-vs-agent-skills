@@ -1,0 +1,6 @@
+{"ts": 1797428198.684986, "tool": "labs-read", "args": ["semantic", "knowledge", "--help"], "ok": false}
+{"ts": 1797428200.839015, "tool": "labs-read", "args": ["semantic", "elements", "--help"], "ok": false}
+{"ts": 1797428201.459084, "tool": "labs-read", "args": ["semantic", "elements", "--term=売上"], "ok": true}
+{"ts": 1797428202.068765, "tool": "labs-read", "args": ["semantic", "elements", "--term=会員"], "ok": true}
+{"ts": 1797428204.268676, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot=urn:scalardb:analytics:semcat:catalog-snapshot:402"], "ok": true}
+{"ts": 1797428204.836225, "tool": "labs-read", "args": ["semantic", "elements", "--kind=measure", "--snapshot=urn:scalardb:analytics:semcat:catalog-snapshot:402"], "ok": true}

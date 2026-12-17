@@ -1,0 +1,14 @@
+{"ts": 1797433799.982398, "tool": "labs-read", "args": ["semantic", "knowledge", "--help"], "ok": false}
+{"ts": 1797433803.97409, "tool": "labs-read", "args": ["semantic", "read", "--recursive", "--unconfirmed"], "ok": true}
+{"ts": 1797433804.6616771, "tool": "labs-read", "args": ["semantic", "elements", "--term", "非会員"], "ok": true}
+{"ts": 1797433805.268066, "tool": "labs-read", "args": ["semantic", "elements", "--term", "売上"], "ok": true}
+{"ts": 1797433805.88898, "tool": "labs-read", "args": ["semantic", "elements", "--term", "会員"], "ok": true}
+{"ts": 1797433806.5018492, "tool": "labs-read", "args": ["semantic", "elements", "--term", "6月"], "ok": true}
+{"ts": 1797433811.031803, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--kind", "measure"], "ok": true}
+{"ts": 1797433811.6033669, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--kind", "business-term"], "ok": true}
+{"ts": 1797433815.1946151, "tool": "labs-read", "args": ["semantic", "knowledge", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:business-term:non-member"], "ok": true}
+{"ts": 1797433815.872243, "tool": "labs-read", "args": ["semantic", "knowledge", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:business-term:ec-sales"], "ok": true}
+{"ts": 1797433816.529106, "tool": "labs-read", "args": ["semantic", "knowledge", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:business-term:store-sales"], "ok": true}
+{"ts": 1797433822.234179, "tool": "labs-read", "args": ["semantic", "knowledge", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:business-term:ec-sales"], "ok": true}
+{"ts": 1797433822.883508, "tool": "labs-read", "args": ["semantic", "knowledge", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:business-term:non-member"], "ok": true}
+{"ts": 1797433823.545424, "tool": "labs-read", "args": ["semantic", "knowledge", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:business-term:store-sales"], "ok": true}

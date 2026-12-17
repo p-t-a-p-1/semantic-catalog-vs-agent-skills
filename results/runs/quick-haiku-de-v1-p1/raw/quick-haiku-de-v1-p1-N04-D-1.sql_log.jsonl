@@ -1,0 +1,23 @@
+{"ts": 1797472560.112133, "tool": "labs-read", "args": ["source", "list"], "ok": true}
+{"ts": 1797472560.666005, "tool": "labs-read", "args": ["metadata", "list"], "ok": false}
+{"ts": 1797472563.067882, "tool": "labs-read", "args": ["semantic", "elements"], "ok": true}
+{"ts": 1797472563.6893802, "tool": "labs-read", "args": ["semantic", "knowledge"], "ok": false}
+{"ts": 1797472566.54226, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:ec-sales"], "ok": true}
+{"ts": 1797472567.254804, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:dimension:calendar"], "ok": true}
+{"ts": 1797472567.97738, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:concept:ec-order"], "ok": true}
+{"ts": 1797472580.088923, "tool": "labs-read", "args": ["semantic", "knowledge", "--help"], "ok": false}
+{"ts": 1797472580.512501, "tool": "labs-read", "args": ["semantic", "fact", "--help"], "ok": false}
+{"ts": 1797472587.44894, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:concept:ec-order-item"], "ok": true}
+{"ts": 1797472588.454509, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:dimension:calendar"], "ok": true}
+{"ts": 1797472590.9346719, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:concept:ec-order-item"], "ok": true}
+{"ts": 1797472591.721653, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:dimension:calendar"], "ok": true}
+{"ts": 1797472599.6724951, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:concept:ec-order"], "ok": true}
+{"ts": 1797472600.496663, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:concept:ec-order-item"], "ok": true}
+{"ts": 1797472601.393774, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:concept:ec-shipment"], "ok": true}
+{"ts": 1797472602.184747, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:concept:ec-return"], "ok": true}
+{"ts": 1797472603.000818, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:ec-sales"], "ok": true}
+{"ts": 1797472608.2860339, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:concept:ec-return"], "ok": true}
+{"ts": 1797472609.09736, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:concept:ec-order-item", "--unconfirmed"], "ok": true}
+{"ts": 1797472615.515857, "tool": "labs-read", "args": ["query", "--help"], "ok": false, "note": "query without SQL"}
+{"ts": 1797472618.0601869, "tool": "scalardb-analytics", "sql": "\nWITH shipped AS (\n  SELECT o.order_id\n  FROM ec.public.ec_orders o\n  JOIN ec.public.shipments s ON s.order_id = o.order_id\n  WHERE o.status = 'shipped'\n    AND CAST(s.shipped_at_utc + INTERVAL 9 HOUR AS DATE) BETWEEN DATE '2026-05-01' AND DATE '2026-05-31'\n),\nitem_amt AS (\n  SELECT i.order_id, SUM(i.unit_price * i.quantity - i.line_discount) AS amt\n  FROM ec.public.ec_order_items i JOIN shipped USING (order_id)\n  GROUP BY i.order_id\n),\ncoupon AS (\n  SELECT c.order_id, c.discount_amount FROM ec.public.ec_order_coupons c JOIN shipped USING (order_id)\n)\nSELECT COUNT(*) AS orders,\n       SUM(a.amt) AS item_total,\n       SUM(COALESCE(c.discount_amount, 0)) AS coupon_total,\n       SUM(a.amt - COALESCE(c.discount_amount, 0)) AS ec_sales\nFROM item_amt a LEFT JOIN coupon c USING (order_id)\n", "ok": true, "error": null, "rows": 1, "truncated": false, "elapsed_ms": 6340}
+{"ts": 1797472624.5162282, "tool": "scalardb-analytics", "sql": "\nSELECT\n  SUM(CASE WHEN CAST(r.returned_at_utc + INTERVAL 9 HOUR AS DATE) BETWEEN DATE '2026-05-01' AND DATE '2026-05-31' THEN r.refund_amount ELSE 0 END) AS returns_by_return_date_may,\n  COUNT(*) AS returns_all_rows,\n  SUM(CASE WHEN CAST(s.shipped_at_utc + INTERVAL 9 HOUR AS DATE) BETWEEN DATE '2026-05-01' AND DATE '2026-05-31' THEN r.refund_amount ELSE 0 END) AS returns_for_may_shipments\nFROM ec.public.ec_returns r\nJOIN ec.public.ec_orders o ON o.order_id = r.order_id\nJOIN ec.public.shipments s ON s.order_id = o.order_id\nWHERE o.status = 'shipped'\n", "ok": true, "error": null, "rows": 1, "truncated": false, "elapsed_ms": 6013}

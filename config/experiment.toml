@@ -34,6 +34,19 @@ version = "2026.11.24"
 platform = "osx_arm64"   # 記録用（試行時の環境）。取得する配布物は scripts/fetch_labs.sh が uname から判定する
 jdk_major = 25
 plain_workspace = ".tools/workspaces/plain"       # A〜C 用（Physical Catalog のみ、Semantic Catalog は構築しない）
-semantic_workspace = ".tools/workspaces/semantic" # D・E 用
+# D・E 用。2026-12-17 の2回目の条件（r2）から新しいワークスペースに切り替えた。
+# 初回の条件（main-haiku-de-v1 / -v2）は .tools/workspaces/semantic・カタログ semcat（そのまま残している）。
+# 2026-12-17 の短縮版（quick）：拒否の修正だけを入れ、初回に作った Catalog（semantic）で D・E を再実行する。
+# r2 の Catalog（semantic-r2）は構築が途中（約2時間かかるため中断）。
+semantic_workspace = ".tools/workspaces/semantic"
+semantic_workspace_r2_incomplete = ".tools/workspaces/semantic-r2"
 plain_catalog = "semcat_plain"
-semantic_catalog = "semcat"
+semantic_catalog = "semcat_r2"
+semantic_workspace_first = ".tools/workspaces/semantic"
+semantic_catalog_first = "semcat"
+# Catalog に登録する用語集（implementations/d-semantic-catalog/generated/<v>/catalog-documents/ のファイル名）。
+# 初回は glossary.md（定義のみ）、r2 は glossary-r2.md（定義＋分析手順。B・C と同じ範囲）。
+catalog_document = "glossary-r2.md"
+# Catalog 構築時の Generator（scripts/labs_llm_command.sh が呼ぶモデル）。試行のエージェント（[agent] model）とは別。
+# 初回は [agent] model と同じ Haiku 5.5、r2 から Sonnet 5.5（構築時の道具の変更。試行のモデルは Haiku 5.5 のまま）。
+generator_model = "global.anthropic.claude-sonnet-5-5"

@@ -1,0 +1,4 @@
+{"ts": 1797432457.640958, "tool": "labs-read", "args": ["semantic", "elements", "--term", "休眠"], "ok": true}
+{"ts": 1797432457.999385, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed"], "ok": false}
+{"ts": 1797432459.999829, "tool": "labs-read", "args": ["semantic", "elements"], "ok": true}
+{"ts": 1797432460.601493, "tool": "labs-read", "args": ["semantic", "elements", "--term", "会員"], "ok": true}

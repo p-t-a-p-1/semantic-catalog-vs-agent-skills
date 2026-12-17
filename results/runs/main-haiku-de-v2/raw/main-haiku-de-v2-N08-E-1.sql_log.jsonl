@@ -1,0 +1,15 @@
+{"ts": 1797433640.173887, "tool": "labs-read", "args": ["semantic", "knowledge", "--help"], "ok": false}
+{"ts": 1797433640.499995, "tool": "labs-read", "args": ["semantic", "read", "--help"], "ok": false}
+{"ts": 1797433643.32448, "tool": "labs-read", "args": ["semantic", "elements", "--term=店舗売上"], "ok": true}
+{"ts": 1797433643.9327, "tool": "labs-read", "args": ["semantic", "elements", "--term=上半期"], "ok": true}
+{"ts": 1797433644.553695, "tool": "labs-read", "args": ["semantic", "elements", "--term=店舗"], "ok": true}
+{"ts": 1797433647.8442738, "tool": "labs-read", "args": ["semantic", "knowledge", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:business-term:store-sales"], "ok": true}
+{"ts": 1797433648.518469, "tool": "labs-read", "args": ["semantic", "knowledge", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:dataset:store.store_db.store_purchases"], "ok": true}
+{"ts": 1797433649.085721, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--kind", "measure"], "ok": true}
+{"ts": 1797433665.7762392, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--kind", "measure"], "ok": true}
+{"ts": 1797433666.342269, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--kind", "dimension"], "ok": true}
+{"ts": 1797433675.82164, "tool": "labs-read", "args": ["semantic", "read", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--unconfirmed", "--source", "store", "--namespace", "store_db", "--table", "store_purchase_items"], "ok": true}
+{"ts": 1797433685.446792, "tool": "labs-read", "args": ["semantic", "knowledge", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:dimension:calendar"], "ok": true}
+{"ts": 1797433689.1006541, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--parent", "urn:scalardb:analytics:semcat:dataset:store.store_db.store_purchase_items"], "ok": true}
+{"ts": 1797433692.966599, "tool": "labs-read", "args": ["semantic", "knowledge", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:field:store.store_db.store_purchase_items.amount_incl_tax"], "ok": true}
+{"ts": 1797433697.9114602, "tool": "semantic-feedback", "args": ["--content", "店舗売上の金額の集計規則が未定義です。用語 store-sales には存在と定義語（existence, referenced-element, written-form）のみがあり、対象購入（status='completed'、計上日は purchased_at）は確認できましたが、金額に使う列（store_purchase_items.amount_incl_tax と discount_incl_tax のどちらを使うか、値引きを差し引くか、税込か税抜か）の定義がありません。amount_incl_tax の meaning も未確認です。", "--context", "2026年上半期に店舗売上が最も多かった店舗は？（基準日 2026-06-30）"], "ok": true}

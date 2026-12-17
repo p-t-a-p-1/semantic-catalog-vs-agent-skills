@@ -1,0 +1,11 @@
+{"ts": 1797429046.822229, "tool": "labs-read", "args": ["semantic", "read", "--recursive", "--unconfirmed"], "ok": true}
+{"ts": 1797429047.484877, "tool": "labs-read", "args": ["semantic", "elements", "--term", "EC売上"], "ok": true}
+{"ts": 1797429048.097724, "tool": "labs-read", "args": ["semantic", "elements", "--term", "売上"], "ok": true}
+{"ts": 1797429050.5776472, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402", "--kind", "measure"], "ok": true}
+{"ts": 1797429051.14226, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402", "--kind", "business-term"], "ok": true}
+{"ts": 1797429055.266622, "tool": "labs-read", "args": ["semantic", "knowledge", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:business-term:ec-sales"], "ok": true}
+{"ts": 1797429059.353863, "tool": "labs-read", "args": ["semantic", "knowledge", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:business-term:ec-sales"], "ok": true}
+{"ts": 1797429065.090225, "tool": "labs-read", "args": ["semantic", "read", "--recursive", "--unconfirmed", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402"], "ok": true}
+{"ts": 1797429067.1438432, "tool": "labs-read", "args": ["semantic", "read", "--recursive", "--unconfirmed", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402"], "ok": true}
+{"ts": 1797429072.581672, "tool": "labs-read", "args": ["semantic", "read", "--recursive", "--unconfirmed", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402"], "ok": true}
+{"ts": 1797429078.9050372, "tool": "semantic-feedback", "args": ["--content", "EC売上の集計を定義する Measure（aggregation-rule、reference-time-field、filter）が Catalog にない。用語 ec-sales は対象注文（status='shipped' かつ shipments に出荷記録）のみを定義しており、計上日の列（注文日 ordered_at_utc か出荷日 shipped_at_utc か）、明細金額の計算式（単価×数量−明細値引き−クーポン値引き）、返品の扱い、税の扱い（unit_price は税抜、tax_rate の meaning が未定義）が確定していない。2026年5月のEC売上金額の算出に必要。", "--context", "質問: 2026年5月のEC売上はいくらですか（基準日 2026-06-30）", "--related-fact", "urn:scalardb:analytics:semcat:fact:business-term:ec-sales/existence/1"], "ok": true}

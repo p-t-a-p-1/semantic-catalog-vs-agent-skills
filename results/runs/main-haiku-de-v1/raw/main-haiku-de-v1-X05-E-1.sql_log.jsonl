@@ -1,0 +1,15 @@
+{"ts": 1797430259.4800608, "tool": "labs-read", "args": ["semantic", "elements", "--term", "カテゴリ"], "ok": true}
+{"ts": 1797430260.101269, "tool": "labs-read", "args": ["semantic", "elements", "--term", "EC売上"], "ok": true}
+{"ts": 1797430260.474237, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed"], "ok": false}
+{"ts": 1797430263.4906292, "tool": "labs-read", "args": ["semantic", "read", "--recursive", "--unconfirmed"], "ok": true}
+{"ts": 1797430266.2625659, "tool": "labs-read", "args": ["semantic", "elements", "--kind", "measure", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402"], "ok": true}
+{"ts": 1797430266.834101, "tool": "labs-read", "args": ["semantic", "elements", "--kind", "dimension", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402"], "ok": true}
+{"ts": 1797430269.762017, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402"], "ok": true}
+{"ts": 1797430270.42669, "tool": "labs-read", "args": ["semantic", "knowledge", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:measure:member-count"], "ok": true}
+{"ts": 1797430273.689179, "tool": "labs-read", "args": ["semantic", "knowledge", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:business-term:ec-sales"], "ok": true}
+{"ts": 1797430274.296434, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402", "--term", "EC売上"], "ok": true}
+{"ts": 1797430274.857524, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402", "--kind", "business-term"], "ok": true}
+{"ts": 1797430282.803453, "tool": "labs-read", "args": ["semantic", "knowledge", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:business-term:ec-sales"], "ok": true}
+{"ts": 1797430290.187062, "tool": "labs-read", "args": ["semantic", "knowledge", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:business-term:ec-sales", "--predicate", "definition"], "ok": true}
+{"ts": 1797430290.213595, "tool": "scalardb-analytics", "sql": "SELECT 1", "ok": true, "error": null, "rows": 1, "truncated": false, "elapsed_ms": 6696}
+{"ts": 1797430301.838363, "tool": "semantic-feedback", "args": ["--content", "EC売上（business-term:ec-sales）の集計規則が未定義です。用語集は対象注文（status='shipped' かつ shipments に出荷記録あり）のみ定義しており、売上金額（税込/税抜、値引き・クーポンの扱い）と計上日（どの時刻を月に割り当てるか）、およびそれに対応する Measure（base-dataset、aggregation-rule、reference-time-field）が Catalog に確定していません。2026年6月のEC売上をカテゴリ別に集計するために必要です。", "--context", "2026年6月のEC売上をカテゴリ別に教えてほしい"], "ok": true}

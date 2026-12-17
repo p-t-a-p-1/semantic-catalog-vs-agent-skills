@@ -1,0 +1,3 @@
+method,n,correct,clarification_ok,incorrect,execution_failure,latency_median_s,input_tokens_median
+D,30,7,4,19,0,49.1,307657
+E,30,1,8,21,0,34.3,261430

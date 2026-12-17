@@ -1,0 +1,10 @@
+{"ts": 1797427420.935422, "tool": "labs-read", "args": ["semantic", "read", "--recursive", "--unconfirmed"], "ok": true}
+{"ts": 1797427421.6041322, "tool": "labs-read", "args": ["semantic", "elements", "--term", "売上"], "ok": true}
+{"ts": 1797427423.988561, "tool": "labs-read", "args": ["semantic", "elements", "--kind", "measure", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402"], "ok": true}
+{"ts": 1797427424.558784, "tool": "labs-read", "args": ["semantic", "elements", "--kind", "dimension", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402"], "ok": true}
+{"ts": 1797427427.334017, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402", "--kind", "business-term"], "ok": true}
+{"ts": 1797427427.921165, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402", "--kind", "concept"], "ok": true}
+{"ts": 1797427428.533351, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402", "--term", "売上", "--language", "ja"], "ok": true}
+{"ts": 1797427431.614572, "tool": "labs-read", "args": ["semantic", "knowledge", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:business-term:ec-sales"], "ok": true}
+{"ts": 1797427432.2791522, "tool": "labs-read", "args": ["semantic", "knowledge", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:business-term:store-sales"], "ok": true}
+{"ts": 1797427436.645599, "tool": "semantic-feedback", "args": ["--content", "売上（EC売上・店舗売上の合計）を集計する Measure が Catalog にない。business-term:ec-sales と business-term:store-sales には対象・計上日の用語集定義があるが、Measure の base-dataset、aggregation-rule、filter、reference-time-field、default-time-granularity が未定義のため、『最近の売上』の金額を SQL で組めない。また『好調』の判断基準（前年同期比・前月比などの比較対象と閾値）と『最近』の期間が定義されていない。", "--context", "質問: 最近の売上は好調ですか？（基準日 2026-06-30）"], "ok": true}

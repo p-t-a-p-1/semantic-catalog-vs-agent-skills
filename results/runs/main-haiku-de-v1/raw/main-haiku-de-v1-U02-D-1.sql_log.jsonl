@@ -1,0 +1,9 @@
+{"ts": 1797429330.4677398, "tool": "labs-read", "args": ["semantic", "knowledge"], "ok": false}
+{"ts": 1797429332.584, "tool": "labs-read", "args": ["semantic", "elements"], "ok": true}
+{"ts": 1797429332.909801, "tool": "labs-read", "args": ["semantic", "read", "--element", "顧客生涯価値"], "ok": false}
+{"ts": 1797429333.240454, "tool": "labs-read", "args": ["semantic", "fact", "--help"], "ok": false}
+{"ts": 1797429336.4800708, "tool": "labs-read", "args": ["semantic", "read", "--recursive", "--unconfirmed"], "ok": true}
+{"ts": 1797429337.680927, "tool": "labs-read", "args": ["semantic", "read", "--unconfirmed"], "ok": true}
+{"ts": 1797429346.559406, "tool": "labs-read", "args": ["semantic", "read", "--recursive", "--unconfirmed"], "ok": true}
+{"ts": 1797429355.951641, "tool": "labs-read", "args": ["semantic", "knowledge", "--element", "urn:scalardb:analytics:semcat:measure:member-count"], "ok": true}
+{"ts": 1797429356.719146, "tool": "labs-read", "args": ["semantic", "knowledge", "--element", "urn:scalardb:analytics:semcat:dimension:good-customer"], "ok": true}

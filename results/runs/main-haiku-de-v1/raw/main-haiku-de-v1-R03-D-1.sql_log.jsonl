@@ -1,0 +1,9 @@
+{"ts": 1797430355.785905, "tool": "labs-read", "args": ["semantic", "knowledge"], "ok": false}
+{"ts": 1797430356.9325771, "tool": "labs-read", "args": ["semantic", "read"], "ok": true}
+{"ts": 1797430359.2267861, "tool": "labs-read", "args": ["semantic", "elements"], "ok": true}
+{"ts": 1797430359.631854, "tool": "labs-read", "args": ["semantic", "knowledge"], "ok": false}
+{"ts": 1797430360.202407, "tool": "labs-read", "args": ["semantic", "elements"], "ok": true}
+{"ts": 1797430372.645699, "tool": "labs-read", "args": ["semantic", "read"], "ok": true}
+{"ts": 1797430375.054589, "tool": "labs-read", "args": ["semantic", "elements"], "ok": true}
+{"ts": 1797430389.678095, "tool": "labs-read", "args": ["query", "SELECT COUNT(*) AS active_members FROM ec.public.members WHERE withdrawn_on IS NULL OR withdrawn_on > DATE '2026-06-30'"], "ok": false, "note": "query without SQL"}
+{"ts": 1797430391.221657, "tool": "scalardb-analytics", "sql": "SELECT COUNT(*) AS active_members FROM ec.public.members WHERE withdrawn_on IS NULL OR withdrawn_on > DATE '2026-06-30'", "ok": true, "error": null, "rows": 1, "truncated": false, "elapsed_ms": 5906}

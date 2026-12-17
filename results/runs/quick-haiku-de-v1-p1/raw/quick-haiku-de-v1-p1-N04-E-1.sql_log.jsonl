@@ -1,0 +1,21 @@
+{"ts": 1797471578.231283, "tool": "labs-read", "args": ["source", "list"], "ok": true}
+{"ts": 1797471578.779094, "tool": "labs-read", "args": ["metadata", "list"], "ok": false}
+{"ts": 1797471581.554566, "tool": "labs-read", "args": ["semantic", "elements", "--term", "売上"], "ok": true}
+{"ts": 1797471582.082751, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed"], "ok": false}
+{"ts": 1797471582.930746, "tool": "labs-read", "args": ["semantic", "languages"], "ok": true}
+{"ts": 1797471586.354012, "tool": "labs-read", "args": ["semantic", "read", "--recursive", "--unconfirmed"], "ok": true}
+{"ts": 1797471587.121589, "tool": "labs-read", "args": ["semantic", "elements", "--kind", "measure"], "ok": true}
+{"ts": 1797471587.7933838, "tool": "labs-read", "args": ["semantic", "elements", "--kind", "dimension"], "ok": true}
+{"ts": 1797471588.4733608, "tool": "labs-read", "args": ["semantic", "elements", "--kind", "dataset"], "ok": true}
+{"ts": 1797471591.400685, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--kind", "measure"], "ok": true}
+{"ts": 1797471592.046172, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--kind", "dimension"], "ok": true}
+{"ts": 1797471592.769394, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--term", "売上"], "ok": true}
+{"ts": 1797471593.432297, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--term", "EC売上"], "ok": true}
+{"ts": 1797471596.7342029, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--term", "金額"], "ok": true}
+{"ts": 1797471597.386414, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--term", "売り上げ"], "ok": true}
+{"ts": 1797471598.030894, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--term", "販売"], "ok": true}
+{"ts": 1797471598.688612, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--term", "売上高"], "ok": true}
+{"ts": 1797471599.766748, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--term", "EC"], "ok": true}
+{"ts": 1797471600.4582222, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--kind", "dataset"], "ok": true}
+{"ts": 1797471601.4867551, "tool": "labs-read", "args": ["semantic", "knowledge", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:measure:member-count"], "ok": true}
+{"ts": 1797471604.2849422, "tool": "semantic-feedback", "args": ["--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--content", "EC売上（2026年5月）の定義が Semantic Catalog に存在しない。売上の Measure、業務用語「売上」、集計規則（税込/税抜、値引き・クーポン・返品の扱い）、基準日時の Field、期間の定義が必要。現状の Measure は会員数（member-count）のみ。", "--context", "質問: 2026年5月のEC売上はいくらですか？（基準日 2026-06-30）"], "ok": true}

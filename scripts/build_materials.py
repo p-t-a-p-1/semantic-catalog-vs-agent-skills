@@ -5,7 +5,9 @@
   implementations/b-prompt/generated/<v>/knowledge_prompt.md          B: 定義＋手順の全文
   implementations/c-agent-skills/generated/<v>/.claude/skills/minato-retail-analytics/
       SKILL.md（手順）, references/definitions.md（定義）            C
-  implementations/d-semantic-catalog/generated/<v>/catalog-documents/glossary.md   D・E 共通の Catalog 登録文書（定義のみ）
+  implementations/d-semantic-catalog/generated/<v>/catalog-documents/glossary.md   D・E 共通の Catalog 登録文書（定義のみ。初回の条件）
+  implementations/d-semantic-catalog/generated/<v>/catalog-documents/glossary-r2.md
+      D・E 共通の Catalog 登録文書（定義＋分析手順。2回目の条件 r2。B・C に届く知識と同じ範囲にそろえた）
   implementations/e-skills-plus-catalog/generated/<v>/.claude/skills/minato-retail-analytics/SKILL.md
       E: 手順のうち SQL レシピ（定義の言い直し）を除いたもの
   implementations/generated_manifest.json                             各生成物の行数とハッシュ（変更試験の工数計測に使う）
@@ -86,6 +88,12 @@ def main() -> None:
         write(c_dir / "references/definitions.md", f"{hdr}\n# みなとマートの業務定義\n\n{defs}", manifest)
         write(IMPL / f"d-semantic-catalog/generated/{ver}/catalog-documents/glossary.md",
               f"# みなとマート 社内用語集（業務定義）\n\n販売ドメインの業務定義です。ID（[R-…]）で参照します。\n\n{defs}", manifest)
+        # 2026-12-17（r2）：初回は Catalog に定義（knowledge:definitions）だけを登録していたため、B・C に届く
+        # 分析手順（knowledge:procedures。SQL の組み立て方 P-EC-SALES・P-RETURN など）が D・E の Catalog には無かった。
+        # B・C と同じ範囲の知識になるよう、同じマーカーから切り出した定義と手順をそのまま並べる（文面は加工しない）。
+        write(IMPL / f"d-semantic-catalog/generated/{ver}/catalog-documents/glossary-r2.md",
+              f"# みなとマート 社内用語集（業務定義と分析手順）\n\n販売ドメインの業務定義と分析手順です。"
+              f"ID（[R-…] は定義、[P-…] は手順）で参照します。\n\n## 業務定義\n\n{defs}\n## 分析手順\n\n{procs}", manifest)
         e_procs = []
         skip = False
         for l in procs.splitlines():

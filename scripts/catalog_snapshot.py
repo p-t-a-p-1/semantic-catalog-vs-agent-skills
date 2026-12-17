@@ -40,7 +40,7 @@ def main() -> None:
     root = read[0] if isinstance(read, list) else read
     rec = {"ts": time.strftime("%Y-%m-%dT%H:%M:%S%z"), "label": a.label,
            "catalogSnapshot": root.get("catalogSnapshot") if isinstance(root, dict) else None,
-           "counts": root.get("counts") if isinstance(root, dict) else None,
+           "counts": (root.get("counts") or (root.get("level") or {}).get("counts")) if isinstance(root, dict) else None,
            "review": labs(["semantic", "review"], env),
            "tasks": {s: labs(["semantic", "tasks", "--state", s], env) for s in ("created", "running", "failed")}}
     path = ROOT / "results/catalog_snapshots.jsonl"

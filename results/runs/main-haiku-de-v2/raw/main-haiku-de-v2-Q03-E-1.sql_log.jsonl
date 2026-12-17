@@ -1,0 +1,14 @@
+{"ts": 1797433043.134775, "tool": "labs-read", "args": ["semantic", "read", "--recursive", "--unconfirmed"], "ok": true}
+{"ts": 1797433045.315704, "tool": "labs-read", "args": ["semantic", "elements", "--term", "売上"], "ok": true}
+{"ts": 1797433045.878835, "tool": "labs-read", "args": ["semantic", "elements", "--kind", "measure"], "ok": true}
+{"ts": 1797433048.615883, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411"], "ok": true}
+{"ts": 1797433049.185936, "tool": "labs-read", "args": ["semantic", "elements", "--kind", "dimension", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411"], "ok": true}
+{"ts": 1797433049.864372, "tool": "labs-read", "args": ["semantic", "knowledge", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:measure:member-count"], "ok": true}
+{"ts": 1797433055.3567748, "tool": "labs-read", "args": ["semantic", "knowledge", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:business-term:ec-sales"], "ok": true}
+{"ts": 1797433056.0224588, "tool": "labs-read", "args": ["semantic", "knowledge", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:business-term:store-sales"], "ok": true}
+{"ts": 1797433059.5699022, "tool": "labs-read", "args": ["semantic", "elements", "--kind", "measure", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411"], "ok": true}
+{"ts": 1797433060.134363, "tool": "labs-read", "args": ["semantic", "elements", "--kind", "business-term", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411"], "ok": true}
+{"ts": 1797433060.739488, "tool": "labs-read", "args": ["semantic", "elements", "--term", "店舗売上"], "ok": true}
+{"ts": 1797433061.3109279, "tool": "labs-read", "args": ["semantic", "knowledge", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:business-term:ec-sales", "--predicate", "aggregation-rule"], "ok": true}
+{"ts": 1797433066.600159, "tool": "semantic-feedback", "args": ["--content", "「売上」（金額）に対応する Measure（集計規則: 金額の合計など）が Catalog にない。business-term の ec-sales / store-sales には対象注文・計上日の定義はあるが、aggregation-rule（何の値をどう集計するか）と金額の参照フィールドが未定義。「先週」の週の起点（月曜始まりか、直近7日か）を確定する定義も見当たらない。", "--context", "質問: 先週の売上は？（基準日 2026-06-30 JST）"], "ok": true}
+{"ts": 1797433067.278116, "tool": "labs-read", "args": ["semantic", "knowledge", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:dimension:calendar"], "ok": true}

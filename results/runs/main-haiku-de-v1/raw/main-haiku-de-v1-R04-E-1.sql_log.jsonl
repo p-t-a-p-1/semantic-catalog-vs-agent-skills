@@ -1,0 +1,13 @@
+{"ts": 1797429905.846348, "tool": "labs-read", "args": ["semantic", "read", "--recursive", "--unconfirmed"], "ok": true}
+{"ts": 1797429911.119712, "tool": "labs-read", "args": ["semantic", "elements", "--kind", "measure"], "ok": true}
+{"ts": 1797429911.810624, "tool": "labs-read", "args": ["semantic", "elements", "--term", "売上"], "ok": true}
+{"ts": 1797429914.026346, "tool": "labs-read", "args": ["semantic", "elements"], "ok": true}
+{"ts": 1797429914.659075, "tool": "labs-read", "args": ["semantic", "elements", "--kind", "dimension"], "ok": true}
+{"ts": 1797429915.234488, "tool": "labs-read", "args": ["semantic", "elements", "--kind", "dataset"], "ok": true}
+{"ts": 1797429917.971599, "tool": "labs-read", "args": ["semantic", "elements", "--term", "EC売上"], "ok": true}
+{"ts": 1797429918.652237, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:business-term:ec-sales"], "ok": true}
+{"ts": 1797429925.092306, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:business-term:ec-sales", "--predicate", "business-definition"], "ok": true}
+{"ts": 1797429930.5382662, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:business-term:ec-sales"], "ok": true}
+{"ts": 1797429931.150849, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:business-term:ec-sales", "--predicate", "definition"], "ok": true}
+{"ts": 1797429934.8502011, "tool": "labs-read", "args": ["semantic", "fact", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402", "urn:scalardb:analytics:semcat:fact-revision:business-term:ec-sales/existence/1@c43.2"], "ok": true}
+{"ts": 1797429941.62779, "tool": "semantic-feedback", "args": ["--content", "EC売上（business-term:ec-sales）の金額の集計規則（税込/税抜、値引き・クーポン・返品の扱い）と、計上日の基準になる日時列が Semantic Catalog に無い。EC売上を集計する Measure が存在しない（measure は member-count のみ）。用語の existence のみ確定しており、対象注文（ec_orders.status='shipped' かつ shipments に出荷記録あり）以外の定義が無い。", "--context", "質問: 2026年4月のEC売上のうち、2026年3月中に注文された注文の分はいくらか（基準日 2026-06-30）", "--related-fact", "urn:scalardb:analytics:semcat:fact-revision:business-term:ec-sales/existence/1@c43.2"], "ok": true}

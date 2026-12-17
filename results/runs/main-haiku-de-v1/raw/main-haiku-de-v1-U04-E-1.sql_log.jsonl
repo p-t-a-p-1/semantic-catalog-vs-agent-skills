@@ -1,0 +1,7 @@
+{"ts": 1797428000.578194, "tool": "labs-read", "args": ["semantic", "knowledge", "--help"], "ok": false}
+{"ts": 1797428000.902046, "tool": "labs-read", "args": ["semantic", "elements", "--help"], "ok": false}
+{"ts": 1797428002.919303, "tool": "labs-read", "args": ["semantic", "elements", "--term=休眠会員"], "ok": true}
+{"ts": 1797428003.493221, "tool": "labs-read", "args": ["semantic", "elements", "--kind=measure"], "ok": true}
+{"ts": 1797428007.705483, "tool": "labs-read", "args": ["semantic", "elements", "--term=休眠", "--snapshot=urn:scalardb:analytics:semcat:catalog-snapshot:402"], "ok": true}
+{"ts": 1797428009.670308, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:measure:member-count", "--unconfirmed", "--snapshot=urn:scalardb:analytics:semcat:catalog-snapshot:402"], "ok": true}
+{"ts": 1797428013.8197591, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot=urn:scalardb:analytics:semcat:catalog-snapshot:402"], "ok": true}

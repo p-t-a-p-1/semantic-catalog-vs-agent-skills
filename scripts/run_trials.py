@@ -113,13 +113,23 @@ def system_prompt(method: str, rule: str) -> str:
     return "\n\n".join(parts)
 
 
+# 2026-12-17（r2）：D・E だけに付ける PreToolUse フック（scripts/agent_tools/bash_policy.py）。
+# 初回の D・E では、Catalog の大きな JSON を for・変数・cd・ヒアドキュメント・grep で読む Bash の約15%が
+# dontAsk で拒否された（A〜C は約1%）。フックは、ラッパー（scalardb-analytics）と読み取りだけのテキスト処理を
+# 試行ディレクトリの中だけで使う形を許可する。それ以外は判定せず、通常の権限判定（拒否）に任せる。
+# A〜C の条件（main-haiku-abc-*）は変えない。初回の D・E（main-haiku-de-v1 / -v2）はフックなし。
+BASH_POLICY_HOOK = json.dumps({"hooks": {"PreToolUse": [{"matcher": "Bash", "hooks": [
+    {"type": "command", "command": '"$SEMCAT_PYTHON" -I "$SEMCAT_TOOLS/bash_policy.py"', "timeout": 30}]}]}})
+
+
 def claude_cmd(cfg: dict, method: str, question: str, sysprompt: str) -> list[str]:
     allowed = "Bash(sql:*)" if METHODS[method]["tools"] == "sql" else "Bash(scalardb-analytics:*)"
     a = cfg["agent"]
+    extra = ["--settings", BASH_POLICY_HOOK] if METHODS[method]["tools"] == "labs" else []
     return ["claude", "-p", question, "--model", a["model"], "--effort", a["effort"],
             "--output-format", "stream-json", "--verbose", "--no-session-persistence",
             "--setting-sources", "project", "--strict-mcp-config",
-            "--permission-mode", "dontAsk", "--tools", BUILTIN_TOOLS, "--allowedTools", allowed,
+            "--permission-mode", "dontAsk", "--tools", BUILTIN_TOOLS, "--allowedTools", allowed, *extra,
             "--max-budget-usd", str(a["max_budget_usd"]), "--append-system-prompt", sysprompt]
 
 
@@ -141,6 +151,7 @@ def child_env(cfg: dict, method: str, work: Path, trial_dir: Path, labs: dict, d
         "LABS_CATALOG_PASSWORD": dotenv.get("LABS_CATALOG_PASSWORD", ""),
         "SEMCAT_RO_PASSWORD": dotenv.get("SEMCAT_RO_PASSWORD", ""),
         "SEMCAT_SQL_LOG": str(trial_dir / "sql_log.jsonl"),
+        "SEMCAT_TRIAL_DIR": str(trial_dir),   # r2：bash_policy.py と labs_guard.py の --file が読み書きしてよい範囲
         "SEMCAT_MAX_ROWS": str(cfg["sql"]["max_rows"]), "SEMCAT_TIME_LIMIT": str(cfg["sql"]["time_limit_seconds"]),
     })
     return env
@@ -225,9 +236,13 @@ def main() -> int:
     ap.add_argument("--smoke", action="store_true", help="スモーク（results/smoke/ に書き、本試行の結果に含めない）")
     ap.add_argument("--dry-run", action="store_true", help="作業ディレクトリとコマンドを作るだけで claude を呼ばない")
     ap.add_argument("--max-claude-calls", type=int, help="この実行で claude -p を呼ぶ上限")
+    ap.add_argument("--semantic-workspace", help="D・E のワークスペースを config の [labs] semantic_workspace から差し替える"
+                                                "（例：初回の .tools/workspaces/semantic でフックの効果だけを見るスモーク）")
     a = ap.parse_args()
 
     cfg = tomllib.loads((ROOT / "config/experiment.toml").read_text())
+    if a.semantic_workspace:
+        cfg["labs"]["semantic_workspace"] = a.semantic_workspace
     qs = {q["id"]: q for q in json.loads((ROOT / "datasets/questions/questions.json").read_text())["questions"]}
     qids = list(qs) if a.questions == "all" else a.questions.split(",")
     methods = a.methods.split(",")
@@ -253,7 +268,12 @@ def main() -> int:
         "builtin_tools": BUILTIN_TOOLS, "isolate_config_dir": cfg["agent"]["isolate_config_dir"],
         "sql_limits": cfg["sql"], "order": [f"{q}/{m}/{t}" for q, m, t in plan],
         "method_conditions": {m: {**METHODS[m], "system_prompt_chars": len(system_prompt(m, a.rule_version)),
-                                  "allowed_bash": claude_cmd(cfg, m, "", "")[claude_cmd(cfg, m, "", "").index("--allowedTools") + 1]}
+                                  "allowed_bash": claude_cmd(cfg, m, "", "")[claude_cmd(cfg, m, "", "").index("--allowedTools") + 1],
+                                  "bash_policy_hook": METHODS[m]["tools"] == "labs",
+                                  **({"semantic_workspace": cfg["labs"]["semantic_workspace"],
+                                      "catalog_document": cfg["labs"].get("catalog_document"),
+                                      "generator_model": cfg["labs"].get("generator_model")}
+                                     if METHODS[m]["tools"] == "labs" else {})}
                               for m in methods},
     }
     (out_dir / "run_meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1) + "\n")
@@ -306,6 +326,8 @@ def main() -> int:
         sql_recs = [json.loads(x) for x in sql_log.read_text().splitlines()] if sql_log.exists() else []
         if sql_log.exists():
             shutil.copy(sql_log, out_dir / "raw" / f"{trial_id}.sql_log.jsonl")
+        if (tdir / "bash_policy.jsonl").exists():
+            shutil.copy(tdir / "bash_policy.jsonl", out_dir / "raw" / f"{trial_id}.bash_policy.jsonl")
         qrecs = [r for r in sql_recs if "sql" in r]
         init = s["init"] or {}
         rec = {

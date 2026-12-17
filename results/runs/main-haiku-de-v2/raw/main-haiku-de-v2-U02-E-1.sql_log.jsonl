@@ -1,0 +1,8 @@
+{"ts": 1797434101.663126, "tool": "labs-read", "args": ["semantic", "read", "--recursive", "--unconfirmed"], "ok": true}
+{"ts": 1797434102.365351, "tool": "labs-read", "args": ["semantic", "elements", "--term", "LTV"], "ok": true}
+{"ts": 1797434102.968989, "tool": "labs-read", "args": ["semantic", "elements", "--term", "顧客生涯価値"], "ok": true}
+{"ts": 1797434103.576423, "tool": "labs-read", "args": ["semantic", "elements", "--term", "生涯価値"], "ok": true}
+{"ts": 1797434108.5623538, "tool": "labs-read", "args": ["semantic", "elements", "--kind", "measure"], "ok": true}
+{"ts": 1797434109.12814, "tool": "labs-read", "args": ["semantic", "elements", "--kind", "dimension"], "ok": true}
+{"ts": 1797434109.6983528, "tool": "labs-read", "args": ["semantic", "elements", "--kind", "concept"], "ok": true}
+{"ts": 1797434112.453803, "tool": "semantic-feedback", "args": ["--content", "会員の顧客生涯価値（LTV）の定義がカタログにない。LTV の対象（会員か EC アカウントか）、集計対象の金額（税込・割引後・返品控除の有無）、期間（購入開始から累計か、一定期間か）、店舗購買と EC 購買の合算有無が決まらないと集計できないため、定義の登録が必要。", "--context", "会員の顧客生涯価値（LTV）の平均は？（基準日 2026年6月30日）"], "ok": true}

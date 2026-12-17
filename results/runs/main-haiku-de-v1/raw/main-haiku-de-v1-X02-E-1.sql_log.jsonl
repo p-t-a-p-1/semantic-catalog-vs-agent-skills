@@ -1,0 +1,8 @@
+{"ts": 1797429191.639746, "tool": "labs-read", "args": ["semantic", "read", "--recursive", "--unconfirmed"], "ok": true}
+{"ts": 1797429195.6916091, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402", "--term", "売上"], "ok": true}
+{"ts": 1797429197.6590269, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402", "--kind", "measure"], "ok": true}
+{"ts": 1797429198.285952, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402", "--kind", "dimension"], "ok": true}
+{"ts": 1797429198.934696, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402", "--term", "返品"], "ok": true}
+{"ts": 1797429204.96115, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402", "--kind", "dataset"], "ok": true}
+{"ts": 1797429205.567893, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402", "--kind", "concept"], "ok": true}
+{"ts": 1797429209.661197, "tool": "semantic-feedback", "args": ["--content", "売上・返品の業務定義（Measure）、チャネル（EC/店舗）の区分定義、前年比の比較期間定義がカタログにない。Measure は member-count のみで、売上・返品に基づく指標が定義されていないため、返品を考慮したチャネル別売上前年比を計算できない。", "--context", "返品を考慮したチャネル別の売上前年比は？（基準日 2026-06-30）"], "ok": true}

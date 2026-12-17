@@ -1,0 +1,17 @@
+{"ts": 1797432383.4395719, "tool": "labs-read", "args": ["metadata", "list"], "ok": false}
+{"ts": 1797432385.751978, "tool": "labs-read", "args": ["semantic", "knowledge"], "ok": false}
+{"ts": 1797432386.076714, "tool": "labs-read", "args": ["query", "SELECT status, COUNT(*) AS n FROM store.store_db.store_purchases GROUP BY status"], "ok": false, "note": "query without SQL"}
+{"ts": 1797432387.891147, "tool": "labs-read", "args": ["semantic", "elements"], "ok": true}
+{"ts": 1797432387.917587, "tool": "scalardb-analytics", "sql": "SELECT status, COUNT(*) AS n FROM store.store_db.store_purchases GROUP BY status", "ok": true, "error": null, "rows": 2, "truncated": false, "elapsed_ms": 5747}
+{"ts": 1797432395.6425118, "tool": "labs-read", "args": ["semantic", "read", "--element=urn:scalardb:analytics:semcat:business-term:store-sales"], "ok": false}
+{"ts": 1797432395.965207, "tool": "labs-read", "args": ["semantic", "read", "--element=urn:scalardb:analytics:semcat:measure:member-count"], "ok": false}
+{"ts": 1797432398.213964, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:store-sales"], "ok": true}
+{"ts": 1797432398.885429, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:dimension:calendar"], "ok": true}
+{"ts": 1797432401.715886, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:store-sales"], "ok": true}
+{"ts": 1797432405.103621, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:store-sales"], "ok": true}
+{"ts": 1797432405.7566888, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:store-sales"], "ok": true}
+{"ts": 1797432405.784157, "tool": "semantic-feedback", "args": ["--help"], "ok": true}
+{"ts": 1797432406.655971, "tool": "labs-read", "args": ["semantic", "read", "--recursive", "--unconfirmed", "--source=store", "--namespace=store_db", "--table=store_purchases"], "ok": true}
+{"ts": 1797432409.902747, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:field:store.store_db.store_purchase_items.amount_incl_tax"], "ok": true}
+{"ts": 1797432410.53852, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:field:store.store_db.store_purchase_items.discount_incl_tax"], "ok": true}
+{"ts": 1797432413.14174, "tool": "scalardb-analytics", "sql": "SELECT SUM(i.amount_incl_tax) AS sales_yen, COUNT(DISTINCT p.purchase_id) AS purchases, MIN(p.purchased_at) AS first_at, MAX(p.purchased_at) AS last_at FROM store.store_db.store_purchases p JOIN store.store_db.store_purchase_items i ON i.purchase_id = p.purchase_id WHERE p.status = 'completed' AND p.purchased_at >= TIMESTAMP '2026-05-01 00:00:00' AND p.purchased_at < TIMESTAMP '2026-06-01 00:00:00'", "ok": true, "error": null, "rows": 1, "truncated": false, "elapsed_ms": 7891}

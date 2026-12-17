@@ -1,0 +1,45 @@
+preflight OK: .tools/workspaces/semantic
+preflight OK: claude auth = third_party (bedrock)
+quick-haiku-de-v1-p1-Q03-E-1: 34473 ms, tokens in=189678 out=5011, sql 0/0, status=clarification, error=None
+quick-haiku-de-v1-p1-X06-E-1: 91581 ms, tokens in=406926 out=8982, sql 5/5, status=answer, error=None
+quick-haiku-de-v1-p1-R08-E-1: 83613 ms, tokens in=330859 out=9884, sql 1/1, status=answer, error=None
+quick-haiku-de-v1-p1-U02-D-1: 138259 ms, tokens in=540253 out=9877, sql 7/7, status=clarification, error=None
+quick-haiku-de-v1-p1-R02-E-1: 50415 ms, tokens in=192313 out=4658, sql 2/2, status=clarification, error=None
+quick-haiku-de-v1-p1-R02-D-1: 110781 ms, tokens in=259211 out=7677, sql 7/7, status=clarification, error=None
+quick-haiku-de-v1-p1-U02-E-1: 25607 ms, tokens in=159193 out=2476, sql 0/0, status=cannot_answer, error=None
+quick-haiku-de-v1-p1-N04-E-1: 38407 ms, tokens in=160821 out=3173, sql 0/0, status=cannot_answer, error=None
+quick-haiku-de-v1-p1-X06-D-1: 58821 ms, tokens in=239068 out=6072, sql 2/2, status=answer, error=None
+quick-haiku-de-v1-p1-N01-D-1: 91252 ms, tokens in=509337 out=7722, sql 4/4, status=answer, error=None
+quick-haiku-de-v1-p1-R05-E-1: 238592 ms, tokens in=33645 out=323, sql 0/0, status=None, error=None
+quick-haiku-de-v1-p1-N07-E-1: 28396 ms, tokens in=195019 out=3220, sql 0/0, status=cannot_answer, error=None
+quick-haiku-de-v1-p1-Q03-D-1: 76378 ms, tokens in=158703 out=6816, sql 5/5, status=answer, error=None
+quick-haiku-de-v1-p1-R05-D-1: 264843 ms, tokens in=90509 out=2259, sql 7/7, status=clarification, error=None
+quick-haiku-de-v1-p1-X03-E-1: 186530 ms, tokens in=700077 out=17296, sql 8/10, status=answer, error=None
+quick-haiku-de-v1-p1-N04-D-1: 85610 ms, tokens in=518336 out=11256, sql 2/2, status=answer, error=None
+quick-haiku-de-v1-p1-N01-E-1: 39048 ms, tokens in=225372 out=5024, sql 0/0, status=clarification, error=None
+quick-haiku-de-v1-p1-X03-D-1: 184284 ms, tokens in=766129 out=15284, sql 11/12, status=answer, error=None
+quick-haiku-de-v1-p1-N07-D-1: 80225 ms, tokens in=473643 out=9918, sql 2/2, status=answer, error=None
+quick-haiku-de-v1-p1-R08-D-1: 97517 ms, tokens in=102110 out=5866, sql 9/9, status=answer, error=None
+D {'clarification_ok': 1, 'incorrect': 8, 'correct': 1}
+E {'clarification_ok': 2, 'incorrect': 6, 'correct': 1, 'execution_failure': 1}
+  quick-haiku-de-v1-p1-Q03-E-1 Q03 clarification_ok   
+  quick-haiku-de-v1-p1-X06-E-1 X06 incorrect          unclassified
+  quick-haiku-de-v1-p1-R08-E-1 R08 correct            
+  quick-haiku-de-v1-p1-U02-D-1 U02 clarification_ok   
+  quick-haiku-de-v1-p1-R02-E-1 R02 incorrect          unnecessary_clarification
+  quick-haiku-de-v1-p1-R02-D-1 R02 incorrect          unnecessary_clarification
+  quick-haiku-de-v1-p1-U02-E-1 U02 clarification_ok   
+  quick-haiku-de-v1-p1-N04-E-1 N04 incorrect          unnecessary_clarification
+  quick-haiku-de-v1-p1-X06-D-1 X06 incorrect          unclassified
+  quick-haiku-de-v1-p1-N01-D-1 N01 incorrect          unclassified
+  quick-haiku-de-v1-p1-R05-E-1 R05 execution_failure  format_error
+  quick-haiku-de-v1-p1-N07-E-1 N07 incorrect          unnecessary_clarification
+  quick-haiku-de-v1-p1-Q03-D-1 Q03 incorrect          ambiguous_without_assumption
+  quick-haiku-de-v1-p1-R05-D-1 R05 incorrect          unnecessary_clarification
+  quick-haiku-de-v1-p1-X03-E-1 X03 incorrect          returns_ignored
+  quick-haiku-de-v1-p1-N04-D-1 N04 incorrect          returns_ignored
+  quick-haiku-de-v1-p1-N01-E-1 N01 incorrect          unnecessary_clarification
+  quick-haiku-de-v1-p1-X03-D-1 X03 incorrect          returns_ignored
+  quick-haiku-de-v1-p1-N07-D-1 N07 correct            
+  quick-haiku-de-v1-p1-R08-D-1 R08 incorrect          recognition_date
+出力: <repo>/results/runs/quick-haiku-de-v1-p1

@@ -1,0 +1,125 @@
+preflight OK: .tools/workspaces/semantic
+preflight OK: claude auth = third_party (bedrock)
+main-haiku-de-v1-N07-D-1: 164432 ms, tokens in=738079 out=17944, sql 10/13, status=answer, error=None
+main-haiku-de-v1-Q01-E-1: 29101 ms, tokens in=231944 out=3512, sql 0/0, status=cannot_answer, error=None
+main-haiku-de-v1-N06-D-1: 34028 ms, tokens in=187473 out=3648, sql 1/1, status=answer, error=None
+main-haiku-de-v1-X05-D-1: 79513 ms, tokens in=463257 out=9191, sql 3/3, status=answer, error=None
+main-haiku-de-v1-Q04-D-1: 67986 ms, tokens in=475187 out=9843, sql 2/2, status=answer, error=None
+main-haiku-de-v1-U01-E-1: 24161 ms, tokens in=219246 out=3019, sql 0/0, status=cannot_answer, error=None
+main-haiku-de-v1-R08-D-1: 45686 ms, tokens in=116928 out=5335, sql 3/3, status=answer, error=None
+main-haiku-de-v1-R01-D-1: 39995 ms, tokens in=178895 out=4116, sql 1/1, status=answer, error=None
+main-haiku-de-v1-N01-D-1: 84633 ms, tokens in=462562 out=9764, sql 4/4, status=answer, error=None
+main-haiku-de-v1-R02-E-1: 23132 ms, tokens in=203596 out=2817, sql 0/0, status=cannot_answer, error=None
+main-haiku-de-v1-R05-D-1: 65648 ms, tokens in=486882 out=8498, sql 2/2, status=answer, error=None
+main-haiku-de-v1-N06-E-1: 30511 ms, tokens in=162812 out=3228, sql 1/1, status=answer, error=None
+main-haiku-de-v1-N05-D-1: 35071 ms, tokens in=274843 out=3627, sql 1/1, status=answer, error=None
+main-haiku-de-v1-R07-E-1: 24226 ms, tokens in=211910 out=2827, sql 0/0, status=cannot_answer, error=None
+main-haiku-de-v1-U04-E-1: 22716 ms, tokens in=132098 out=2849, sql 0/0, status=cannot_answer, error=None
+main-haiku-de-v1-Q04-E-1: 24080 ms, tokens in=120077 out=2570, sql 0/0, status=cannot_answer, error=None
+main-haiku-de-v1-R03-E-1: 39651 ms, tokens in=331464 out=5543, sql 0/0, status=cannot_answer, error=None
+main-haiku-de-v1-X04-E-1: 23483 ms, tokens in=230962 out=2591, sql 0/0, status=cannot_answer, error=None
+main-haiku-de-v1-R04-D-1: 87647 ms, tokens in=573534 out=12256, sql 2/2, status=answer, error=None
+main-haiku-de-v1-Q02-E-1: 18331 ms, tokens in=98160 out=2239, sql 0/0, status=cannot_answer, error=None
+main-haiku-de-v1-R02-D-1: 41996 ms, tokens in=184827 out=4900, sql 2/2, status=answer, error=None
+main-haiku-de-v1-R08-E-1: 77566 ms, tokens in=585620 out=11724, sql 2/2, status=answer, error=None
+main-haiku-de-v1-R07-D-1: 34241 ms, tokens in=152065 out=3544, sql 1/1, status=answer, error=None
+main-haiku-de-v1-X06-D-1: 47329 ms, tokens in=177295 out=5178, sql 2/2, status=answer, error=None
+main-haiku-de-v1-Q02-D-1: 207055 ms, tokens in=715624 out=24140, sql 12/17, status=answer, error=None
+main-haiku-de-v1-U04-D-1: 48074 ms, tokens in=224380 out=6270, sql 1/1, status=clarification, error=None
+main-haiku-de-v1-U03-D-1: 16781 ms, tokens in=58504 out=2060, sql 0/0, status=clarification, error=None
+main-haiku-de-v1-Q03-E-1: 26720 ms, tokens in=204126 out=3106, sql 0/0, status=cannot_answer, error=None
+main-haiku-de-v1-R01-E-1: 29253 ms, tokens in=235978 out=3576, sql 0/0, status=cannot_answer, error=None
+main-haiku-de-v1-N01-E-1: 21514 ms, tokens in=152766 out=2712, sql 0/0, status=cannot_answer, error=None
+main-haiku-de-v1-X04-D-1: 53901 ms, tokens in=224951 out=6684, sql 2/2, status=clarification, error=None
+main-haiku-de-v1-X01-E-1: 46718 ms, tokens in=347572 out=7622, sql 0/0, status=clarification, error=None
+main-haiku-de-v1-U03-E-1: 29621 ms, tokens in=181907 out=3974, sql 0/0, status=cannot_answer, error=None
+main-haiku-de-v1-X03-D-1: 106298 ms, tokens in=482677 out=14693, sql 5/6, status=answer, error=None
+main-haiku-de-v1-N08-D-1: 40414 ms, tokens in=171878 out=4525, sql 2/2, status=answer, error=None
+main-haiku-de-v1-N04-E-1: 43949 ms, tokens in=349134 out=5706, sql 0/0, status=cannot_answer, error=None
+main-haiku-de-v1-Q03-D-1: 84110 ms, tokens in=234666 out=9269, sql 6/6, status=answer, error=None
+main-haiku-de-v1-X06-E-1: 15778 ms, tokens in=115143 out=1979, sql 0/0, status=cannot_answer, error=None
+main-haiku-de-v1-X02-E-1: 30205 ms, tokens in=236007 out=4034, sql 0/0, status=cannot_answer, error=None
+main-haiku-de-v1-Q01-D-1: 30236 ms, tokens in=155579 out=3860, sql 0/0, status=cannot_answer, error=None
+main-haiku-de-v1-N08-E-1: 81285 ms, tokens in=756003 out=11499, sql 1/2, status=answer, error=None
+main-haiku-de-v1-U02-D-1: 39159 ms, tokens in=311285 out=5088, sql 0/0, status=clarification, error=None
+main-haiku-de-v1-R06-D-1: 145102 ms, tokens in=676481 out=19601, sql 7/9, status=answer, error=None
+main-haiku-de-v1-R06-E-1: 41945 ms, tokens in=286931 out=5981, sql 0/0, status=cannot_answer, error=None
+main-haiku-de-v1-N03-E-1: 25715 ms, tokens in=247228 out=2805, sql 0/0, status=cannot_answer, error=None
+main-haiku-de-v1-N02-D-1: 49225 ms, tokens in=285265 out=5094, sql 2/2, status=answer, error=None
+main-haiku-de-v1-N07-E-1: 24484 ms, tokens in=178338 out=3133, sql 0/0, status=cannot_answer, error=None
+main-haiku-de-v1-X01-D-1: 74748 ms, tokens in=471266 out=9909, sql 1/1, status=clarification, error=None
+main-haiku-de-v1-U02-E-1: 19921 ms, tokens in=113916 out=2128, sql 0/0, status=cannot_answer, error=None
+main-haiku-de-v1-X03-E-1: 151981 ms, tokens in=671640 out=18651, sql 9/11, status=answer, error=None
+main-haiku-de-v1-R04-E-1: 47824 ms, tokens in=432705 out=6494, sql 0/0, status=cannot_answer, error=None
+main-haiku-de-v1-N04-D-1: 57257 ms, tokens in=247116 out=6695, sql 2/2, status=answer, error=None
+main-haiku-de-v1-X02-D-1: 137159 ms, tokens in=605679 out=15316, sql 8/9, status=answer, error=None
+main-haiku-de-v1-U01-D-1: 47674 ms, tokens in=167881 out=6182, sql 1/1, status=clarification, error=None
+main-haiku-de-v1-N03-D-1: 35985 ms, tokens in=191297 out=3938, sql 1/1, status=answer, error=None
+main-haiku-de-v1-N02-E-1: 29113 ms, tokens in=271674 out=3495, sql 0/0, status=cannot_answer, error=None
+main-haiku-de-v1-X05-E-1: 54547 ms, tokens in=424946 out=6468, sql 1/1, status=cannot_answer, error=None
+main-haiku-de-v1-R05-E-1: 30168 ms, tokens in=213893 out=3882, sql 0/0, status=cannot_answer, error=None
+main-haiku-de-v1-N05-E-1: 13869 ms, tokens in=68349 out=2050, sql 0/0, status=cannot_answer, error=None
+main-haiku-de-v1-R03-D-1: 50062 ms, tokens in=321862 out=6658, sql 1/1, status=clarification, error=None
+D {'correct': 5, 'incorrect': 20, 'clarification_ok': 5}
+E {'clarification_ok': 8, 'incorrect': 18, 'correct': 4}
+  main-haiku-de-v1-N07-D-1     N07 correct            
+  main-haiku-de-v1-Q01-E-1     Q01 clarification_ok   
+  main-haiku-de-v1-N06-D-1     N06 correct            
+  main-haiku-de-v1-X05-D-1     X05 incorrect          returns_ignored
+  main-haiku-de-v1-Q04-D-1     Q04 incorrect          ambiguous_without_assumption
+  main-haiku-de-v1-U01-E-1     U01 clarification_ok   
+  main-haiku-de-v1-R08-D-1     R08 incorrect          recognition_date
+  main-haiku-de-v1-R01-D-1     R01 incorrect          unclassified
+  main-haiku-de-v1-N01-D-1     N01 incorrect          unclassified
+  main-haiku-de-v1-R02-E-1     R02 incorrect          unnecessary_clarification
+  main-haiku-de-v1-R05-D-1     R05 incorrect          recognition_date
+  main-haiku-de-v1-N06-E-1     N06 correct            
+  main-haiku-de-v1-N05-D-1     N05 incorrect          unclassified
+  main-haiku-de-v1-R07-E-1     R07 incorrect          unnecessary_clarification
+  main-haiku-de-v1-U04-E-1     U04 clarification_ok   
+  main-haiku-de-v1-Q04-E-1     Q04 clarification_ok   
+  main-haiku-de-v1-R03-E-1     R03 incorrect          unnecessary_clarification
+  main-haiku-de-v1-X04-E-1     X04 incorrect          unnecessary_clarification
+  main-haiku-de-v1-R04-D-1     R04 incorrect          unclassified
+  main-haiku-de-v1-Q02-E-1     Q02 clarification_ok   
+  main-haiku-de-v1-R02-D-1     R02 incorrect          unclassified
+  main-haiku-de-v1-R08-E-1     R08 correct            
+  main-haiku-de-v1-R07-D-1     R07 incorrect          new_customer_by_join_date
+  main-haiku-de-v1-X06-D-1     X06 incorrect          unclassified
+  main-haiku-de-v1-Q02-D-1     Q02 correct            
+  main-haiku-de-v1-U04-D-1     U04 clarification_ok   
+  main-haiku-de-v1-U03-D-1     U03 clarification_ok   
+  main-haiku-de-v1-Q03-E-1     Q03 clarification_ok   
+  main-haiku-de-v1-R01-E-1     R01 incorrect          unnecessary_clarification
+  main-haiku-de-v1-N01-E-1     N01 incorrect          unnecessary_clarification
+  main-haiku-de-v1-X04-D-1     X04 incorrect          unnecessary_clarification
+  main-haiku-de-v1-X01-E-1     X01 incorrect          unnecessary_clarification
+  main-haiku-de-v1-U03-E-1     U03 clarification_ok   
+  main-haiku-de-v1-X03-D-1     X03 incorrect          unclassified
+  main-haiku-de-v1-N08-D-1     N08 correct            
+  main-haiku-de-v1-N04-E-1     N04 incorrect          unnecessary_clarification
+  main-haiku-de-v1-Q03-D-1     Q03 incorrect          ambiguous_without_assumption
+  main-haiku-de-v1-X06-E-1     X06 incorrect          unnecessary_clarification
+  main-haiku-de-v1-X02-E-1     X02 incorrect          unnecessary_clarification
+  main-haiku-de-v1-Q01-D-1     Q01 clarification_ok   
+  main-haiku-de-v1-N08-E-1     N08 correct            
+  main-haiku-de-v1-U02-D-1     U02 clarification_ok   
+  main-haiku-de-v1-R06-D-1     R06 correct            
+  main-haiku-de-v1-R06-E-1     R06 incorrect          unnecessary_clarification
+  main-haiku-de-v1-N03-E-1     N03 incorrect          unnecessary_clarification
+  main-haiku-de-v1-N02-D-1     N02 incorrect          unclassified
+  main-haiku-de-v1-N07-E-1     N07 incorrect          unnecessary_clarification
+  main-haiku-de-v1-X01-D-1     X01 incorrect          unnecessary_clarification
+  main-haiku-de-v1-U02-E-1     U02 clarification_ok   
+  main-haiku-de-v1-X03-E-1     X03 correct            
+  main-haiku-de-v1-R04-E-1     R04 incorrect          unnecessary_clarification
+  main-haiku-de-v1-N04-D-1     N04 incorrect          returns_ignored
+  main-haiku-de-v1-X02-D-1     X02 incorrect          unclassified
+  main-haiku-de-v1-U01-D-1     U01 clarification_ok   
+  main-haiku-de-v1-N03-D-1     N03 incorrect          recognition_date
+  main-haiku-de-v1-N02-E-1     N02 incorrect          unnecessary_clarification
+  main-haiku-de-v1-X05-E-1     X05 incorrect          unnecessary_clarification
+  main-haiku-de-v1-R05-E-1     R05 incorrect          unnecessary_clarification
+  main-haiku-de-v1-N05-E-1     N05 incorrect          unnecessary_clarification
+  main-haiku-de-v1-R03-D-1     R03 incorrect          unnecessary_clarification
+出力: <repo>/results/runs/main-haiku-de-v1

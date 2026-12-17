@@ -1,0 +1,12 @@
+{"ts": 1797472005.556067, "tool": "labs-read", "args": ["semantic", "read", "--recursive", "--unconfirmed"], "ok": true}
+{"ts": 1797472006.239174, "tool": "labs-read", "args": ["semantic", "elements", "--term", "売上"], "ok": true}
+{"ts": 1797472007.037256, "tool": "labs-read", "args": ["semantic", "elements", "--term", "カテゴリ"], "ok": true}
+{"ts": 1797472009.3946712, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--kind", "measure"], "ok": true}
+{"ts": 1797472009.988279, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--kind", "dimension"], "ok": true}
+{"ts": 1797472010.575524, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--kind", "concept"], "ok": true}
+{"ts": 1797472011.175276, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--kind", "business-term"], "ok": true}
+{"ts": 1797472015.0754719, "tool": "labs-read", "args": ["semantic", "knowledge", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:business-term:ec-sales"], "ok": true}
+{"ts": 1797472015.7673962, "tool": "labs-read", "args": ["semantic", "knowledge", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:business-term:store-sales"], "ok": true}
+{"ts": 1797472016.4801888, "tool": "labs-read", "args": ["semantic", "knowledge", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:dimension:calendar"], "ok": true}
+{"ts": 1797472017.112909, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:411", "--term", "カテゴリ", "--language", "ja"], "ok": true}
+{"ts": 1797472021.7282481, "tool": "semantic-feedback", "args": ["--content", "2026年6月の売上カテゴリ別上位3件を答えるために必要な定義が不足している。(1) 売上金額の Measure（集計規則・対象列・税込/税抜の扱い）が未登録。カタログの Measure は member-count のみ。(2) 商品カテゴリ（products.category）を分類・集計軸とする定義（Dimension または Field の意味）が未登録。用語集の EC 売上（ec_orders.status='shipped' かつ出荷記録あり）と店舗売上（store_purchases.status='completed'、計上日は purchased_at）は存在するが、金額の算出方法と商品カテゴリとの結び付けがない。", "--context", "2026年6月の売上上位3カテゴリを売上の多い順に知りたい（基準日 2026-06-30）"], "ok": true}

@@ -1,0 +1,10 @@
+{"ts": 1797429514.681058, "tool": "labs-read", "args": ["semantic", "knowledge"], "ok": false}
+{"ts": 1797429519.566644, "tool": "labs-read", "args": ["semantic", "read", "--recursive", "--unconfirmed"], "ok": true}
+{"ts": 1797429520.205701, "tool": "labs-read", "args": ["semantic", "elements", "--term", "売上"], "ok": true}
+{"ts": 1797429520.815835, "tool": "labs-read", "args": ["semantic", "elements", "--term", "非会員"], "ok": true}
+{"ts": 1797429523.349654, "tool": "labs-read", "args": ["semantic", "elements", "--kind", "measure"], "ok": true}
+{"ts": 1797429523.921335, "tool": "labs-read", "args": ["semantic", "elements", "--kind", "business-term"], "ok": true}
+{"ts": 1797429524.580788, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:business-term:non-member"], "ok": true}
+{"ts": 1797429531.094162, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:business-term:ec-sales"], "ok": true}
+{"ts": 1797429537.954807, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:business-term:store-sales"], "ok": true}
+{"ts": 1797429538.665762, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:business-term:non-member"], "ok": true}

@@ -1,0 +1,22 @@
+{"ts": 1797433125.970324, "tool": "labs-read", "args": ["semantic", "knowledge", "店舗別 リピート率"], "ok": false}
+{"ts": 1797433128.127578, "tool": "labs-read", "args": ["semantic", "elements"], "ok": true}
+{"ts": 1797433128.4885278, "tool": "labs-read", "args": ["metadata", "list"], "ok": false}
+{"ts": 1797433133.7027662, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:store-sales"], "ok": true}
+{"ts": 1797433134.4049459, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:non-member"], "ok": true}
+{"ts": 1797433135.135759, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:withdrawn-member"], "ok": true}
+{"ts": 1797433135.864206, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:concept:membership-card"], "ok": true}
+{"ts": 1797433136.660647, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:dimension:good-customer"], "ok": true}
+{"ts": 1797433140.041866, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:store-sales"], "ok": true}
+{"ts": 1797433140.717098, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:concept:member"], "ok": true}
+{"ts": 1797433141.431864, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:measure:member-count"], "ok": true}
+{"ts": 1797433142.090742, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:dimension:calendar"], "ok": true}
+{"ts": 1797433147.200713, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:concept:member"], "ok": true}
+{"ts": 1797433147.9015648, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:ec-sales"], "ok": true}
+{"ts": 1797433148.6150599, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:concept:store-purchase"], "ok": true}
+{"ts": 1797433151.2396748, "tool": "labs-read", "args": ["semantic", "read", "--help"], "ok": false}
+{"ts": 1797433151.560128, "tool": "labs-read", "args": ["semantic", "fact", "--help"], "ok": false}
+{"ts": 1797433157.977089, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:concept:member", "--predicate=repeat-status"], "ok": true}
+{"ts": 1797433158.34489, "tool": "labs-read", "args": ["query", "SELECT s.store_id, s.store_name, COUNT(DISTINCT p.card_no) AS buyers FROM store.store_db.store_purchases p JOIN store.store_db.stores s ON p.store_id = s.store_id WHERE p.status = 'completed' AND p.card_no IS NOT NULL GROUP BY 1,2 ORDER BY 1"], "ok": false, "note": "query without SQL"}
+{"ts": 1797433164.108448, "tool": "scalardb-analytics", "sql": "SELECT s.store_id, s.store_name, COUNT(*) AS buyers, SUM(CASE WHEN n >= 2 THEN 1 ELSE 0 END) AS repeaters, ROUND(100.0*SUM(CASE WHEN n >= 2 THEN 1 ELSE 0 END)/COUNT(*),1) AS repeat_pct FROM (SELECT p.store_id, c.member_id, COUNT(DISTINCT p.purchase_id) AS n FROM store.store_db.store_purchases p JOIN store.store_db.pos_cards c ON p.card_no = c.card_no WHERE p.status = 'completed' GROUP BY 1,2) t JOIN store.store_db.stores s ON t.store_id = s.store_id GROUP BY 1,2 ORDER BY 1", "ok": true, "error": null, "rows": 5, "truncated": false, "elapsed_ms": 6137}
+{"ts": 1797433170.343515, "tool": "scalardb-analytics", "sql": "SELECT status, COUNT(*) AS n, COUNT(card_no) AS with_card, MIN(purchased_at) AS first_at, MAX(purchased_at) AS last_at FROM store.store_db.store_purchases GROUP BY 1", "ok": true, "error": null, "rows": 2, "truncated": false, "elapsed_ms": 5633}
+{"ts": 1797433182.837326, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:concept:member"], "ok": true}

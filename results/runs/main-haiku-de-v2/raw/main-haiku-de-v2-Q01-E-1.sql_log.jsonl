@@ -1,0 +1,9 @@
+{"ts": 1797431923.802927, "tool": "labs-read", "args": ["semantic", "elements", "--help"], "ok": false}
+{"ts": 1797431924.144109, "tool": "labs-read", "args": ["semantic", "knowledge", "--help"], "ok": false}
+{"ts": 1797431927.079155, "tool": "labs-read", "args": ["semantic", "read", "--recursive", "--unconfirmed"], "ok": true}
+{"ts": 1797431927.773847, "tool": "labs-read", "args": ["semantic", "elements", "--term", "売上"], "ok": true}
+{"ts": 1797431928.3342369, "tool": "labs-read", "args": ["semantic", "elements", "--kind", "measure"], "ok": true}
+{"ts": 1797431934.927058, "tool": "labs-read", "args": ["semantic", "elements", "--kind", "business-term"], "ok": true}
+{"ts": 1797431937.513149, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:business-term:ec-sales"], "ok": true}
+{"ts": 1797431938.214037, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:business-term:store-sales"], "ok": true}
+{"ts": 1797431951.384812, "tool": "semantic-feedback", "args": ["--content", "売上の Measure（集計規則・基準データセット・基準時刻の列・既定の時間粒度）が Catalog に無く、業務用語 ec-sales / store-sales も定義文のみで集計規則を持たない。「好調」の判定基準（前年同期・前期・目標など）と「最近」の期間も定義されていない。これらが無いと売上の好調さを答えられない。", "--context", "最近の売上は好調ですか？（基準日 2026-06-30）"], "ok": true}

@@ -1,0 +1,11 @@
+{"ts": 1797433514.9819689, "tool": "labs-read", "args": ["semantic", "elements", "--term", "売上前年比"], "ok": true}
+{"ts": 1797433515.592602, "tool": "labs-read", "args": ["semantic", "elements", "--term", "返品"], "ok": true}
+{"ts": 1797433515.95262, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed"], "ok": false}
+{"ts": 1797433518.7412622, "tool": "labs-read", "args": ["semantic", "read", "--recursive", "--unconfirmed"], "ok": true}
+{"ts": 1797433534.5885608, "tool": "labs-read", "args": ["semantic", "elements", "--kind", "measure"], "ok": true}
+{"ts": 1797433535.15457, "tool": "labs-read", "args": ["semantic", "elements", "--kind", "dimension"], "ok": true}
+{"ts": 1797433535.7318559, "tool": "labs-read", "args": ["semantic", "elements", "--kind", "business-term"], "ok": true}
+{"ts": 1797433538.585398, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:business-term:ec-sales"], "ok": true}
+{"ts": 1797433539.248855, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:business-term:store-sales"], "ok": true}
+{"ts": 1797433539.9208891, "tool": "labs-read", "args": ["semantic", "knowledge", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:measure:member-count"], "ok": true}
+{"ts": 1797433548.569578, "tool": "semantic-feedback", "args": ["--content", "売上の Measure（ec-sales / store-sales を集計する指標）が Catalog に無く、返品控除の集計規則、前年同期の比較期間（期間の対応と基準）も定義されていない。『返品を考慮したチャネル別の売上前年比』を計算するには、売上 Measure の base-dataset・aggregation-rule・filter・reference-time-field と、返品の扱い、前年比の期間定義が必要。", "--context", "返品を考慮したチャネル別（EC・店舗）の売上前年比は？ 基準日 2026-06-30"], "ok": true}

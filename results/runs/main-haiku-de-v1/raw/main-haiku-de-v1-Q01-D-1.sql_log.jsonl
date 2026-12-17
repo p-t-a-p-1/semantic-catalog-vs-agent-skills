@@ -1,0 +1,9 @@
+{"ts": 1797429219.9015, "tool": "labs-read", "args": ["source", "list"], "ok": true}
+{"ts": 1797429220.27709, "tool": "labs-read", "args": ["metadata", "list"], "ok": false}
+{"ts": 1797429222.461767, "tool": "labs-read", "args": ["semantic", "read", "--help"], "ok": false}
+{"ts": 1797429222.784287, "tool": "labs-read", "args": ["semantic", "elements", "--help"], "ok": false}
+{"ts": 1797429223.1076732, "tool": "labs-read", "args": ["semantic", "knowledge", "--help"], "ok": false}
+{"ts": 1797429224.263287, "tool": "labs-read", "args": ["semantic", "read"], "ok": true}
+{"ts": 1797429226.543956, "tool": "labs-read", "args": ["semantic", "elements", "--kind=measure", "--term=売上"], "ok": true}
+{"ts": 1797429227.1625128, "tool": "labs-read", "args": ["semantic", "elements", "--term=売上"], "ok": true}
+{"ts": 1797429227.486445, "tool": "labs-read", "args": ["semantic", "fact", "--help"], "ok": false}

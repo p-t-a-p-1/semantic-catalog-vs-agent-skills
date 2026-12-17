@@ -1,0 +1,16 @@
+{"ts": 1797427696.931333, "tool": "labs-read", "args": ["metadata", "list"], "ok": false}
+{"ts": 1797427699.835907, "tool": "labs-read", "args": ["semantic", "read"], "ok": true}
+{"ts": 1797427700.20909, "tool": "labs-read", "args": ["semantic", "knowledge"], "ok": false}
+{"ts": 1797427700.795428, "tool": "labs-read", "args": ["semantic", "elements"], "ok": true}
+{"ts": 1797427704.950331, "tool": "labs-read", "args": ["semantic", "knowledge", "--help"], "ok": false}
+{"ts": 1797427705.276447, "tool": "labs-read", "args": ["semantic", "elements", "--help"], "ok": false}
+{"ts": 1797427707.216846, "tool": "labs-read", "args": ["semantic", "elements", "--term=返品"], "ok": true}
+{"ts": 1797427707.838708, "tool": "labs-read", "args": ["semantic", "elements", "--term=返品額"], "ok": true}
+{"ts": 1797427708.407676, "tool": "labs-read", "args": ["semantic", "elements", "--kind=measure"], "ok": true}
+{"ts": 1797427710.8607879, "tool": "labs-read", "args": ["semantic", "elements", "--kind=BUSINESS_TERM"], "ok": true}
+{"ts": 1797427711.4321852, "tool": "labs-read", "args": ["semantic", "elements", "--kind=business-term"], "ok": true}
+{"ts": 1797427714.495859, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:ec-sales"], "ok": true}
+{"ts": 1797427715.168633, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:store-sales"], "ok": true}
+{"ts": 1797427715.757566, "tool": "labs-read", "args": ["semantic", "elements", "--parent=urn:scalardb:analytics:semcat:business-term:ec-sales"], "ok": true}
+{"ts": 1797427719.98825, "tool": "labs-read", "args": ["query", "SELECT 'ec' AS src, COUNT(*) AS cnt, SUM(refund_amount) AS amt_jst FROM ec.public.ec_returns WHERE (returned_at_utc + INTERVAL 9 HOUR) >= TIMESTAMP '2026-04-01' AND (returned_at_utc + INTERVAL 9 HOUR) < TIMESTAMP '2026-05-01' UNION ALL SELECT 'store', COUNT(*), SUM(refund_incl_tax) FROM store.store_db.store_returns WHERE returned_at >= TIMESTAMP '2026-04-01' AND returned_at < TIMESTAMP '2026-05-01'"], "ok": false, "note": "query without SQL"}
+{"ts": 1797427721.7143219, "tool": "scalardb-analytics", "sql": "SELECT 'ec' AS src, COUNT(*) AS cnt, SUM(refund_amount) AS amt FROM ec.public.ec_returns WHERE (returned_at_utc + INTERVAL 9 HOUR) >= TIMESTAMP '2026-04-01' AND (returned_at_utc + INTERVAL 9 HOUR) < TIMESTAMP '2026-05-01' UNION ALL SELECT 'store', COUNT(*), SUM(refund_incl_tax) FROM store.store_db.store_returns WHERE returned_at >= TIMESTAMP '2026-04-01' AND returned_at < TIMESTAMP '2026-05-01'", "ok": true, "error": null, "rows": 2, "truncated": false, "elapsed_ms": 5710}

@@ -1,0 +1,30 @@
+{"ts": 1797471673.754424, "tool": "labs-read", "args": ["source", "list"], "ok": true}
+{"ts": 1797471674.1200042, "tool": "labs-read", "args": ["metadata", "list"], "ok": false}
+{"ts": 1797471676.359253, "tool": "labs-read", "args": ["semantic", "elements"], "ok": true}
+{"ts": 1797471676.7749372, "tool": "labs-read", "args": ["semantic", "knowledge"], "ok": false}
+{"ts": 1797471678.9844322, "tool": "labs-read", "args": ["semantic", "read", "--element=urn:scalardb:analytics:semcat:business-term:ec-sales"], "ok": false}
+{"ts": 1797471679.393406, "tool": "labs-read", "args": ["semantic", "read", "--element=urn:scalardb:analytics:semcat:business-term:store-sales"], "ok": false}
+{"ts": 1797471679.8730361, "tool": "labs-read", "args": ["semantic", "read", "--element=urn:scalardb:analytics:semcat:business-term:non-member"], "ok": false}
+{"ts": 1797471680.26916, "tool": "labs-read", "args": ["semantic", "read", "--element=urn:scalardb:analytics:semcat:business-term:withdrawn-member"], "ok": false}
+{"ts": 1797471680.702106, "tool": "labs-read", "args": ["semantic", "read", "--element=urn:scalardb:analytics:semcat:measure:member-count"], "ok": false}
+{"ts": 1797471681.105222, "tool": "labs-read", "args": ["semantic", "read", "--element=urn:scalardb:analytics:semcat:dimension:calendar"], "ok": false}
+{"ts": 1797471684.375594, "tool": "labs-read", "args": ["semantic", "read", "--recursive", "--unconfirmed"], "ok": true}
+{"ts": 1797471685.047028, "tool": "labs-read", "args": ["semantic", "knowledge", "--help"], "ok": false}
+{"ts": 1797471685.654494, "tool": "labs-read", "args": ["semantic", "knowledge"], "ok": false}
+{"ts": 1797471688.029278, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:ec-sales"], "ok": true}
+{"ts": 1797471688.716212, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:store-sales"], "ok": true}
+{"ts": 1797471691.906057, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:ec-sales"], "ok": true}
+{"ts": 1797471692.626548, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:store-sales"], "ok": true}
+{"ts": 1797471694.8726678, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:ec-sales"], "ok": true}
+{"ts": 1797471695.636878, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:store-sales"], "ok": true}
+{"ts": 1797471698.99669, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:ec-sales", "--predicate=time-or-date"], "ok": true}
+{"ts": 1797471699.896987, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:ec-sales", "--predicate=referenced-element"], "ok": true}
+{"ts": 1797471701.390233, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:store-sales", "--predicate=time-or-date"], "ok": true}
+{"ts": 1797471703.0797288, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:store-sales", "--predicate=referenced-element"], "ok": true}
+{"ts": 1797471708.303126, "tool": "labs-read", "args": ["query", "SELECT status, count(*) n, min(ordered_at_utc), max(ordered_at_utc) FROM ec.public.ec_orders GROUP BY status"], "ok": false, "note": "query without SQL"}
+{"ts": 1797471708.794741, "tool": "labs-read", "args": ["query", "SELECT status, count(*) n, min(purchased_at), max(purchased_at) FROM store.store_db.store_purchases GROUP BY status"], "ok": false, "note": "query without SQL"}
+{"ts": 1797471709.266846, "tool": "labs-read", "args": ["query", "SELECT (SELECT count(*) FROM ec.public.shipments) s, (SELECT count(*) FROM ec.public.ec_orders) o, (SELECT min(shipped_at_utc)||' '||max(shipped_at_utc) FROM ec.public.shipments) r"], "ok": false, "note": "query without SQL"}
+{"ts": 1797471712.529324, "tool": "scalardb-analytics", "sql": "SELECT status, count(*) AS n, min(ordered_at_utc) AS mn, max(ordered_at_utc) AS mx FROM ec.public.ec_orders GROUP BY status", "ok": true, "error": null, "rows": 3, "truncated": false, "elapsed_ms": 7813}
+{"ts": 1797471722.578018, "tool": "scalardb-analytics", "sql": "SELECT status, count(*) AS n, min(purchased_at) AS mn, max(purchased_at) AS mx FROM store.store_db.store_purchases GROUP BY status", "ok": true, "error": null, "rows": 2, "truncated": false, "elapsed_ms": 6880}
+{"ts": 1797471733.4088168, "tool": "scalardb-analytics", "sql": "SELECT 'store' AS ch, count(DISTINCT p.purchase_id) AS orders, sum(i.amount_incl_tax) AS gross_incl_tax, sum(i.discount_incl_tax) AS discount, sum(i.amount_incl_tax - i.discount_incl_tax) AS net FROM store.store_db.store_purchases p JOIN store.store_db.store_purchase_items i ON i.purchase_id = p.purchase_id WHERE p.status = 'completed' AND p.purchased_at >= TIMESTAMP '2026-06-01 00:00:00' AND p.purchased_at < TIMESTAMP '2026-07-01 00:00:00'", "ok": true, "error": null, "rows": 1, "truncated": false, "elapsed_ms": 6499}
+{"ts": 1797471742.780769, "tool": "scalardb-analytics", "sql": "SELECT count(DISTINCT o.order_id) AS orders, sum(i.unit_price*i.quantity) AS gross, sum(i.line_discount) AS line_disc, sum(i.unit_price*i.quantity - i.line_discount) AS net, sum(i.unit_price*i.quantity*(1+i.tax_rate) - i.line_discount) AS net_incl_tax FROM ec.public.ec_orders o JOIN ec.public.shipments s ON s.order_id = o.order_id JOIN ec.public.ec_order_items i ON i.order_id = o.order_id WHERE o.status = 'shipped' AND s.shipped_at_utc >= TIMESTAMP '2026-05-31 15:00:00' AND s.shipped_at_utc < TIMESTAMP '2026-06-30 15:00:00'", "ok": true, "error": null, "rows": 1, "truncated": false, "elapsed_ms": 6566}

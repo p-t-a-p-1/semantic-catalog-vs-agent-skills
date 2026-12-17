@@ -1,0 +1,9 @@
+{"ts": 1797433380.3425999, "tool": "labs-read", "args": ["semantic", "knowledge", "--help"], "ok": false}
+{"ts": 1797433382.9071412, "tool": "labs-read", "args": ["semantic", "elements", "--term", "EC売上"], "ok": true}
+{"ts": 1797433383.540524, "tool": "labs-read", "args": ["semantic", "elements", "--term", "売上"], "ok": true}
+{"ts": 1797433385.144961, "tool": "labs-read", "args": ["semantic", "elements", "--help"], "ok": false}
+{"ts": 1797433385.7317052, "tool": "labs-read", "args": ["semantic", "elements", "--snapshot=urn:scalardb:analytics:semcat:catalog-snapshot:411"], "ok": true}
+{"ts": 1797433387.830085, "tool": "labs-read", "args": ["semantic", "knowledge", "--snapshot=urn:scalardb:analytics:semcat:catalog-snapshot:411", "--element=urn:scalardb:analytics:semcat:business-term:ec-sales", "--unconfirmed"], "ok": true}
+{"ts": 1797433393.3700118, "tool": "labs-read", "args": ["semantic", "knowledge", "--snapshot=urn:scalardb:analytics:semcat:catalog-snapshot:411", "--element=urn:scalardb:analytics:semcat:business-term:ec-sales", "--unconfirmed"], "ok": true}
+{"ts": 1797433400.108109, "tool": "labs-read", "args": ["semantic", "read", "--snapshot=urn:scalardb:analytics:semcat:catalog-snapshot:411", "--help"], "ok": false}
+{"ts": 1797433402.5914948, "tool": "labs-read", "args": ["semantic", "knowledge", "--snapshot=urn:scalardb:analytics:semcat:catalog-snapshot:411", "--element=urn:scalardb:analytics:semcat:business-term:ec-sales", "--predicate=time-or-date", "--unconfirmed"], "ok": true}

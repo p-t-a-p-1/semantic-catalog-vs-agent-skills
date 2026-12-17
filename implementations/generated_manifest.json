@@ -19,6 +19,10 @@
   "lines": 45,
   "sha256": "633e0783bbad6272"
  },
+ "implementations/d-semantic-catalog/generated/v1/catalog-documents/glossary-r2.md": {
+  "lines": 72,
+  "sha256": "b6338ac25a5fd198"
+ },
  "implementations/e-skills-plus-catalog/generated/v1/.claude/skills/minato-retail-analytics/SKILL.md": {
   "lines": 33,
   "sha256": "8ecd46da5267afd0"
@@ -38,6 +42,10 @@
  "implementations/d-semantic-catalog/generated/v2/catalog-documents/glossary.md": {
   "lines": 45,
   "sha256": "985ba544727367d0"
+ },
+ "implementations/d-semantic-catalog/generated/v2/catalog-documents/glossary-r2.md": {
+  "lines": 72,
+  "sha256": "9350cebadad7470b"
  },
  "implementations/e-skills-plus-catalog/generated/v2/.claude/skills/minato-retail-analytics/SKILL.md": {
   "lines": 33,

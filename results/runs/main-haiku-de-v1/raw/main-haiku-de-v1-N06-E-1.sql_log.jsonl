@@ -1,0 +1,8 @@
+{"ts": 1797427913.320467, "tool": "labs-read", "args": ["semantic", "elements", "--term", "会員"], "ok": true}
+{"ts": 1797427916.409271, "tool": "labs-read", "args": ["semantic", "read", "--recursive", "--unconfirmed"], "ok": true}
+{"ts": 1797427917.080598, "tool": "labs-read", "args": ["semantic", "elements", "--kind", "business-term"], "ok": true}
+{"ts": 1797427920.322058, "tool": "labs-read", "args": ["semantic", "knowledge", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:business-term:member-count"], "ok": true}
+{"ts": 1797427920.986148, "tool": "labs-read", "args": ["semantic", "knowledge", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:business-term:withdrawn-member"], "ok": true}
+{"ts": 1797427921.650414, "tool": "labs-read", "args": ["semantic", "knowledge", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:business-term:non-member"], "ok": true}
+{"ts": 1797427926.343486, "tool": "labs-read", "args": ["semantic", "knowledge", "--snapshot", "urn:scalardb:analytics:semcat:catalog-snapshot:402", "--unconfirmed", "--element", "urn:scalardb:analytics:semcat:business-term:member-count"], "ok": true}
+{"ts": 1797427926.37086, "tool": "scalardb-analytics", "sql": "SELECT COUNT(*) AS member_count FROM ec.public.members WHERE joined_on <= DATE '2026-06-30' AND (withdrawn_on IS NULL OR withdrawn_on > DATE '2026-06-30')", "ok": true, "error": null, "rows": 1, "truncated": false, "elapsed_ms": 5536}

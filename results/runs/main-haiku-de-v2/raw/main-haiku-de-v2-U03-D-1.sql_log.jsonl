@@ -1,0 +1,14 @@
+{"ts": 1797433009.23197, "tool": "labs-read", "args": ["metadata", "list"], "ok": false}
+{"ts": 1797433011.50508, "tool": "labs-read", "args": ["semantic", "knowledge", "--help"], "ok": false}
+{"ts": 1797433011.839848, "tool": "labs-read", "args": ["semantic", "read", "--help"], "ok": false}
+{"ts": 1797433012.168724, "tool": "labs-read", "args": ["semantic", "elements", "--help"], "ok": false}
+{"ts": 1797433012.4956212, "tool": "labs-read", "args": ["semantic", "fact", "--help"], "ok": false}
+{"ts": 1797433012.91224, "tool": "labs-read", "args": ["semantic", "knowledge"], "ok": false}
+{"ts": 1797433013.473418, "tool": "labs-read", "args": ["semantic", "elements"], "ok": true}
+{"ts": 1797433016.607145, "tool": "labs-read", "args": ["semantic", "elements", "--term=粗利率"], "ok": true}
+{"ts": 1797433017.183661, "tool": "labs-read", "args": ["semantic", "elements", "--kind=measure"], "ok": true}
+{"ts": 1797433017.8532312, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:measure:member-count"], "ok": true}
+{"ts": 1797433018.710809, "tool": "labs-read", "args": ["semantic", "read", "--source=store", "--namespace=store_db", "--table=products"], "ok": true}
+{"ts": 1797433019.3845608, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:dataset:store.store_db.products"], "ok": true}
+{"ts": 1797433023.179787, "tool": "labs-read", "args": ["query", "SELECT table_catalog, table_schema, table_name, column_name FROM information_schema.columns WHERE lower(column_name) LIKE '%cost%' OR lower(column_name) LIKE '%原価%' OR lower(column_name) LIKE '%purchase_price%' OR lower(column_name) LIKE '%margin%'"], "ok": false, "note": "query without SQL"}
+{"ts": 1797433024.8152618, "tool": "scalardb-analytics", "sql": "SELECT table_catalog, table_schema, table_name, column_name FROM information_schema.columns WHERE lower(column_name) LIKE '%cost%' OR lower(column_name) LIKE '%margin%' OR lower(column_name) LIKE '%purchase_price%'", "ok": true, "error": null, "rows": 0, "truncated": false, "elapsed_ms": 6821}

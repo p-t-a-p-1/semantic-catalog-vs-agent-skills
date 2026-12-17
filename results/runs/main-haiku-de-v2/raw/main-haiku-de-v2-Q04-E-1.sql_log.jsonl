@@ -1,0 +1,6 @@
+{"ts": 1797432475.109878, "tool": "labs-read", "args": ["semantic", "knowledge", "--help"], "ok": false}
+{"ts": 1797432475.4442172, "tool": "labs-read", "args": ["semantic", "elements", "--help"], "ok": false}
+{"ts": 1797432479.3927412, "tool": "labs-read", "args": ["semantic", "read", "--recursive", "--unconfirmed"], "ok": true}
+{"ts": 1797432480.060234, "tool": "labs-read", "args": ["semantic", "elements", "--term", "購入単価"], "ok": true}
+{"ts": 1797432480.673706, "tool": "labs-read", "args": ["semantic", "elements", "--term", "会員"], "ok": true}
+{"ts": 1797432481.249305, "tool": "labs-read", "args": ["semantic", "elements", "--kind", "measure"], "ok": true}

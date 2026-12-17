@@ -1,0 +1,10 @@
+{"ts": 1797434565.875287, "tool": "labs-read", "args": ["semantic", "knowledge", "--help"], "ok": false}
+{"ts": 1797434566.21614, "tool": "labs-read", "args": ["semantic", "read", "--help"], "ok": false}
+{"ts": 1797434566.5434291, "tool": "labs-read", "args": ["semantic", "elements", "--help"], "ok": false}
+{"ts": 1797434569.290245, "tool": "labs-read", "args": ["semantic", "elements", "--term=リピート率"], "ok": true}
+{"ts": 1797434569.8520598, "tool": "labs-read", "args": ["semantic", "elements", "--kind=measure"], "ok": true}
+{"ts": 1797434573.007433, "tool": "labs-read", "args": ["semantic", "read", "--recursive", "--unconfirmed"], "ok": true}
+{"ts": 1797434578.4815848, "tool": "labs-read", "args": ["semantic", "elements", "--kind=measure"], "ok": true}
+{"ts": 1797434580.6615639, "tool": "labs-read", "args": ["semantic", "elements", "--kind=business-term"], "ok": true}
+{"ts": 1797434582.9746308, "tool": "labs-read", "args": ["semantic", "elements", "--kind=concept"], "ok": true}
+{"ts": 1797434586.3320372, "tool": "semantic-feedback", "args": ["--content", "リピート率（直近1年）の業務定義がカタログにない。business-term に該当語（リピート率・リピート・再購入率）がなく、measure は member-count のみ、concept に顧客の再購入を表すものがない。分子・分母（購入者の定義、再購入の判定規則、期間の基準）が必要。", "--context", "直近1年のリピート率は？（基準日 2026-06-30）"], "ok": true}

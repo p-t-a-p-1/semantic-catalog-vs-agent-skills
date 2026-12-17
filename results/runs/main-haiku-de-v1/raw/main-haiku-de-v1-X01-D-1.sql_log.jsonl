@@ -1,0 +1,21 @@
+{"ts": 1797429656.581546, "tool": "labs-read", "args": ["source", "list"], "ok": true}
+{"ts": 1797429656.9340858, "tool": "labs-read", "args": ["metadata", "list"], "ok": false}
+{"ts": 1797429659.0572531, "tool": "labs-read", "args": ["semantic", "elements"], "ok": true}
+{"ts": 1797429659.416768, "tool": "labs-read", "args": ["semantic", "knowledge"], "ok": false}
+{"ts": 1797429660.618953, "tool": "labs-read", "args": ["semantic", "read"], "ok": true}
+{"ts": 1797429667.0369668, "tool": "labs-read", "args": ["semantic", "read", "--help"], "ok": false}
+{"ts": 1797429667.361072, "tool": "labs-read", "args": ["semantic", "knowledge", "--help"], "ok": false}
+{"ts": 1797429669.673049, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:member-count"], "ok": true}
+{"ts": 1797429670.3350809, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:ec-sales"], "ok": true}
+{"ts": 1797429670.992945, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:non-member"], "ok": true}
+{"ts": 1797429675.080129, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:withdrawn-member"], "ok": true}
+{"ts": 1797429675.733301, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:ec-sales"], "ok": true}
+{"ts": 1797429676.386896, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:store-sales"], "ok": true}
+{"ts": 1797429677.0618591, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:non-member"], "ok": true}
+{"ts": 1797429695.514391, "tool": "labs-read", "args": ["semantic", "read", "--recursive"], "ok": true}
+{"ts": 1797429696.219239, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:measure:member-count"], "ok": true}
+{"ts": 1797429701.2073731, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:loyal-customer"], "ok": false}
+{"ts": 1797429701.770852, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:business-term:both-channel-user"], "ok": false}
+{"ts": 1797429702.332514, "tool": "labs-read", "args": ["semantic", "knowledge", "--element=urn:scalardb:analytics:semcat:measure:loyal-customer"], "ok": false}
+{"ts": 1797429711.3664398, "tool": "labs-read", "args": ["query", "WITH ec AS (SELECT DISTINCT c.member_id FROM ec.public.ec_customers c JOIN ec.public.ec_orders o ON o.ec_customer_id = c.ec_customer_id JOIN ec.public.shipments s ON s.order_id = o.order_id WHERE o.status = 'shipped' AND c.member_id IS NOT NULL), st AS (SELECT DISTINCT pc.member_id FROM store.store_db.pos_cards pc JOIN store.store_db.store_purchases sp ON sp.card_no = pc.card_no WHERE sp.status = 'completed'), both_ch AS (SELECT ec.member_id FROM ec JOIN st ON ec.member_id = st.member_id) SELECT COUNT(*) AS both_channel_members, COUNT(*) FILTER (WHERE m.withdrawn_on IS NULL OR m.withdrawn_on > DATE '2026-06-30') AS both_channel_active_members FROM both_ch b JOIN ec.public.members m ON m.member_id = b.member_id WHERE m.joined_on <= DATE '2026-06-30'"], "ok": false, "note": "query without SQL"}
+{"ts": 1797429713.6657028, "tool": "scalardb-analytics", "sql": "WITH ec AS (SELECT DISTINCT c.member_id FROM ec.public.ec_customers c JOIN ec.public.ec_orders o ON o.ec_customer_id = c.ec_customer_id JOIN ec.public.shipments s ON s.order_id = o.order_id WHERE o.status = 'shipped' AND c.member_id IS NOT NULL), st AS (SELECT DISTINCT pc.member_id FROM store.store_db.pos_cards pc JOIN store.store_db.store_purchases sp ON sp.card_no = pc.card_no WHERE sp.status = 'completed'), both_ch AS (SELECT ec.member_id FROM ec JOIN st ON ec.member_id = st.member_id) SELECT COUNT(*) AS both_channel_members, COUNT(*) FILTER (WHERE m.withdrawn_on IS NULL OR m.withdrawn_on > DATE '2026-06-30') AS both_channel_active_members FROM both_ch b JOIN ec.public.members m ON m.member_id = b.member_id WHERE m.joined_on <= DATE '2026-06-30'", "ok": true, "error": null, "rows": 1, "truncated": false, "elapsed_ms": 5873}
